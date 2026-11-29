@@ -12,60 +12,66 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/rei-co-op/2026/cty-1-1-step-through.jpg",
-  "description": "Made for urban cruising, the Co-op Cycles CTY 1.1 Step-Through bike features predictable stopping power, a low crossbar for ease getting on/off and a smooth-shifting Shimano 3 x 8-speed drivetrain.",
+  "description": "Great for everyday rides and beyond, this Co-op Cycles bike has a step-through design that makes it easy to get on and off. The aluminum frameset, wide tires and disc brakes let you cruise in comfort.",
   "first_year": 2026,
-  "final_year": 2026,
   "years": {
     "2026": {
-      "original_msrp": 64900,
+      "original_msrp": 65900,
       "original_msrp_currency": "USD",
       "colorways": [
         {
-          "name": "Coastline",
+          "name": "Teal Shadow",
+          "colors": [
+            "teal"
+          ],
           "variants": [
             {
-              "sku": "1978430002",
+              "sku": "C089280001",
+              "size": "XS"
+            },
+            {
+              "sku": "C089280002",
               "size": "S"
             },
             {
-              "sku": "1978430003",
+              "sku": "C089280003",
               "size": "M"
-            },
-            {
-              "sku": "1978430001",
-              "size": "XS"
             }
           ]
         },
         {
-          "name": "Cypress",
+          "name": "Terra Red",
           "colors": [
-            "green"
+            "red"
           ],
           "variants": [
             {
-              "sku": "1978430006",
-              "size": "M"
-            },
-            {
-              "sku": "1978430004",
+              "sku": "C089280004",
               "size": "XS"
             },
             {
-              "sku": "1978430005",
+              "sku": "C089280005",
               "size": "S"
+            },
+            {
+              "sku": "C089280006",
+              "size": "M"
             }
           ]
         }
       ],
-      "url": "https://web.archive.org/web/20260308075653/https://www.rei.com/product/197843/co-op-cycles-cty-11-step-through-bike",
-      "url_live": false
+      "url": "https://www.rei.com/product/C08928/co-op-cycles-cty-11-step-through-bike",
+      "url_live": true
     }
   },
   "frame": {
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
     "top_tube": "step_through",
+    "bottom_bracket": {
+      "width": 68,
+      "spindle_length": 122.5
+    },
     "headset": "ZS44/28.6 | ZS44/30"
   },
   "wheels": [
@@ -75,7 +81,7 @@
         "front"
       ],
       "tire_width": 40,
-      "axle": "quick_release"
+      "tire_width_max": 45
     },
     {
       "bsd": 622,
@@ -83,19 +89,18 @@
         "rear"
       ],
       "tire_width": 40,
-      "axle": "quick_release",
-      "axle_spacing": 135
+      "cassette_interface": "hg",
+      "tire_width_max": 45
     }
   ],
   "drivetrain": [
-    "3-front",
+    "2-front",
     "8-rear"
   ],
   "gearing": {
     "front": [
-      28,
-      38,
-      48
+      30,
+      46
     ],
     "rear": [
       12,
@@ -120,16 +125,16 @@
     {
       "name": "XS",
       "geometry": {
-        "reach": 380,
-        "stack": 545,
-        "top_tube_effective": 541,
-        "seat_tube_ct": 350,
-        "head_angle": 70,
-        "seat_angle": 73.5,
+        "reach": 370,
+        "stack": 571.29,
+        "top_tube_effective": 523,
+        "seat_tube_ct": 365,
+        "head_angle": 70.5,
+        "seat_angle": 75,
         "chainstay": 445,
-        "wheelbase": 1045,
-        "standover": 625,
-        "fork_rake": 50,
+        "wheelbase": 1040,
+        "handlebar_width": 680,
+        "stem_length": 80,
         "rider_height_min": 1524,
         "rider_height_max": 1600
       }
@@ -137,17 +142,16 @@
     {
       "name": "S",
       "geometry": {
-        "reach": 390,
-        "stack": 555,
-        "top_tube_effective": 559,
-        "seat_tube_ct": 400,
-        "head_angle": 70,
-        "seat_angle": 73,
+        "reach": 380,
+        "stack": 581,
+        "top_tube_effective": 541,
+        "seat_tube_ct": 405,
+        "head_angle": 70.5,
+        "seat_angle": 74.5,
         "chainstay": 445,
-        "wheelbase": 1072,
-        "standover": 616,
-        "fork_rake": 50,
-        "total_weight": 13.7,
+        "wheelbase": 1053,
+        "handlebar_width": 680,
+        "stem_length": 80,
         "rider_height_min": 1600,
         "rider_height_max": 1676
       }
@@ -155,16 +159,16 @@
     {
       "name": "M",
       "geometry": {
-        "reach": 400,
-        "stack": 569,
-        "top_tube_effective": 573,
+        "reach": 390,
+        "stack": 602,
+        "top_tube_effective": 563,
         "seat_tube_ct": 450,
-        "head_angle": 70,
-        "seat_angle": 73,
+        "head_angle": 71,
+        "seat_angle": 74.5,
         "chainstay": 445,
-        "wheelbase": 1075,
-        "standover": 632,
-        "fork_rake": 50,
+        "wheelbase": 1065,
+        "handlebar_width": 700,
+        "stem_length": 90,
         "rider_height_min": 1676,
         "rider_height_max": 1753
       }
@@ -173,17 +177,7 @@
   "components": [
     {
       "type": "bottom-bracket",
-      "manufacturer": "FSA",
-      "description": "FSA Cartridge"
-    },
-    {
-      "type": "brake",
-      "type_detail": "Brake Type",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "Mechanical Disc Brake"
+      "description": "Neco B910 (68 x 122.5 mm)"
     },
     {
       "type": "brake",
@@ -192,17 +186,17 @@
         "rear"
       ],
       "manufacturer": "Tektro",
-      "description": "Tektro mechanical disc"
+      "description": "Tektro MD-M280 mechanical disc brake"
     },
     {
       "type": "brake-lever",
       "manufacturer": "Tektro",
-      "description": "Tektro 4-finger mechanical disc"
+      "description": "Tektro 4-finger comfort"
     },
     {
       "type": "chain",
       "manufacturer": "KMC",
-      "description": "KMC 8-Speed"
+      "description": "KMC Z8.3 8-speed"
     },
     {
       "type": "cogcassettefreewheel",
@@ -211,89 +205,91 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano HG200 8-Speed 12-32T"
+      "description": "Shimano HG-200 8-speed; 12-32T"
     },
     {
       "type": "crankset",
-      "manufacturer": "Shimano",
-      "description": "Shimano TY301 48/38/28T"
+      "description": "Prowheel TB-CY01, 8-speed, alloy, 46/30T; length: XS: 170 mm; S: 170 mm; M: 170 mm",
+      "dimensions": {
+        "length": 170
+      }
     },
     {
       "type": "derailleur",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Tourney FD-TY606-L"
+    },
+    {
+      "type": "derailleur",
+      "position": [
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano Altus"
+      "description": "Shimano Altus RD-M310-L"
     },
     {
       "type": "fork",
-      "description": "Chromoly steerer with 6061 aluminum blades"
-    },
-    {
-      "type": "handlebar",
-      "type_detail": "Handlebar Shape",
-      "description": "Riser Bar"
+      "description": "Aluminum fork with chromoly steerer"
     },
     {
       "type": "handlebar",
       "manufacturer": "REI Co-op",
-      "description": "Co-op Riser, 20 mm rise, 10-degree sweep; 31.8 mm diameter at center",
+      "description": "Co-op riser, 31.8 mm clamp, 20 mm rise, 10 deg. sweep; width: XS: 680 mm; S: 680 mm; M: 700 mm",
       "dimensions": {
         "diameter": 31.8,
         "rise": 20
-      },
-      "angles": {
-        "backsweep": 10
       }
     },
     {
       "type": "headset",
-      "description": "1-1/8 in. threadless; semi-integrated"
+      "description": "1-1/8 in. threadless semi-integrated"
     },
     {
       "type": "hub",
       "position": [
         "front"
       ],
-      "description": "Solon 100 mm quick-release"
+      "description": "Solon DH802F"
     },
     {
       "type": "hub",
       "position": [
         "rear"
       ],
-      "description": "Solon 135 mm quick-release"
+      "description": "Solon DH80R"
     },
     {
       "type": "pedals",
-      "manufacturer": "Wellgo",
-      "description": "Wellgo Alloy platform, chromoly spindle"
+      "description": "Alloy platform"
     },
     {
       "type": "rim",
       "manufacturer": "REI Co-op",
-      "description": "Co-op aluminum double-wall"
+      "description": "Co-op double-wall aluminum, 32h"
     },
     {
       "type": "saddle",
-      "description": "Comfort Plus with memory foam"
+      "manufacturer": "REI Co-op",
+      "description": "Co-op Comfort Plus with memory foam"
     },
     {
       "type": "seatpost",
       "type_detail": "Seat Post",
       "manufacturer": "REI Co-op",
-      "description": "Co-op aluminum"
+      "description": "Co-op aluminum, 31.6 mm; seatpost clamp is 34.9 mm"
     },
     {
       "type": "shifter",
       "manufacturer": "Shimano",
-      "description": "Shimano Altus 8-speed Rapidfire with Optical Gear Display"
+      "description": "Shimano Altus Rapidfire Plus"
     },
     {
       "type": "stem",
-      "description": "Forged aluminum"
+      "manufacturer": "REI Co-op",
+      "description": "Co-op forged aluminum; length: XS: 80 mm; S: 80 mm; M: 90 mm"
     },
     {
       "type": "tire",
@@ -301,17 +297,12 @@
         "front",
         "rear"
       ],
-      "manufacturer": "Vee Rubber",
-      "description": "Vee City Cruz 700c x 40 mm wire bead",
+      "manufacturer": "Kenda",
+      "description": "Kenda Khan II; 700c x 40 mm, 30 tpi, with K-Shield and reflective sidewalls",
       "dimensions": {
         "width": 40,
         "diameter": 622
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Bike Weight",
-      "description": "Bike weight is based on median size, as sold, or the average of two median sizes."
     },
     {
       "type": "unknown",

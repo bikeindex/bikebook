@@ -54,8 +54,8 @@
           ]
         }
       ],
-      "url": "https://web.archive.org/web/20260309222003/https://www.rei.com/product/198781/co-op-cycles-cty-e21-electric-bike",
-      "url_live": false
+      "url": "https://www.rei.com/product/198781/co-op-cycles-cty-e21-electric-bike",
+      "url_live": true
     }
   },
   "frame": {
@@ -110,7 +110,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "rotor_diameter": 180
     }
   ],
   "motors": [
@@ -123,10 +124,13 @@
       ],
       "battery": {
         "capacity": 418,
+        "voltage": 36,
         "chemistry": "li-ion",
+        "removable": true,
         "charging_time": 420
       },
       "rated_power": 250,
+      "max_torque": 60,
       "operating_modes": [
         {
           "mode": "assist",
@@ -139,6 +143,12 @@
           ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 136
     }
   ],
   "sizes": [
@@ -170,7 +180,6 @@
         "head_tube": 145,
         "standover": 755,
         "fork_rake": 44,
-        "total_weight": 24.7,
         "rider_height_min": 1676,
         "rider_height_max": 1753
       }
@@ -187,6 +196,7 @@
         "head_tube": 175,
         "standover": 790,
         "fork_rake": 44,
+        "total_weight": 24.7,
         "rider_height_min": 1676,
         "rider_height_max": 1905
       }
@@ -194,13 +204,9 @@
   ],
   "components": [
     {
-      "type": "brake",
-      "type_detail": "Brake Type",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "Hydraulic Disc Brake"
+      "type": "bellnoisemaker",
+      "type_detail": "Bell",
+      "description": "Bell"
     },
     {
       "type": "brake",
@@ -244,15 +250,11 @@
     },
     {
       "type": "ebike-battery",
-      "description": "Battery Type: Lithium Ion"
+      "description": "Phylion 36V/418 Wh battery"
     },
     {
-      "type": "ebike-battery",
-      "description": "Battery Capacity (Wh): 418 watt hours"
-    },
-    {
-      "type": "ebike-battery",
-      "description": "Battery Removable: Yes"
+      "type": "ebike-charger",
+      "description": "Battery charger"
     },
     {
       "type": "ebike-motor",
@@ -260,22 +262,9 @@
       "description": "SR Suntour HESC Hub Motor 250W"
     },
     {
-      "type": "ebike-motor",
-      "description": "Geared Hub"
-    },
-    {
-      "type": "ebike-motor",
-      "description": "60 Newton meters"
-    },
-    {
       "type": "fork",
       "manufacturer": "SR Suntour",
       "description": "SR Suntour SF22 NVX30"
-    },
-    {
-      "type": "handlebar",
-      "type_detail": "Handlebar Shape",
-      "description": "Riser Bar"
     },
     {
       "type": "handlebar",
