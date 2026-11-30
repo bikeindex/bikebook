@@ -64,8 +64,13 @@
   ],
   "drivetrain": [
     "1-front",
-    "5-rear"
+    "5-internal-rear"
   ],
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Nexus",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-hydraulic",
@@ -77,10 +82,13 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
       "battery": {
         "capacity": 630,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "max_torque": 90,
       "operating_modes": [
@@ -88,6 +96,7 @@
           "mode": "assist",
           "availability": "stock",
           "range_claimed": 80,
+          "levels": 4,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -173,7 +182,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale"
+      "description": "mid-drive"
     },
     {
       "type": "fender",
@@ -181,7 +190,14 @@
     },
     {
       "type": "fender",
-      "description": "Afin de rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble de fenders dessinés exclusivement pour ce vélo cargo.; Le fenders front est équipé d'une bavette pour limiter les projections."
+      "description": "Afin de rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble de fenders dessinés exclusivement pour ce vélo cargo."
+    },
+    {
+      "type": "fender",
+      "position": [
+        "front"
+      ],
+      "description": "Le fenders front est équipé d'une bavette pour limiter les projections."
     },
     {
       "type": "fork",
@@ -192,11 +208,30 @@
     },
     {
       "type": "gpsconnectivity-module",
-      "description": "Grâce à un tracker GPS intégré, localisez à tout moment votre vélo cargo !; Associé à la souscription d'une assurance exclusive LAKA via l'application Decathlon Geocover (souscription mensuelle), vous pourrez bénéficier d'une protection complète (accident, dégradation, vol, etc.) du vélo, et de ses accessories 7 jours/7, 24h/24 même sur la voie publique.; Si votre vélo n'est pas retrouvé après 48h, LAKA vous proposera, un vélo neuf de remplacement équivalent à celui que vous aviez."
+      "description": "Grâce à un tracker GPS intégré, localisez à tout moment votre vélo cargo !; Associé à la souscription d'une assurance exclusive LAKA via l'application Decathlon Geocover (souscription mensuelle), vous pourrez bénéficier d'une protection complète (accident, dégradation, vol, etc.) du vélo, et de ses accessories 7 jours/7, 24h/24 même sur la voie publique.; Si votre vélo n'est pas retrouvé après 48h, LAKA vous proposera, un vélo neuf de remplacement équivalent à celui que vous aviez.; Le GPS permet de géolocaliser votre vélo à tout instant."
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "grips ergonomiques confortables pour une prise en main naturelle et pourvues d'ergots permettant d'y fixer les lights vélos Decathlon type SL510 à clipser (réf: 8655159)."
     },
     {
       "type": "handlebar",
-      "description": "handlebar en aluminium. width de handlebar 62 cm.; Grâce à sa stem réglable en height vous pourrez ajuster votre position de conduite en fonction de vos besoins et de votre size.; grips ergonomiques confortables pour une prise en main naturelle et pourvues d'ergots permettant d'y fixer les lights vélos Decathlon type SL510 à clipser (réf: 8655159)."
+      "description": "handlebar en aluminium. width de handlebar 62 cm.; Grâce à sa stem réglable en height vous pourrez ajuster votre position de conduite en fonction de vos besoins et de votre size."
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "description": "hub front à axle thru avec 2 roulements à bille pour une meilleure résistance à la charge et une meilleure durée de vie en fatigue."
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "description": "hub rear Shimano NEXUS 5 E avec écrous pour limiter le vol opportuniste de vos wheels."
     },
     {
       "type": "kickstand",
@@ -204,11 +239,25 @@
     },
     {
       "type": "light",
-      "description": "feu stop arriere , lighting front, lighting rear; lighting front 30 Lux powered by the battery du vélo. Homologation européenne. La width du faisceau associée à sa puissance donne un lighting efficace et confortable.; lighting rear 4 Candelas au centre, powered by the battery du vélo. Homologation européenne. Il est équipé d'un capteur de décélération qui permet d'augmenter l'intensité lumineuse de l'lighting rear à 11 Candelas en cas de décélération du vélo."
+      "description": "feu stop arriere , lighting front, lighting rear"
+    },
+    {
+      "type": "light",
+      "position": [
+        "front"
+      ],
+      "description": "lighting front 30 Lux powered by the battery du vélo. Homologation européenne. La width du faisceau associée à sa puissance donne un lighting efficace et confortable."
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "lighting rear 4 Candelas au centre, powered by the battery du vélo. Homologation européenne. Il est équipé d'un capteur de décélération qui permet d'augmenter l'intensité lumineuse de l'lighting rear à 11 Candelas en cas de décélération du vélo."
     },
     {
       "type": "lock",
-      "description": "Le vélo est équipé d'un lock de frame fixe type RINGLOCK permettant de bloquer la wheel. La clé de l'lock est la même que pour la battery.; Le RINGLOCK peut être complété par la PLUG-in chain 900 pour fixer votre vélo à un point fixe (Réf : 8767728).; Le GPS permet de géolocaliser votre vélo à tout instant."
+      "description": "Le vélo est équipé d'un lock de frame fixe type RINGLOCK permettant de bloquer la wheel. La clé de l'lock est la même que pour la battery.; Le RINGLOCK peut être complété par la PLUG-in chain 900 pour fixer votre vélo à un point fixe (Réf : 8767728)."
     },
     {
       "type": "pedals",
@@ -229,17 +278,25 @@
     },
     {
       "type": "rim",
+      "description": "Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo."
+    },
+    {
+      "type": "rim",
       "position": [
         "front"
       ],
-      "description": "Dimensions des rims front 20\".; hub front à axle thru avec 2 roulements à bille pour une meilleure résistance à la charge et une meilleure durée de vie en fatigue.; hub rear Shimano NEXUS 5 E avec écrous pour limiter le vol opportuniste de vos wheels.; wheels front à 32 spokes et rear à 36 spokes Inox pour éviter la corrosion.",
+      "description": "Dimensions des rims front 20\".",
       "dimensions": {
         "diameter": 406
       }
     },
     {
+      "type": "saddle",
+      "description": "La saddle B'TWIN confort avec sa mousse vous garantit un bon confort lors de vos trajets."
+    },
+    {
       "type": "seatpost",
-      "description": "La saddle B'TWIN confort avec sa mousse vous garantit un bon confort lors de vos trajets.; seat post en aluminium, graduée pour faciliter le réglage.; height seat post = 315 mm; diameter collier serrage rapide = 34 mm; diameter seat post = 31.4 mm",
+      "description": "seat post en aluminium, graduée pour faciliter le réglage.; height seat post = 315 mm; diameter collier serrage rapide = 34 mm; diameter seat post = 31.4 mm",
       "dimensions": {
         "length": 315
       }
@@ -306,7 +363,14 @@
     },
     {
       "type": "wheel",
-      "description": "1975 mm; Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo."
+      "description": "1975 mm"
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "front"
+      ],
+      "description": "wheels front à 32 spokes et rear à 36 spokes Inox pour éviter la corrosion."
     }
   ]
 }

@@ -15,7 +15,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "Pour vous balader toute l'année, ce VTC 24 pouces est équipé de garde-boue, d'une béquille et d'une lampe avant à LED. Les 6 vitesses permettent d'aborder tous les types de chemins.\n\nUn nouveau cadre à l'épreuve des routes et chemins\nNos ingénieurs ont conçu un nouveau cadre robuste en acier. Il est facile à enjamber et ressemble au Riverside adulte dans son design.\n\nUn changement de vitesses simple\nCe vélo est équipé d'une poignée tournante pour faciliter le passage des 6 vitesses. Avec une seule manette à gérer, changez les vitesses devient un jeu d'enfant. Le nouveau système est souple et facile à actionner.\n\nUn vélo tout équipé !\nPendant la balade, les garde-boue avant et arrière protègent des projections. La béquille permet de stationner le vélo facilement. Il arrive parfois que notre balade se prolonge et que l'on soit sur la route du retour alors que le soleil se couche. Pas de panique ! Avec sa lumière avant à LED fixe, vous êtes visibles et pouvez rentrer en toute sécurité.\nLe vélo est entièrement équipé pour rouler sur la voie publique : éclairage à piles, avertisseur sonore, réflecteurs de lumière sur les roues",
+  "description": "Pour vous balader toute l'année, ce VTC 24 pouces est équipé de garde-boue, d'une béquille et d'une lampe avant à LED. Les 6 vitesses permettent d'aborder tous les types de chemins.\n\nUn nouveau cadre à l'épreuve des routes et chemins\nNos ingénieurs ont conçu un nouveau cadre robuste en acier. Il est facile à enjamber et ressemble au Riverside adulte dans son design.\n\nUn vélo tout équipé !\nPendant la balade, les garde-boue avant et arrière protègent des projections. La béquille permet de stationner le vélo facilement. Il arrive parfois que notre balade se prolonge et que l'on soit sur la route du retour alors que le soleil se couche. Pas de panique ! Avec sa lumière avant à LED fixe, vous êtes visibles et pouvez rentrer en toute sécurité.",
   "first_year": 2026,
   "years": {
     "2026": {
@@ -50,6 +50,9 @@
     "1-front",
     "6-rear"
   ],
+  "groupset": {
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "linear-pull",
@@ -79,6 +82,10 @@
     }
   ],
   "components": [
+    {
+      "type": "bellnoisemaker",
+      "description": "bell"
+    },
     {
       "type": "brake",
       "position": [
@@ -112,8 +119,28 @@
       "description": "avec kickstand"
     },
     {
+      "type": "light",
+      "description": "lighting à piles"
+    },
+    {
       "type": "saddle",
       "description": "Une saddle conçue par nos soins pour s'adapter à la morphologie des enfants. Sa mousse souple permet de partir en balade tout en confort."
+    },
+    {
+      "type": "shifter",
+      "description": "twist shifter; Ce vélo est équipé d'une poignée tournante pour faciliter le passage des 6 speed. Avec une seule shifter à gérer, changez les speed devient un jeu d'enfant. Le nouveau système est souple et facile à actionner."
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Un tyre mixte, adapté aux routes comme aux chemins.; Chambre à air 24 pouces section 1.7 à 2.2, valve schrader."
+    },
+    {
+      "type": "wheel",
+      "description": "réflecteurs de light sur les wheels"
     }
   ]
 }

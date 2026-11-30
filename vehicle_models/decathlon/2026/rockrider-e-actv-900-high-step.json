@@ -33,10 +33,13 @@
   },
   "frame": {
     "material": "aluminum",
-    "top_tube": "step_through",
     "mounts": [
       {
-        "type": "rack"
+        "type": "rack",
+        "position": [
+          "rear"
+        ],
+        "interface": "mik"
       }
     ],
     "seatpost_diameter": 31.6
@@ -53,7 +56,7 @@
         "front",
         "rear"
       ],
-      "tire_width": 25,
+      "tire_width": 47,
       "tire_system": "tubeless_ready",
       "tire_width_max": 47
     }
@@ -74,10 +77,13 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
       "battery": {
         "capacity": 694,
         "voltage": 48,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "rated_power": 250,
       "max_torque": 65,
@@ -86,6 +92,7 @@
           "mode": "assist",
           "availability": "stock",
           "range_claimed": 130,
+          "levels": 4,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -95,7 +102,15 @@
   ],
   "weight_limits": [
     {
+      "load": "cargo",
+      "weight": 27
+    },
+    {
       "load": "payload",
+      "weight": 124
+    },
+    {
+      "load": "gross",
       "weight": 150
     }
   ],
@@ -156,7 +171,7 @@
         "front",
         "rear"
       ],
-      "description": "disc brakes hydraulic TEKTRO T280"
+      "description": "disc brakes hydraulic TEKTRO T280; Ces brakes également utilisés en VTT, assurent un brakes puissant, facile et progressif par tous les temps."
     },
     {
       "type": "brake-rotor",
@@ -186,7 +201,7 @@
         "front",
         "rear"
       ],
-      "description": "rotors de 160mm front et rear; Ces brakes également utilisés en VTT, assurent un brakes puissant, facile et progressif par tous les temps.",
+      "description": "rotors de 160mm front et rear",
       "dimensions": {
         "diameter": 160
       }
@@ -210,15 +225,11 @@
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale; Double motor central équipé d'une CVT (transmission à variation continue) que l'on retrouve sur certaines voitures hybrides.; torque motor 72 Nm constamment disponible.; Plusieurs capteurs (puissance, speed) pilotent le comportement du motor pour assurer un pédalage adaptatif et fluide.; Puissance nominale 250W; Puissance en pic 600W; Gear ratio du variateur 310%; Cadence de pédalage ajustable entre 40 et 90 rotations par minute."
+      "description": "mid-drive; Double motor central équipé d'une CVT (transmission à variation continue) que l'on retrouve sur certaines voitures hybrides.; torque motor 72 Nm constamment disponible.; Plusieurs capteurs (puissance, speed) pilotent le comportement du motor pour assurer un pédalage adaptatif et fluide.; Puissance nominale 250W; Puissance en pic 600W; Gear ratio du variateur 310%; Cadence de pédalage ajustable entre 40 et 90 rotations par minute."
     },
     {
       "type": "fender",
       "description": "avec fenders"
-    },
-    {
-      "type": "fender",
-      "description": "rack compatible MIK permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages vendue chez DECATHLON."
     },
     {
       "type": "fork",
@@ -229,19 +240,48 @@
     },
     {
       "type": "handlebar",
-      "description": "handlebar oversize muni de grips ergonomiques confortables pour une prise en main naturelle et de \"\"bar ends\"\" pour permettre de changer facilement de position et ainsi gagner en confort.; stem réglable en inclinaison pour garantir une position idéale."
+      "description": "handlebar oversize muni de grips ergonomiques confortables pour une prise en main naturelle et de \"\"bar ends\"\" pour permettre de changer facilement de position et ainsi gagner en confort."
+    },
+    {
+      "type": "hub",
+      "description": "hubs à roulements à cartouches étanches pour une meilleure longévité."
     },
     {
       "type": "kickstand",
-      "description": "avec kickstand; La kickstand rear en aluminium résistante à 35 kg de charge et garantit une bonne stabilité lorsque le vélo est chargé de sacoches sur le rack."
+      "description": "avec kickstand"
+    },
+    {
+      "type": "kickstand",
+      "position": [
+        "rear"
+      ],
+      "description": "La kickstand rear en aluminium résistante à 35 kg de charge et garantit une bonne stabilité lorsque le vélo est chargé de sacoches sur le rack."
     },
     {
       "type": "light",
-      "description": "powered by the battery; lighting front 30 lux powered by the battery du vélo. Homologation Europe (dont France/Allemagne). La width du faisceau associé à sa puissance donne un lighting efficace et confortable.; Angle du faisceau 40° horizontal et 18° vertical.; lighting rear 3 candelas powered by the battery du vélo. Homologation Europe (dont France/Allemagne). Angle de faisceau 220° horizontal et 20° vertical.; Temporisation 4 minutes après coupure d'énergie."
+      "description": "powered by the battery"
+    },
+    {
+      "type": "light",
+      "position": [
+        "front"
+      ],
+      "description": "lighting front 30 lux powered by the battery du vélo. Homologation Europe (dont France/Allemagne). La width du faisceau associé à sa puissance donne un lighting efficace et confortable.; Angle du faisceau 40° horizontal et 18° vertical."
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "lighting rear 3 candelas powered by the battery du vélo. Homologation Europe (dont France/Allemagne). Angle de faisceau 220° horizontal et 20° vertical.; Temporisation 4 minutes après coupure d'énergie."
     },
     {
       "type": "pedals",
       "description": "pedals plates et larges pour une meilleur sensation de confort, d'accroche et de stabilité.; Axes en métal et corp en aluminium"
+    },
+    {
+      "type": "rack",
+      "description": "rack compatible MIK permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages vendue chez DECATHLON."
     },
     {
       "type": "rim",
@@ -259,7 +299,7 @@
     },
     {
       "type": "rim",
-      "description": "Dimensions des rims 25-622 (ETRTO).; hubs à roulements à cartouches étanches pour une meilleure longévité.",
+      "description": "Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo.; Dimensions des rims 25-622 (ETRTO).",
       "dimensions": {
         "diameter": 622
       }
@@ -270,20 +310,7 @@
     },
     {
       "type": "stem",
-      "description": "ajustable"
-    },
-    {
-      "type": "tire",
-      "type_detail": "Tire size",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "25-622",
-      "dimensions": {
-        "width": 25,
-        "diameter": 622
-      }
+      "description": "ajustable; stem réglable en inclinaison pour garantir une position idéale."
     },
     {
       "type": "tire",
@@ -309,7 +336,14 @@
     },
     {
       "type": "wheel",
-      "description": "Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo.; Attaches de wheel front et rear de type attache rapide.; wheels front et rear à 32 spokes inox pour éviter la corrosion."
+      "description": "Attaches de wheel front et rear de type attache rapide."
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "front"
+      ],
+      "description": "wheels front et rear à 32 spokes inox pour éviter la corrosion."
     }
   ]
 }

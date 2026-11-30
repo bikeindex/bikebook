@@ -9,10 +9,10 @@
   "propulsion": [
     "pedal-assist"
   ],
-  "primary_activity": "commuting",
-  "handlebar_type": "horizontal",
+  "primary_activity": "road-biking",
+  "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/van-rysel/2026/e-edr-cf-shimano-ultegra-di2.jpg",
-  "description": "Ce vélo de route électrique offre une sensation de conduite naturelle avec ou sans assistance. Il intègre le système Mahle X20 puissant, une batterie de 350Wh et un ensemble cadre et roues en carbone.\n\nPosition\ncintre carbone DEDA X VR 31.8mm, largeur XS S 400mm/M L XL 420mm\npotence aluminium Van Rysel, longeur XS 70mm/S 80 mm/M 90 mm/L 100 mm/XL110 mm\n\nRoulez toute la journée\nLa batterie intégrée dans le cadre de 350Wh vous offre une autonomie maximale de 150km pour vous permettre d’avaler les kilomètres. Notre prolongateur de batterie de 171Wh en option, s’intègre discrètement à l'emplacement d’un des porte-bidon et porte l’autonomie maximale de la batterie à 200km pour des sorties s’étalant sur toute une journée.\nL’autonomie maximale indiquée est susceptible de varier en fonction du niveau d'assistance utilisé, le parcours, le poids du cycliste, la température,...\n\nSystème électrique Mahle X20 nouvelle génération\nGrâce à l'intégration complète du système et au poids le plus faible du marché, le système X20 passe totalement inaperçu jusqu'à ce que vous ressentiez le couple de 60 Nm.\nLe nouveau capteur de couple et de cadence situé dans le pédalier permet de lire avec précision chaque watt de puissance que vous appliquez, donnant la réponse appropriée grâce à l'IA et à l'apprentissage automatique.\nQuand le moteur ne vous délivre pas d'assistance (>25km/h), vous ne sentirez aucune résistance ou freinage.\n\nTous les infos\nLe système d'information compact se situant sur le tube horizontale combine tout ce que vous avez besoin de savoir dans une seule ligne lumineuse : niveau de batterie et mode d'assistance choisi. Une simple pression sur le bouton vous permet de changer de niveau d'assistance.\nEn plus, avec la connectivité Bluetooth et ANT+, vous pouvez connecter votre smartphone ou votre compteur (Garmin ou autre compteur compatible ANT+ LEV) et voir toutes les données de votre ebike sur votre écran.",
+  "description": "Ce vélo de route électrique offre une sensation de conduite naturelle avec ou sans assistance. Il intègre le système Mahle X20 puissant, une batterie de 350Wh et un ensemble cadre et roues en carbone.\n\nSystème électrique Mahle X20 nouvelle génération\nGrâce à l'intégration complète du système et au poids le plus faible du marché, le système X20 passe totalement inaperçu jusqu'à ce que vous ressentiez le couple de 60 Nm.\nLe nouveau capteur de couple et de cadence situé dans le pédalier permet de lire avec précision chaque watt de puissance que vous appliquez, donnant la réponse appropriée grâce à l'IA et à l'apprentissage automatique.\nQuand le moteur ne vous délivre pas d'assistance (>25km/h), vous ne sentirez aucune résistance ou freinage.\n\nTous les infos\nLe système d'information compact se situant sur le tube horizontale combine tout ce que vous avez besoin de savoir dans une seule ligne lumineuse : niveau de batterie et mode d'assistance choisi. Une simple pression sur le bouton vous permet de changer de niveau d'assistance.\nEn plus, avec la connectivité Bluetooth et ANT+, vous pouvez connecter votre smartphone ou votre compteur (Garmin ou autre compteur compatible ANT+ LEV) et voir toutes les données de votre ebike sur votre écran.",
   "first_year": 2026,
   "years": {
     "2026": {
@@ -45,8 +45,6 @@
       "tire_width": 32,
       "tire_system": "tubeless_ready",
       "axle": "thru_axle",
-      "axle_diameter": 12,
-      "axle_spacing": 100,
       "axle_thread_pitch": 1.5,
       "tire_width_max": 32
     },
@@ -58,8 +56,6 @@
       "tire_width": 32,
       "tire_system": "tubeless_ready",
       "axle": "thru_axle",
-      "axle_diameter": 12,
-      "axle_spacing": 142,
       "tire_width_max": 32
     }
   ],
@@ -74,6 +70,16 @@
     ],
     "rear": [
       11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      24,
+      27,
+      30,
       34
     ]
   },
@@ -93,7 +99,8 @@
       "kind": "hub-drive",
       "battery": {
         "capacity": 350,
-        "voltage": 36
+        "voltage": 36,
+        "removable": false
       },
       "rated_power": 250,
       "max_torque": 60,
@@ -118,24 +125,47 @@
   ],
   "sizes": [
     {
-      "name": "XS"
+      "name": "XS",
+      "geometry": {
+        "handlebar_width": 400,
+        "stem_length": 70,
+        "seatpost_length": 300
+      }
     },
     {
-      "name": "S"
+      "name": "S",
+      "geometry": {
+        "handlebar_width": 400,
+        "stem_length": 80,
+        "seatpost_length": 350
+      }
     },
     {
       "name": "M",
       "geometry": {
+        "handlebar_width": 420,
+        "stem_length": 90,
+        "seatpost_length": 350,
         "total_weight": 12,
         "frame_weight": 1.12,
         "fork_weight": 0.43
       }
     },
     {
-      "name": "L"
+      "name": "L",
+      "geometry": {
+        "handlebar_width": 420,
+        "stem_length": 100,
+        "seatpost_length": 350
+      }
     },
     {
-      "name": "XL"
+      "name": "XL",
+      "geometry": {
+        "handlebar_width": 420,
+        "stem_length": 110,
+        "seatpost_length": 400
+      }
     }
   ],
   "components": [
@@ -207,11 +237,11 @@
       "position": [
         "rear"
       ],
-      "description": "11/34"
+      "description": "11/34; cassette 12 speed 11-34 (11-12-13-14-15-17-19-21-24-27-30-34)"
     },
     {
       "type": "ebike-battery",
-      "description": "transmission électronique (battery dans le seat post); cassette 12 speed 11-34 (11-12-13-14-15-17-19-21-24-27-30-34); battery complètement intégrée dans le frame avec point de charge sur le frame; capacité: 350 Wh; temps de chargement complet: 3 heures; compatible avec une extension de battery de 171Wh; weight du range extender: 1100g; battery de tube diagonal entièrement intégrée"
+      "description": "transmission électronique (battery dans le seat post); La battery intégrée dans le frame de 350Wh vous offre une autonomie maximale de 150km pour vous permettre d’avaler les kilomètres. Notre prolongateur de battery de 171Wh en option, s’intègre discrètement à l'emplacement d’un des porte-bidon et porte l’autonomie maximale de la battery à 200km pour des sorties s’étalant sur toute une journée.; L’autonomie maximale indiquée est susceptible de varier en fonction du niveau d'assistance utilisé, le parcours, weight du cycliste, la température,...; battery complètement intégrée dans le frame avec point de charge sur le frame; capacité: 350 Wh; temps de chargement complet: 3 heures; compatible avec une extension de battery de 171Wh; weight du range extender: 1100g"
     },
     {
       "type": "ebike-charger",
@@ -229,6 +259,13 @@
       "type": "handlebar",
       "type_detail": "Handlebar material",
       "description": "carbon"
+    },
+    {
+      "type": "handlebar",
+      "description": "handlebar carbon DEDA X VR 31.8mm, width XS S 400mm/M L XL 420mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
     },
     {
       "type": "hub",
@@ -251,11 +288,12 @@
       "description": "35 mm"
     },
     {
+      "type": "rim",
+      "description": "rim carbon avec crochets compatible tyres tubeless et tubetype; height de rim 35mm pour un usage idéal sur routes vallonnées et montagneuses; internal width: 22TC; width externe: 30 mm; axle thru (front 12x100 mm, rear 12x142 mm)"
+    },
+    {
       "type": "saddle",
-      "description": "rail; saddle Decathlon Road Light; seat post carbon diameter 27.2mm, longeur 300mm (XS)/350mm (S, M, L)/400mm (XL)",
-      "dimensions": {
-        "diameter": 27.2
-      }
+      "description": "rail; saddle Decathlon Road Light"
     },
     {
       "type": "seatpost",
@@ -263,9 +301,20 @@
       "description": "carbon"
     },
     {
+      "type": "seatpost",
+      "description": "seat post carbon diameter 27.2mm, longeur 300mm (XS)/350mm (S, M, L)/400mm (XL)",
+      "dimensions": {
+        "diameter": 27.2
+      }
+    },
+    {
       "type": "stem",
       "type_detail": "Stem material",
       "description": "aluminium"
+    },
+    {
+      "type": "stem",
+      "description": "stem aluminium Van Rysel, longeur XS 70mm/S 80 mm/M 90 mm/L 100 mm/XL110 mm"
     },
     {
       "type": "tire",
@@ -304,7 +353,7 @@
         "front",
         "rear"
       ],
-      "description": "dégagement des tyres 700x32mm; ATTENTION: Les cadres carbon ne doivent pas être serrés par une pince (pied d'atelier, porte vélo) sur le top tube, seat tube et down tube. Le carbon est un matériau très rigide mais il ne supporte pas la compression.; Grand Prix 5000 AllSeason Tubeless Ready 700x32; adhérence supérieure par temps sec et humide et épaisseur de bande de roulement accrue pour une durée de vie améliorée; bande réfléchissante sur les flancs",
+      "description": "dégagement des tyres 700x32mm; Grand Prix 5000 AllSeason Tubeless Ready 700x32; adhérence supérieure par temps sec et humide et épaisseur de bande de roulement accrue pour une durée de vie améliorée; bande réfléchissante sur les flancs",
       "dimensions": {
         "width": 32,
         "diameter": 622
@@ -322,10 +371,7 @@
     },
     {
       "type": "wheel",
-      "description": "wheels Van Rysel VR35; rim carbon avec crochets compatible tyres tubeless et tubetype; height de rim 35mm pour un usage idéal sur routes vallonnées et montagneuses; internal width: 22TC; width externe: 30 mm; axle thru (front 12x100 mm, rear 12x142 mm)",
-      "dimensions": {
-        "axle_diameter": 12
-      }
+      "description": "wheels Van Rysel VR35"
     }
   ]
 }

@@ -65,12 +65,18 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
+      "battery": {
+        "removable": true
+      },
       "max_torque": 65,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "range_claimed": 130,
+          "levels": 4,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -79,6 +85,10 @@
     }
   ],
   "weight_limits": [
+    {
+      "load": "cargo",
+      "weight": 27
+    },
     {
       "load": "payload",
       "weight": 140
@@ -151,7 +161,7 @@
     },
     {
       "type": "derailleur",
-      "description": "Pâte de derailleur amovible et remplaçable.; weight du frame : 3 kg.; fork aluminium intégrant un rear shock type \"\"HEADSHOCK\"\" de 30mm de débattement : 1.9 kg."
+      "description": "Pâte de derailleur amovible et remplaçable.; weight du frame : 3 kg."
     },
     {
       "type": "ebike-charger",
@@ -159,7 +169,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale; Fluidité du pédalage : notre motor Owuru, doté d'une technologie exclusive change de speed automatiquement pour que vous n'ayez pas à y penser. Son système à double motor combine une assistance électrique réactive automatique à variation continue. Profitez d'un pédalage fluide et d'une conduite facile partout en ville. Oubliez les redémarrages inconfortables aux feux ou dans les pentes: démarrez sans effort, filez comme le vent."
+      "description": "mid-drive; Fluidité du pédalage : notre motor Owuru, doté d'une technologie exclusive change de speed automatiquement pour que vous n'ayez pas à y penser. Son système à double motor combine une assistance électrique réactive automatique à variation continue. Profitez d'un pédalage fluide et d'une conduite facile partout en ville. Oubliez les redémarrages inconfortables aux feux ou dans les pentes: démarrez sans effort, filez comme le vent."
     },
     {
       "type": "fender",
@@ -167,34 +177,64 @@
     },
     {
       "type": "fender",
-      "description": "Afin de pouvoir transporter ses affaires et rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble rack / garde boues dessinés exclusivement pour cette gamme de vélo.; rack permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages vendue chez DECATHLON.; Gardes boue aluminium fixés avec tringles rigides vissées pour une stabilité et solidité maximum."
+      "description": "Afin de pouvoir transporter ses affaires et rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble rack / garde boues dessinés exclusivement pour cette gamme de vélo."
     },
     {
       "type": "fork",
-      "description": "fork aluminium, fork suspendue; frame aluminium de type 6061; Passage de câbles et gaines à l'intérieur du frame."
+      "description": "fork aluminium, fork suspendue; frame aluminium de type 6061; Passage de câbles et gaines à l'intérieur du frame.; fork aluminium intégrant un rear shock type \"\"HEADSHOCK\"\" de 30mm de débattement : 1.9 kg."
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "grips ergonomiques confortables pour une prise en main naturelle."
     },
     {
       "type": "handlebar",
-      "description": "handlebar \"oversize\"(31.8 mm) semi relevé en aluminium.; width de handlebar 62 cm.; stem \"oversize\" (31.8 mm) aluminium forgé en 1 pouce 1/8 avec un angle de + 8°",
+      "description": "handlebar \"oversize\"(31.8 mm) semi relevé en aluminium.; width de handlebar 62 cm.",
       "dimensions": {
         "diameter": 31.8
       }
     },
     {
       "type": "headset",
-      "description": "headset head set semi intégré en 1 pouce 1/8; grips ergonomiques confortables pour une prise en main naturelle."
+      "description": "headset head set semi intégré en 1 pouce 1/8"
+    },
+    {
+      "type": "hub",
+      "description": "hubs à roulements à cartouches étanches pour une meilleure longévité.; Attaches front et rear vissées pour limiter le vol opportuniste de vos wheels."
     },
     {
       "type": "kickstand",
-      "description": "avec kickstand; La kickstand rear en aluminium résistante à 35 kg de charge garantit une meilleure stabilité du vélo lorsque celui-ci est chargé de sacoches sur le rack.; La kickstand rear ne touche pas les cranks lorsque l'on pousse le vélo vers l'front ou vers l'rear lors de manœuvres à l'arrêt."
+      "description": "avec kickstand"
+    },
+    {
+      "type": "kickstand",
+      "position": [
+        "rear"
+      ],
+      "description": "La kickstand rear en aluminium résistante à 35 kg de charge garantit une meilleure stabilité du vélo lorsque celui-ci est chargé de sacoches sur le rack.; La kickstand rear ne touche pas les cranks lorsque l'on pousse le vélo vers l'front ou vers l'rear lors de manœuvres à l'arrêt."
     },
     {
       "type": "light",
-      "description": "lighting front 30 lux powered by the battery du vélo. Homologation européenne. La width du faisceau associée à sa puissance donne un lighting efficace et confortable.; Angle du faisceau 40° horizontal et 18° vertical.; lighting rear 3 candelas powered by the battery du vélo. Homologation européenne. Angle de faisceau 220° horizontal et 20° vertical.; Temporisation 4 minutes après coupure d'énergie."
+      "position": [
+        "front"
+      ],
+      "description": "lighting front 30 lux powered by the battery du vélo. Homologation européenne. La width du faisceau associée à sa puissance donne un lighting efficace et confortable.; Angle du faisceau 40° horizontal et 18° vertical."
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "lighting rear 3 candelas powered by the battery du vélo. Homologation européenne. Angle de faisceau 220° horizontal et 20° vertical.; Temporisation 4 minutes après coupure d'énergie."
     },
     {
       "type": "pedals",
       "description": "plate; Pédale ville axle métal, corps aluminium.; Surface d'appui large et dessin assurant un bon confort et une bonne accroche de vos chaussures."
+    },
+    {
+      "type": "rack",
+      "description": "rack permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages vendue chez DECATHLON.; Gardes boue aluminium fixés avec tringles rigides vissées pour une stabilité et solidité maximum."
     },
     {
       "type": "rim",
@@ -207,14 +247,18 @@
     },
     {
       "type": "rim",
-      "description": "Dimensions des rims 25-622 (ETRTO).; hubs à roulements à cartouches étanches pour une meilleure longévité.; Attaches front et rear vissées pour limiter le vol opportuniste de vos wheels.; wheels front et rear à 32 spokes Inox pour éviter la corrosion.",
+      "description": "Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo.; Dimensions des rims 25-622 (ETRTO).",
       "dimensions": {
         "diameter": 622
       }
     },
     {
+      "type": "saddle",
+      "description": "La saddle saddle ROYALE ON MODERATE large vous garantit un bon confort lors de vos trajets."
+    },
+    {
       "type": "seatpost",
-      "description": "La saddle saddle ROYALE ON MODERATE large vous garantit un bon confort lors de vos trajets.; height seat post = 350 mm.; diameter collier = 32 mm.; diameter seat post = 31.6 mm.; Fixation de la seat post vissée pour limiter le risque de vol opportuniste.",
+      "description": "height seat post = 350 mm.; diameter collier = 32 mm.; diameter seat post = 31.6 mm.; Fixation de la seat post vissée pour limiter le risque de vol opportuniste.",
       "dimensions": {
         "length": 350,
         "diameter": 31.6
@@ -222,7 +266,13 @@
     },
     {
       "type": "stem",
-      "description": "headset, fixe"
+      "description": "headset, fixe; stem \"oversize\" (31.8 mm) aluminium forgé en 1 pouce 1/8 avec un angle de + 8°",
+      "dimensions": {
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 8
+      }
     },
     {
       "type": "tire",
@@ -251,17 +301,15 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Frame style",
-      "description": "high step"
-    },
-    {
-      "type": "unknown",
       "type_detail": "Trailer compatible",
       "description": "compatible pour les remorques"
     },
     {
       "type": "wheel",
-      "description": "Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo."
+      "position": [
+        "front"
+      ],
+      "description": "wheels front et rear à 32 spokes Inox pour éviter la corrosion."
     }
   ]
 }

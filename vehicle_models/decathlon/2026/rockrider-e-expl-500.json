@@ -9,10 +9,10 @@
   "propulsion": [
     "pedal-assist"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "mtb",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/rockrider-e-expl-500.jpg",
-  "description": "Conçu pour vous faire progresser et vous emmener plus loin. C'est l'allié parfait pour découvrir de nouveaux horizons.",
+  "description": "Conçu pour vous faire progresser et vous emmener plus loin. C'est l'allié parfait pour découvrir de nouveaux horizons.\n\nAccessoires inclus\nVotre VTT est livré avec:",
   "first_year": 2026,
   "years": {
     "2026": {
@@ -90,8 +90,9 @@
     ]
   },
   "groupset": {
-    "manufacturer": "microSHIFT",
+    "manufacturer": "MicroShift",
     "series": "Acolyte",
+    "description": "MICROSHIFT ACOLYTE 8 speed",
     "electronic": false
   },
   "brakes": [
@@ -106,9 +107,12 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
       "battery": {
         "capacity": 500,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "max_torque": 55,
       "operating_modes": [
@@ -116,6 +120,7 @@
           "mode": "assist",
           "availability": "stock",
           "range_claimed": 80,
+          "levels": 5,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -179,7 +184,7 @@
   "components": [
     {
       "type": "bellnoisemaker",
-      "description": "bell,"
+      "description": "bell"
     },
     {
       "type": "brake",
@@ -256,19 +261,23 @@
     },
     {
       "type": "ebike-battery",
-      "description": "500 Wh; Connectivité : application mobile DECATHLON RIDE; Matière du frame : Aluminium; Type : Semi-rigide; battery complètement intégrée dans le frame avec sortie latérale pour une préhension ultra simple.; Capacité: 500 Wh; Grâce à la gestion intelligente (BMS), les batteries lithium-ion de Decathlon ont une longue durée de vie supérieure à 500 cycles de recharge complets.; battery complètement intégrée, à sortie latérale; Douille de direction conique; diameter de seat tube 31.6 mm; Fixation 2 porte-bidon"
+      "description": "500 Wh; Connectivité : application mobile DECATHLON RIDE; Matière du frame : Aluminium; Type : Semi-rigide; battery complètement intégrée dans le frame avec sortie latérale pour une préhension ultra simple.; Capacité: 500 Wh; Grâce à la gestion intelligente (BMS), les batteries lithium-ion de Decathlon ont une longue durée de vie supérieure à 500 cycles de recharge complets."
     },
     {
       "type": "ebike-charger",
       "description": "secteur"
     },
     {
+      "type": "ebike-charger",
+      "description": "charger 2A"
+    },
+    {
       "type": "ebike-displayremote",
-      "description": "ERGO 920; Ecran TFT couleur,; 5 modes d'assistance : 1.2,3.4 et AUTO; Mode Piéton assistance à la marche.; Connecté via Bluetooth.; La commande de contrôle est installée sur le coté gauche et inclinée vers le bas, pour une meilleure ergonomie dans le changement des modes et pour une protection maximale en cas de chute et retournement du vélo."
+      "description": "ERGO 920; Ecran TFT couleur; 5 modes d'assistance : 1.2,3.4 et AUTO; Mode Piéton assistance à la marche.; Connecté via Bluetooth.; La commande de contrôle est installée sur le coté gauche et inclinée vers le bas, pour une meilleure ergonomie dans le changement des modes et pour une protection maximale en cas de chute et retournement du vélo."
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale; weight : 23.8 Kg (en size M sans pedals); YAMAHA PWC2 55 Nm"
+      "description": "mid-drive; weight : 23.8 Kg (en size M sans pedals); YAMAHA PWC2 55 Nm"
     },
     {
       "type": "fork",
@@ -302,15 +311,26 @@
     },
     {
       "type": "light",
-      "description": "lights,"
+      "description": "lights"
     },
     {
       "type": "pedals",
       "description": "Plates en résine Rockrider FLAT EVO RESIN; et pedals."
     },
     {
+      "type": "rim",
+      "description": "internal width 25 mm",
+      "dimensions": {
+        "inner_width": 25
+      }
+    },
+    {
+      "type": "saddle",
+      "description": "saddle DECATHLON CORE 60°"
+    },
+    {
       "type": "seatpost",
-      "description": "seat post télescopique non compatible; rigide; Fixe; saddle DECATHLON CORE 60°; seat post en aluminium; ROCKRIDER SPORT; diameter: 31.6 mm; length : 300mm (S) / 350mm (M) / 400mm (L) / 450mm (XL)",
+      "description": "seat post télescopique non compatible; rigide; Fixe; seat post en aluminium; ROCKRIDER SPORT; diameter: 31.6 mm; length : 300mm (S) / 350mm (M) / 400mm (L) / 450mm (XL)",
       "dimensions": {
         "diameter": 31.6
       }
@@ -340,8 +360,9 @@
         "front",
         "rear"
       ],
-      "description": "size 29\" compatibleavec des tyres larges : up to 2.6\"; 25 mm (width entre crochets),; CST; PATROL 29\" x 2.4\"",
+      "description": "size 29\" compatibleavec des tyres larges : up to 2.6\"; CST; PATROL 29\" x 2.4\"",
       "dimensions": {
+        "width": 60.96,
         "diameter": 622
       }
     },
@@ -351,7 +372,7 @@
     },
     {
       "type": "wheel",
-      "description": "29\"; wheels ROCKRIDER 29”; catadioptres de wheels (réflecteurs)",
+      "description": "29\"; wheels ROCKRIDER 29”; wheel reflectors,",
       "dimensions": {
         "diameter": 622
       }

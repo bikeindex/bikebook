@@ -74,7 +74,8 @@
     {
       "battery": {
         "capacity": 711,
-        "voltage": 48
+        "voltage": 48,
+        "removable": true
       },
       "max_torque": 60,
       "operating_modes": [
@@ -92,6 +93,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 131
+    },
+    {
+      "load": "gross",
       "weight": 170
     }
   ],
@@ -149,7 +154,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "position rear; 711 Wh (48V, 14Ah); Temps de charge = 5h; Autonomie sur un itinéaire représentatif de l'usage,; Vélo non chargé :; Mode Eco: 82 km; Mode Normal: 65 km; Mode Boost: 58 km; Vélo chargé; Mode Normal :50 km; Mode Boost : 45 km; L'autonomie est susceptible de varier en fonction du weight transporté, du dénivelé et des conditions météos."
+      "description": "position rear; 711 Wh (48V, 14Ah); Temps de charge = 5h; Autonomie sur un itinéaire représentatif de l'usage; Vélo non chargé :; Mode Eco: 82 km; Mode Normal: 65 km; Mode Boost: 58 km; Vélo chargé; Mode Normal :50 km; Mode Boost : 45 km; L'autonomie est susceptible de varier en fonction du weight transporté, du dénivelé et des conditions météos."
     },
     {
       "type": "fender",
@@ -168,12 +173,16 @@
       "description": "avec kickstand; kickstand en aluminium renforcée; repose-pieds arrières; barre de maintien pour enfant ou charge réglable en width"
     },
     {
+      "type": "lock",
+      "description": "Un lock de wheel est positionné sur la wheel front, il vous permet de bloquer la rotation de celle-ci.; 2 clés sont fournies avec le vélo.; Il est compatible avec une chain plug-in Decathlon de référence 8767728"
+    },
+    {
       "type": "stem",
       "description": "fixe"
     },
     {
       "type": "wheel",
-      "description": "lock de wheel; Un lock de wheel est positionné sur la wheel front, il vous permet de bloquer la rotation de celle-ci.; 2 clés sont fournies avec le vélo.; Il est compatible avec une chain plug-in Decathlon de référence 8767728"
+      "description": "lock de wheel"
     }
   ]
 }

@@ -11,7 +11,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/elops-540-low-step.jpg",
-  "description": "Vos trajets quotidiens en ville avec plaisir grâce à son très grand confort et son coté ultra pratique. Son niveau d'équipement plus complet pour les cyclistes citadins exigeants vous séduira.\n\nChangement de vitesses Shimano Nexus\nCe type de système de changement de vitesse est conçu de façon à permettre de changer les vitesses à l'arrêt, sans pédaler. Il permet de redémarrer plus facilement, surtout quand on est chargé.\nCe système est par ailleurs insensible aux chocs car complètement intégré dans le moyeu de la roue arrière et ne nécessite que très peu d'entretien.\nIl est actionné très simplement via une poignée tournante.\nATTENTION: ce système nécessite de cesser de pédaler (1 seconde) le temps de changer de vitesse.\n\nVisibilité\nEclairage par lampes avant et arrière alimentées par dynamo moyeu Shimano Nexus installé dans la roue avant pour être autonome.\nAllumage automatique de l'éclairage avant en fonction de la luminosité.\nEclairage arrière intégré au garde-roue et l'avant intégré au cadre pour éviter la casse.",
+  "description": "Vos trajets quotidiens en ville avec plaisir grâce à son très grand confort et son coté ultra pratique. Son niveau d'équipement plus complet pour les cyclistes citadins exigeants vous séduira.\n\nChangement de vitesses Shimano Nexus\nCe type de système de changement de vitesse est conçu de façon à permettre de changer les vitesses à l'arrêt, sans pédaler. Il permet de redémarrer plus facilement, surtout quand on est chargé.\nCe système est par ailleurs insensible aux chocs car complètement intégré dans le moyeu de la roue arrière et ne nécessite que très peu d'entretien.",
   "first_year": 2026,
   "years": {
     "2026": {
@@ -32,7 +32,9 @@
   },
   "frame": {
     "material": "steel",
-    "top_tube": "step_through"
+    "top_tube": "step_through",
+    "seatpost_diameter": 28.6,
+    "seatpost_clamp_diameter": 31.8
   },
   "wheels": [
     {
@@ -46,8 +48,13 @@
   ],
   "drivetrain": [
     "1-front",
-    "7-rear"
+    "7-internal-rear"
   ],
+  "gearing": {
+    "front": [
+      40
+    ]
+  },
   "groupset": {
     "manufacturer": "Shimano",
     "series": "Nexus",
@@ -66,6 +73,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 80
+    },
+    {
+      "load": "gross",
       "weight": 100
     }
   ],
@@ -87,6 +98,10 @@
     }
   ],
   "components": [
+    {
+      "type": "axle-nuts",
+      "description": "axle de wheel front type serrage rapide verrouillé à l'aide d'une clé allen (BTR) de 5mm.; axle de wheel rear 9mm, serrage par boulons et démontable à l'aide d'une clé plate de 15mm."
+    },
     {
       "type": "bashguardchain-guide",
       "type_detail": "Chain guard",
@@ -122,7 +137,7 @@
     },
     {
       "type": "chain",
-      "description": "carter de protection intégral autour de la chain"
+      "description": "carter de protection intégral autour de la chain."
     },
     {
       "type": "chainrings",
@@ -132,6 +147,13 @@
       "type": "child-seat",
       "type_detail": "Child seat compatible",
       "description": "compatible siège bébé"
+    },
+    {
+      "type": "crankset",
+      "description": "crankset 1x 40 teeth, cranks aluminium 170mm, pignon de 20 teeth. Développements: 2.77m à 6.80m.; Tendeur de chain pour limiter l'entretien dû à son usure. chain KMC 106 maillons traitée anticorrosion.",
+      "dimensions": {
+        "length": 170
+      }
     },
     {
       "type": "fender",
@@ -150,8 +172,13 @@
       "description": "fork steel; fork steel légèrement courbée pour absorber les imperfections de la route afin d'apporter plus de confort lors du roulage."
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Grips ergonomiques pour plus de confort de position lors d'une utilisation régulière du vélo, équipés d'inserts pour y glisser des VIOO clips pour plus de visibilité latérale.; Un ressort de rappel de direction a été ajouté entre la fork et le frame pour stabiliser votre vélo, basket chargé, lors de son utilisation ou du stationnement."
+    },
+    {
       "type": "handlebar",
-      "description": "handlebar et stem plongeur (diameter 22.2mm) en aluminium type hollandais pour apporter à une position droite très confortable.; Grips ergonomiques pour plus de confort de position lors d'une utilisation régulière du vélo, équipés d'inserts pour y glisser des VIOO clips pour plus de visibilité latérale.; Un ressort de rappel de direction a été ajouté entre la fork et le frame pour stabiliser votre vélo, basket chargé, lors de son utilisation ou du stationnement.",
+      "description": "handlebar et stem plongeur (diameter 22.2mm) en aluminium type hollandais pour apporter à une position droite très confortable.",
       "dimensions": {
         "diameter": 22.2
       }
@@ -173,11 +200,18 @@
     },
     {
       "type": "light",
-      "description": "lighting dynamo hub"
+      "description": "lighting dynamo hub; lighting par lights front et rear alimentées par dynamo hub Shimano Nexus installé dans la wheel front pour être autonome.; Allumage automatique de l'lighting front en fonction de la luminosité."
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "lighting rear intégré au garde-roue et l'front intégré au frame pour éviter la casse."
     },
     {
       "type": "pedals",
-      "description": "classique; hub Shimano Nexus à 7 speed intégrées actionné par poignée tournante.; crankset 1x 40 teeth, cranks aluminium 170mm, pignon de 20 teeth. Développements: 2.77m à 6.80m.; Tendeur de chain pour limiter l'entretien dû à son usure. chain KMC 106 maillons traitée anticorrosion.; pedals résine."
+      "description": "classique; pedals résine."
     },
     {
       "type": "rack",
@@ -203,8 +237,26 @@
       "description": "double paroie"
     },
     {
+      "type": "saddle",
+      "description": "saddle large avec des duretés de mousse adaptées aux points de pression des fesses sur la saddle.; saddle réglée à une inclinaison de 12° pour plus de confort et chariot soudé pour plus de sécurité."
+    },
+    {
       "type": "seatpost",
-      "description": "seat post (diam.28.6mm) réglable en height, et en steel pour absorber plus efficacement les vibrations et apporter plus de confort.; saddle large avec des duretés de mousse adaptées aux points de pression des fesses sur la saddle.; saddle réglée à une inclinaison de 12° pour plus de confort et chariot soudé pour plus de sécurité.; seat clamp (diameter 31.8mm) verrouillé par vis pour éviter le vol opportuniste saddle/seat post."
+      "description": "seat post (diam.28.6mm) réglable en height, et en steel pour absorber plus efficacement les vibrations et apporter plus de confort.",
+      "dimensions": {
+        "diameter": 28.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "description": "seat clamp (diameter 31.8mm) verrouillé par vis pour éviter le vol opportuniste saddle/seat post.",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "shifter",
+      "description": "twist shifter; Il est actionné très simplement via une poignée tournante.; ATTENTION: ce système nécessite de cesser de pédaler (1 seconde) le temps de changer de speed.; twist shifter; hub Shimano Nexus à 7 speed intégrées actionné par poignée tournante."
     },
     {
       "type": "stem",
@@ -223,16 +275,8 @@
       }
     },
     {
-      "type": "tube",
-      "description": "tube à plusieurs épaisseurs pour gagner en weight:épais aux extrémités pour plus de solidité et plus fin en son milieu pour plus de confort et mieux absorber les vibrations."
-    },
-    {
-      "type": "unknown",
-      "description": "dessiné par nos ingénieurs."
-    },
-    {
       "type": "wheel",
-      "description": "wheels 28\" front et rear en aluminium renforcé, double paroi 36 spokes, afin d'éviter les voiles récurrents ou déformation de rims.; Pourquoi ce choix de size de wheel? Pour que nos utilisateurs puissent bénéficier du meilleur confort et de la qualité de roulage que procurent cette size de wheel.; axle de wheel front type serrage rapide verrouillé à l'aide d'une clé allen (BTR) de 5mm.; axle de wheel rear 9mm, serrage par boulons et démontable à l'aide d'une clé plate de 15mm.",
+      "description": "wheels 28\" front et rear en aluminium renforcé, double paroi 36 spokes, afin d'éviter les voiles récurrents ou déformation de rims.; Pourquoi ce choix de size de wheel? Pour que nos utilisateurs puissent bénéficier du meilleur confort et de la qualité de roulage que procurent cette size de wheel.",
       "dimensions": {
         "diameter": 622
       }

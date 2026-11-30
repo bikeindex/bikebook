@@ -12,7 +12,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/elops-900-high-step.jpg",
-  "description": "Un vélo ville hollandais haut-de-gamme en aluminium très confortable et très bien équipé de façon à être utilisé tous les jours de la semaine lors de vos déplacements en ville.\n\nChangement de vitesses Shimano Nexus\nCe type de système de changement de vitesse est conçu de façon à permettre de changer les vitesses à l'arrêt, sans pédaler. Il permet de redémarrer plus facilement, surtout quand on est chargé.\nCe système est par ailleurs insensible aux chocs car complètement intégré dans le moyeu de la roue arrière et ne nécessite que très peu d'entretien.\nIl est actionné très simplement via une poignée tournante.\nATTENTION: ce système nécessite de cesser de pédaler (1 seconde) le temps de changer de vitesse.\n\nPoids maximum d'utilisation\nCe vélo supporte un poids maximum de 100kg (poids de l'utilisateur+vélo+bagages transporté).",
+  "description": "Un vélo ville hollandais haut-de-gamme en aluminium très confortable et très bien équipé de façon à être utilisé tous les jours de la semaine lors de vos déplacements en ville.\n\nChangement de vitesses Shimano Nexus\nCe type de système de changement de vitesse est conçu de façon à permettre de changer les vitesses à l'arrêt, sans pédaler. Il permet de redémarrer plus facilement, surtout quand on est chargé.\nCe système est par ailleurs insensible aux chocs car complètement intégré dans le moyeu de la roue arrière et ne nécessite que très peu d'entretien.\n\nPoids maximum d'utilisation\nCe vélo supporte un poids maximum de 100kg (poids de l'utilisateur+vélo+bagages transporté).",
   "first_year": 2026,
   "years": {
     "2026": {
@@ -51,6 +51,11 @@
     "1-front",
     "7-internal-rear"
   ],
+  "gearing": {
+    "front": [
+      40
+    ]
+  },
   "groupset": {
     "manufacturer": "Shimano",
     "series": "Nexus",
@@ -68,6 +73,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 81
+    },
+    {
+      "load": "gross",
       "weight": 100
     }
   ],
@@ -94,8 +103,7 @@
     },
     {
       "type": "bellnoisemaker",
-      "manufacturer": "Bell",
-      "description": "bell dorée pour apporter une touche d'esthétisme"
+      "description": "golden bell pour apporter une touche d'esthétisme"
     },
     {
       "type": "brake",
@@ -111,14 +119,18 @@
         "front",
         "rear"
       ],
-      "description": "brake levers aluminium.; disc brakes hydraulic front et rear, avec rotors 6 trous de diameter 160mm front et rear.; Plaquettes de brakes de remplacement: référence Shimano Deore/Tektro/Auriga (8325111).",
+      "description": "disc brakes hydraulic front et rear, avec rotors 6 trous de diameter 160mm front et rear.; Plaquettes de brakes de remplacement: référence Shimano Deore/Tektro/Auriga (8325111).",
       "dimensions": {
         "diameter": 160
       }
     },
     {
+      "type": "brake-lever",
+      "description": "brake levers aluminium."
+    },
+    {
       "type": "chain",
-      "description": "Tendeur de chain pour limiter l'entretien dû à son usure.; chain KMC traitée anticorrosion.; Poignée tournante Shimano Nexus pour faciliter le changement.; Carter de protection."
+      "description": "Tendeur de chain pour limiter l'entretien dû à son usure.; chain KMC traitée anticorrosion."
     },
     {
       "type": "chainrings",
@@ -130,27 +142,36 @@
       "description": "compatible siège bébé"
     },
     {
+      "type": "crankset",
+      "description": "crankset mono-plateau 40 teeth, cranks aluminium 170mm, et pignon de 18 teeth. Développements: 3m à 7.34m.; Ce système très pratique voire indispensable en ville permet de changer de speed à l'arrêt. De plus, ce système limite l'entretien ainsi que les déraillements.",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
       "type": "fender",
       "description": "avec fenders"
     },
     {
       "type": "fender",
-      "description": "fenders front et rear,"
+      "description": "fenders front et rear"
     },
     {
       "type": "fork",
       "description": "fork rigide; fork steel pour absorber les imperfections de la route afin d'apporter plus de confort lors du roulage."
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Grips ergonomiques pour plus de confort de position lors d'une utilisation régulière du vélo, équipés d'inserts pour y glisser des VIOO clips pour plus de visibilité latérale."
+    },
+    {
       "type": "handlebar",
-      "description": "handlebar (handlebar-potence) en aluminium finition chromée type hollandais pour apporter à une position droite très confortable.; stem aluminium de diameter 1\" (25.4mm) réglable en height pour apporter plus de confort.; Grips ergonomiques pour plus de confort de position lors d'une utilisation régulière du vélo, équipés d'inserts pour y glisser des VIOO clips pour plus de visibilité latérale.; La pression idéal en usage est comprise entre 3.5 et 4 bars.; Renfort anti-crevaison en nylon 1mm intégré à la bande de roulement du tyre.; Bandes réfléchissantes pour plus de visibilité.",
-      "dimensions": {
-        "diameter": 25.4
-      }
+      "description": "handlebar (handlebar-potence) en aluminium finition chromée type hollandais pour apporter à une position droite très confortable.; La pression idéal en usage est comprise entre 3.5 et 4 bars.; Renfort anti-crevaison en nylon 1mm intégré à la bande de roulement du tyre.; Bandes réfléchissantes pour plus de visibilité."
     },
     {
       "type": "hub",
-      "description": "hub à 7 speed intégrées Shimano Nexus.; crankset mono-plateau 40 teeth, cranks aluminium 170mm, et pignon de 18 teeth. Développements: 3m à 7.34m.; Ce système très pratique voire indispensable en ville permet de changer de speed à l'arrêt. De plus, ce système limite l'entretien ainsi que les déraillements."
+      "description": "lighting autonome par dynamo hub Shimano.; hub à 7 speed intégrées Shimano Nexus."
     },
     {
       "type": "hub",
@@ -161,11 +182,11 @@
     },
     {
       "type": "kickstand",
-      "description": "avec kickstand; kickstand latérale,; Carter de protection intégral autour de la chain, dessiné par nos ingénieurs, pour limiter les projections.; kickstand latérale renforcée pour plus de stabilité lors du stationnement du vélo, rack et basket/plateforme front chargés."
+      "description": "avec kickstand; kickstand latérale; Carter de protection intégral autour de la chain, dessiné par nos ingénieurs, pour limiter les projections.; kickstand latérale renforcée pour plus de stabilité lors du stationnement du vélo, rack et basket/plateforme front chargés."
     },
     {
       "type": "light",
-      "description": "lighting dynamo; lighting autonome par dynamo hub Shimano.; Avec l'lighting dynamo hub automatique AXA (il s'allume et règle son intensité en fonction des conditions de luminosité) front et rear, fini les piles et les batteries à charger front de partir, fini le bruit de frottement des dynamos \"bouteille\".; De plus le niveau d'intensité du phare augmente quand vous freinez de façon à vous signaler quand vous ralentissez et restent allumés quelques minutes à l'arrêt pour être toujours visible."
+      "description": "lighting dynamo; Avec l'lighting dynamo hub automatique AXA (il s'allume et règle son intensité en fonction des conditions de luminosité) front et rear, fini les piles et les batteries à charger front de partir, fini le bruit de frottement des dynamos \"bouteille\".; De plus le niveau d'intensité du phare augmente quand vous freinez de façon à vous signaler quand vous ralentissez et restent allumés quelques minutes à l'arrêt pour être toujours visible."
     },
     {
       "type": "pedals",
@@ -176,7 +197,7 @@
       "position": [
         "rear"
       ],
-      "description": "Catadioptre rear intégré au rack.; Bandes réfléchissantes sur tyres front et rear pour plus de visibilité en centre urbain quelquesoit les conditions extérieures.; rack rear soudé au frame équipé de tendeurs,"
+      "description": "Catadioptre rear intégré au rack.; Bandes réfléchissantes sur tyres front et rear pour plus de visibilité en centre urbain quelquesoit les conditions extérieures.; rack rear soudé au frame équipé de tendeurs"
     },
     {
       "type": "rim",
@@ -188,6 +209,10 @@
       "description": "double paroie"
     },
     {
+      "type": "saddle",
+      "description": "saddle large avec des duretés de mousse adaptées aux points de pression des fesses sur la saddle.; saddle réglée à une inclinaison de 10°. Possibilité de régler la saddle à l'aide du chariot.; Finition simili-cuir du plus bel effet !"
+    },
+    {
       "type": "seatpost",
       "description": "seat post en aluminium (diameter 28.6mm).",
       "dimensions": {
@@ -196,14 +221,21 @@
     },
     {
       "type": "seatpost-clamp",
-      "description": "seat clamp de diameter 35mm.; saddle large avec des duretés de mousse adaptées aux points de pression des fesses sur la saddle.; saddle réglée à une inclinaison de 10°. Possibilité de régler la saddle à l'aide du chariot.; Finition simili-cuir du plus bel effet !",
+      "description": "seat clamp de diameter 35mm.",
       "dimensions": {
         "diameter": 35
       }
     },
     {
+      "type": "shifter",
+      "description": "twist shifter; Il est actionné très simplement via une poignée tournante.; ATTENTION: ce système nécessite de cesser de pédaler (1 seconde) le temps de changer de speed.; twist shifter; Poignée tournante Shimano Nexus pour faciliter le changement.; Carter de protection."
+    },
+    {
       "type": "stem",
-      "description": "plongeurs"
+      "description": "plongeurs; stem aluminium de diameter 1\" (25.4mm) réglable en height pour apporter plus de confort.",
+      "dimensions": {
+        "diameter": 25.4
+      }
     },
     {
       "type": "tire",
@@ -219,10 +251,17 @@
     },
     {
       "type": "wheel",
-      "description": "wheels 28\" front et rear en aluminium double paroi 36 spokes, afin d'éviter les voiles récurrents ou déformation de rims dues aux chaussées mal entretenues.; Pourquoi ce choix de size de wheel? Pour que nos utilisateurs puissent bénéficier du meilleur confort et de la qualité de roulage que procurent cette size de wheel.; La wheel front est verrouillée avec un axle rapide vissé et la wheel rear serrée à l'aide de boulons afin d'être plus dissuasif contre le vol.",
+      "description": "wheels 28\" front et rear en aluminium double paroi 36 spokes, afin d'éviter les voiles récurrents ou déformation de rims dues aux chaussées mal entretenues.; Pourquoi ce choix de size de wheel? Pour que nos utilisateurs puissent bénéficier du meilleur confort et de la qualité de roulage que procurent cette size de wheel.",
       "dimensions": {
         "diameter": 622
       }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "front"
+      ],
+      "description": "La wheel front est verrouillée avec un axle rapide vissé et la wheel rear serrée à l'aide de boulons afin d'être plus dissuasif contre le vol."
     }
   ]
 }

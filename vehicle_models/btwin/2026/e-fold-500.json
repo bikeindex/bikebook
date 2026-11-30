@@ -61,6 +61,11 @@
       52
     ]
   },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Tourney",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "linear-pull",
@@ -75,7 +80,8 @@
     {
       "battery": {
         "capacity": 252,
-        "voltage": 36
+        "voltage": 36,
+        "removable": true
       },
       "rated_power": 250,
       "max_torque": 35,
@@ -84,6 +90,7 @@
           "mode": "assist",
           "availability": "stock",
           "range_claimed": 50,
+          "levels": 3,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -94,6 +101,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 88
+    },
+    {
+      "load": "gross",
       "weight": 110
     }
   ],
@@ -190,6 +201,10 @@
       "description": "saddle securisée"
     },
     {
+      "type": "shifter",
+      "description": "twist shifter; La transmission Shimano Tourney 6 speed à poignée tournante s'appuie sur un chainring de 52 teeth (cranks 170 mm) avec double carter anti-déraillement et une freewheel 14-28. Son étagement offre une réponse idéale en ville : le petit développement (28T / 2.96 m par tour) garantit des démarrages très faciles aux feux et en côte, tandis que le grand développement (14T / 5.90 m par tour) maintient une allure de croisière confortable à 25 km/h."
+    },
+    {
       "type": "stem",
       "description": "pliable, ajustable"
     },
@@ -207,21 +222,16 @@
       }
     },
     {
-      "type": "tire",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "Les wheels de 20 pouces reçoivent des rims en aluminium double paroi à flancs usinés pour une excellente rigidité. Les tyres Tanwall (20 x 1.75) au look vintage sont dotés de renforts anti-crevaison et de bandes réfléchissantes pour la sécurité de nuit. Une pression de 4.5 bars est préconisée pour optimiser le rendement du motor, préserver l'autonomie de la battery et limiter les risques de crevaison.",
-      "dimensions": {
-        "width": 44.45,
-        "diameter": 406
-      }
-    },
-    {
       "type": "unknown",
       "type_detail": "Folded lock",
       "description": "avec sangle"
+    },
+    {
+      "type": "wheel",
+      "description": "Les wheels de 20 pouces reçoivent des rims en aluminium double paroi à flancs usinés pour une excellente rigidité. Les tyres Tanwall (20 x 1.75) au look vintage sont dotés de renforts anti-crevaison et de bandes réfléchissantes pour la sécurité de nuit. Une pression de 4.5 bars est préconisée pour optimiser le rendement du motor, préserver l'autonomie de la battery et limiter les risques de crevaison.",
+      "dimensions": {
+        "diameter": 406
+      }
     }
   ]
 }
