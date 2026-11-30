@@ -47,14 +47,18 @@
       "position": [
         "front",
         "rear"
-      ],
-      "tire_width": 51
+      ]
     }
   ],
   "drivetrain": [
     "1-front",
     "7-rear"
   ],
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Tourney",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-hydraulic",
@@ -67,6 +71,9 @@
   "motors": [
     {
       "kind": "hub-drive",
+      "battery": {
+        "removable": true
+      },
       "rated_power": 250,
       "max_torque": 35,
       "operating_modes": [
@@ -84,6 +91,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 111
+    },
+    {
+      "load": "gross",
       "weight": 130
     }
   ],
@@ -175,25 +186,24 @@
       "description": "saddle securisée"
     },
     {
-      "type": "stem",
-      "description": "pliable, ajustable"
+      "type": "shifter",
+      "description": "twist shifter; La transmission Shimano Tourney 7 speed à poignée tournante s'appuie sur un chainring aluminium de 53 teeth (cranks 170 mm) avec double carter anti-déraillement, des pedals pliables et une cassette 11-28. Son étagement répond à toutes les situations urbaines : le grand pignon de 28T permet de démarrer sans forcer et d'aborder sereinement les côtes, tandis que le petit pignon de 11T offre une excellente speed de pointe sur le plat."
     },
     {
-      "type": "tire",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "Les wheels de 20 pouces reçoivent des rims en aluminium double paroi à flancs usinés et des hubs étanches. Elles sont équipées de tyres Schwalbe Big Apple (20 X 2.00) à bandes réfléchissantes. Grâce à leur grand volume d'air, ils font office de suspension naturelle : gonflez-les à 2 bars pour privilégier le confort d'amortissement, ou up to 4 bars pour maximiser le rendement et l'autonomie de la battery.",
-      "dimensions": {
-        "width": 50.8,
-        "diameter": 406
-      }
+      "type": "stem",
+      "description": "pliable, ajustable"
     },
     {
       "type": "unknown",
       "type_detail": "Folded lock",
       "description": "avec aimant , avec clip"
+    },
+    {
+      "type": "wheel",
+      "description": "Les wheels de 20 pouces reçoivent des rims en aluminium double paroi à flancs usinés et des hubs étanches. Elles sont équipées de tyres Schwalbe Big Apple (20 X 2.00) à bandes réfléchissantes. Grâce à leur grand volume d'air, ils font office de suspension naturelle : gonflez-les à 2 bars pour privilégier le confort d'amortissement, ou up to 4 bars pour maximiser le rendement et l'autonomie de la battery.",
+      "dimensions": {
+        "diameter": 406
+      }
     }
   ]
 }

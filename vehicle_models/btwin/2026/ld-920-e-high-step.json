@@ -53,10 +53,13 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
       "battery": {
         "capacity": 694,
         "voltage": 48,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "rated_power": 250,
       "max_torque": 65,
@@ -65,6 +68,7 @@
           "mode": "assist",
           "availability": "stock",
           "range_claimed": 130,
+          "levels": 4,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -74,7 +78,15 @@
   ],
   "weight_limits": [
     {
+      "load": "cargo",
+      "weight": 27
+    },
+    {
       "load": "payload",
+      "weight": 113
+    },
+    {
+      "load": "gross",
       "weight": 140
     }
   ],
@@ -147,7 +159,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale; Notre motor central OWURU est capable d'adapter automatiquement son rapport de speed en fonction du type de terrain et de l'effort du cycliste. Résultat : plus besoin de passer les speed, au moindre coup de pédale, une réponse fluide et instantanée.; motor central équipé d'un CVT (Continuous Variation transmission) que l'on retrouve sur certaines voitures hybrides.; torque motor 65 Nm constamment disponible.; Plusieurs capteurs (puissance, speed) pilotent le comportement du motor pour assurer un pédalage adaptatif et fluide.; Puissance nominale 250W; Puissance en pic 600W; Gear ratio du variateur 265%; Cadence de pédalage ajustable entre 40 et 90 rotations par minute.; IMPORTANT : attendre le démarrage du vélo front de pédaler."
+      "description": "mid-drive; Notre motor central OWURU est capable d'adapter automatiquement son rapport de speed en fonction du type de terrain et de l'effort du cycliste. Résultat : plus besoin de passer les speed, au moindre coup de pédale, une réponse fluide et instantanée.; motor central équipé d'un CVT (Continuous Variation transmission) que l'on retrouve sur certaines voitures hybrides.; torque motor 65 Nm constamment disponible.; Plusieurs capteurs (puissance, speed) pilotent le comportement du motor pour assurer un pédalage adaptatif et fluide.; Puissance nominale 250W; Puissance en pic 600W; Gear ratio du variateur 265%; Cadence de pédalage ajustable entre 40 et 90 rotations par minute.; IMPORTANT : attendre le démarrage du vélo front de pédaler."
     },
     {
       "type": "fender",
@@ -155,7 +167,7 @@
     },
     {
       "type": "fender",
-      "description": "Afin de pouvoir transporter ses affaires et rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble rack / garde boues dessinés exclusivement pour cette gamme de vélo.; rack permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages vendue chez DECATHLON.; Gardes boue aluminium fixés avec tringles rigides vissées pour une stabilité et solidité maximum."
+      "description": "Afin de pouvoir transporter ses affaires et rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble rack / garde boues dessinés exclusivement pour cette gamme de vélo."
     },
     {
       "type": "fork",
@@ -166,6 +178,11 @@
       "description": "Grâce à un tracker GPS intégré, localisez à tout moment votre vélo !; Moyennant la souscription d'une assurance exclusive LAKA via l'application Decathlon Geocover (ex-Mobility) /14€ maximum par mois/, bénéficiez d'une protection complète (accident, dégradation, vol, etc.) du vélo, et de ses accessories 7 jours/7, 24h/24 même sur la voie publique.; Si votre vélo n'est pas retrouvé après 48h, LAKA vous proposera, un vélo neuf de remplacement équivalent à celui que vous aviez."
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "grips ergonomiques confortables pour une prise en main naturelle."
+    },
+    {
       "type": "handlebar",
       "description": "handlebar \"oversize\"(31.8mm) semi relevé en aluminium.; width de handlebar 62 cm.",
       "dimensions": {
@@ -174,19 +191,44 @@
     },
     {
       "type": "headset",
-      "description": "headset head set semi intégré en 1 pouce 1/8; grips ergonomiques confortables pour une prise en main naturelle."
+      "description": "headset head set semi intégré en 1 pouce 1/8"
+    },
+    {
+      "type": "hub",
+      "description": "hubs à roulements à cartouches étanches pour une meilleure longévité.; Attaches front et rear vissées pour limiter le vol opportuniste de vos wheels."
     },
     {
       "type": "kickstand",
-      "description": "avec kickstand; La kickstand rear en aluminium résistante à 35 kg de charge garantit une meilleure stabilité du vélo lorsque celui-ci est chargé de sacoches sur le rack.; La kickstand rear ne touche pas les cranks lorsque l'on pousse le vélo vers l'front ou vers l'rear lors de manœuvres à l'arrêt."
+      "description": "avec kickstand"
+    },
+    {
+      "type": "kickstand",
+      "position": [
+        "rear"
+      ],
+      "description": "La kickstand rear en aluminium résistante à 35 kg de charge garantit une meilleure stabilité du vélo lorsque celui-ci est chargé de sacoches sur le rack.; La kickstand rear ne touche pas les cranks lorsque l'on pousse le vélo vers l'front ou vers l'rear lors de manœuvres à l'arrêt."
     },
     {
       "type": "light",
-      "description": "lighting front 30 lux powered by the battery du vélo. Homologation européenne. La width du faisceau associée à sa puissance donne un lighting efficace et confortable.; Angle du faisceau 40° horizontal et 18° vertical.; lighting rear 3 candelas powered by the battery du vélo. Homologation européenne. Angle de faisceau 220° horizontal et 20° vertical.; Temporisation 4 minutes après coupure d'énergie."
+      "position": [
+        "front"
+      ],
+      "description": "lighting front 30 lux powered by the battery du vélo. Homologation européenne. La width du faisceau associée à sa puissance donne un lighting efficace et confortable.; Angle du faisceau 40° horizontal et 18° vertical."
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "lighting rear 3 candelas powered by the battery du vélo. Homologation européenne. Angle de faisceau 220° horizontal et 20° vertical.; Temporisation 4 minutes après coupure d'énergie."
     },
     {
       "type": "pedals",
       "description": "plate; La cadence de pédalage représente la speed de rotation de vos jambes. Elle se mesure en RPM (nombre de rotations par minute).; En la réglant directement sur la commande, vous pouvez ainsi l'adapter pour avoir le juste pédalage qui vous correspond quel que soit le profil de la route.; La plage de réglage se situe entre 40 et 90 RPM.; Plus la valeur est élevée, plus les jambes tournent rapidement.; Pédale ville axle métal, corps aluminium.; Surface d'appui large et dessin assurant un bon confort et une bonne accroche de vos chaussures."
+    },
+    {
+      "type": "rack",
+      "description": "rack permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages vendue chez DECATHLON.; Gardes boue aluminium fixés avec tringles rigides vissées pour une stabilité et solidité maximum."
     },
     {
       "type": "rim",
@@ -199,14 +241,18 @@
     },
     {
       "type": "rim",
-      "description": "Dimensions des rims 25-622 (ETRTO).; hubs à roulements à cartouches étanches pour une meilleure longévité.; Attaches front et rear vissées pour limiter le vol opportuniste de vos wheels.; wheels front et rear à 32 spokes Inox pour éviter la corrosion.",
+      "description": "Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo.; Dimensions des rims 25-622 (ETRTO).",
       "dimensions": {
         "diameter": 622
       }
     },
     {
+      "type": "saddle",
+      "description": "La saddle B'TWIN 60° avec mousse à mémoire de forme vous garantit un bon confort lors de vos trajets."
+    },
+    {
       "type": "seatpost",
-      "description": "La saddle B'TWIN 60° avec mousse à mémoire de forme vous garantit un bon confort lors de vos trajets.; seat post en aluminium, graduée pour faciliter le réglage.; height seat post = 350 mm.; diameter collier = 32 mm.; diameter seat post = 31.6 mm.; Fixation de la seat post vissée pour limiter le risque de vol opportuniste.",
+      "description": "seat post en aluminium, graduée pour faciliter le réglage.; height seat post = 350 mm.; diameter collier = 32 mm.; diameter seat post = 31.6 mm.; Fixation de la seat post vissée pour limiter le risque de vol opportuniste.",
       "dimensions": {
         "length": 350,
         "diameter": 31.6
@@ -246,7 +292,10 @@
     },
     {
       "type": "wheel",
-      "description": "Les rims en aluminium double paroi anodisées vous garantissent une bonne solidité contre les chocs et vous assurent un bon rendement du vélo."
+      "position": [
+        "front"
+      ],
+      "description": "wheels front et rear à 32 spokes Inox pour éviter la corrosion."
     }
   ]
 }

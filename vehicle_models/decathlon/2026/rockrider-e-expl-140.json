@@ -9,7 +9,7 @@
   "propulsion": [
     "pedal-assist"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "mtb",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/rockrider-e-expl-140.jpg",
   "description": "Ce VTTAE est idéal pour progresser et découvrir de nouveaux horizons en randonnée tout terrain. Il est conçu pour vous aider à franchir le dénivelé des parcours vallonnés et de moyenne montagne\n\nAccessoires inclus\nVotre VTT est livré avec :",
@@ -18,6 +18,15 @@
     "2026": {
       "original_msrp": 149999,
       "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Bleu",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/rockrider-e-expl-140.jpg"
+        }
+      ],
       "url": "https://www.decathlon.fr/p/velo-vtt-electrique-randonnee-semi-rigide-29-cadre-aluminium-e-expl-140-bleu/359579/m8920242",
       "url_live": true
     }
@@ -78,6 +87,9 @@
     ]
   },
   "groupset": {
+    "manufacturer": "MicroShift",
+    "series": "Acolyte",
+    "description": "Microshift Acolyte X8",
     "electronic": false
   },
   "brakes": [
@@ -92,15 +104,20 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
       "battery": {
-        "capacity": 499
+        "capacity": 499,
+        "removable": true
       },
       "max_torque": 80,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 25,
           "range_claimed": 80,
+          "levels": 3,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -152,7 +169,7 @@
   "components": [
     {
       "type": "bellnoisemaker",
-      "description": "bell,"
+      "description": "bell"
     },
     {
       "type": "brake",
@@ -237,7 +254,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale; motor Vision M120; Position centrale; torque de 78 Nm; Capteur de torque; Arrêt de l'assistance électrique au-delà de 25 KM/h selon la réglementation européenne"
+      "description": "mid-drive; motor Vision M120; torque de 78 Nm; Capteur de torque"
     },
     {
       "type": "fork",
@@ -265,15 +282,19 @@
     },
     {
       "type": "light",
-      "description": "lights,"
+      "description": "lights"
     },
     {
       "type": "pedals",
       "description": "Plates en résine; et pedals."
     },
     {
+      "type": "saddle",
+      "description": "saddle VISION A059H"
+    },
+    {
       "type": "seatpost",
-      "description": "seat post télescopique compatible; rigide; saddle VISION A059H; seat post Zoom; Matière : Aluminium; diameter : 31.6 mm; length : S/M 350 mm, L/ XL 400 mm",
+      "description": "seat post télescopique compatible; rigide; seat post Zoom; Matière : Aluminium; diameter : 31.6 mm; length : S/M 350 mm, L/ XL 400 mm",
       "dimensions": {
         "diameter": 31.6
       }
@@ -307,7 +328,7 @@
     },
     {
       "type": "wheel",
-      "description": "wheel aluminium 29\"\" ZY 30 double paroi; internal width : 30 mm; catadioptres de wheels (réflecteurs)",
+      "description": "wheel aluminium 29\"\" ZY 30 double paroi; internal width : 30 mm; wheel reflectors,",
       "dimensions": {
         "diameter": 622,
         "inner_width": 30

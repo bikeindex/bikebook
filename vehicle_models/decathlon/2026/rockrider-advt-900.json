@@ -9,7 +9,7 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "road-bike-touring",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/rockrider-advt-900.jpg",
   "description": "Fiable et robuste, le ADVT900 sera votre compagnon de confiance pour vos voyages à vélo au long cours\n\nCapacité de charge de 170 kg\nCe vélo est homologué pour une charge maximale de 170kg.\nCette charge comprend : le poids du vélo (11,8kg) + le poids de l'utilisateur et de ses passagers + le poids de toute charge additionnelle (sacoches, panier...).\n\nPort USB intégré\nPort USB Cycle2Charge intégré dans la potence, idéal pour recharger vos appareils lors de longs voyages.\nPour une charge optimale, maintenez une vitesse supérieure à 21 km/h autant que possible. Port USB A\nIl est recommandé de recharger une batterie portable plutôt qu’un smartphone. En effet, les smartphones consomment de l'énergie même pendant la charge, ce qui peut limiter l'efficacité de leur recharge, d’autant plus que leurs systèmes de protection de charge sont souvent plus restrictifs.",
@@ -18,6 +18,15 @@
     "2026": {
       "original_msrp": 169999,
       "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Beige",
+          "colors": [
+            "brown"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/rockrider-advt-900.jpg"
+        }
+      ],
       "url": "https://www.decathlon.fr/p/velo-de-voyage-advt-900-beige/349946/m8826505",
       "url_live": true
     }
@@ -30,22 +39,20 @@
     {
       "bsd": 622,
       "position": [
+        "front"
+      ],
+      "tire_width": 47,
+      "axle_diameter": 12,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 622,
+      "position": [
         "rear"
       ],
       "tire_width": 47,
       "axle_diameter": 12,
       "axle_spacing": 142
-    },
-    {
-      "bsd": 622,
-      "position": [
-        "front"
-      ],
-      "tire_width": 47,
-      "axle": "thru_axle",
-      "axle_diameter": 12,
-      "axle_spacing": 100,
-      "axle_thread_pitch": 1.5
     }
   ],
   "drivetrain": [
@@ -83,6 +90,10 @@
     },
     {
       "load": "payload",
+      "weight": 152
+    },
+    {
+      "load": "gross",
       "weight": 170
     },
     {
@@ -182,11 +193,26 @@
     {
       "type": "gripstape",
       "type_detail": "Grips",
-      "description": "grips ergonomiques et bar-ends Herrmans Adrenalin.; headset avec butée de stabilisation afin d'éviter le basculement du vélo une fois en appui sur la kickstand."
+      "description": "grips ergonomiques et bar-ends Herrmans Adrenalin."
     },
     {
       "type": "handlebar",
       "description": "handlebar droit de 620 mm de large pour les tailles S et M et 660 mm pour les L et XL."
+    },
+    {
+      "type": "headset",
+      "description": "headset avec butée de stabilisation afin d'éviter le basculement du vélo une fois en appui sur la kickstand."
+    },
+    {
+      "type": "hub",
+      "description": "wheels DT SWISS axes thru et hubs dynamo; puissant et fiable, il produit une alimentation de 6V - 0.5A (3W) pour vos équipements électriques."
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "description": "hubs front dynamo Shutter Precision PD7, center lock, axle 12X100mm"
     },
     {
       "type": "hub",
@@ -194,10 +220,6 @@
         "rear"
       ],
       "description": "hubs rear DT swiss 370, center lock, axle 12X142mm"
-    },
-    {
-      "type": "hub",
-      "description": "puissant et fiable, il produit une alimentation de 6V - 0.5A (3W) pour vos équipements électriques."
     },
     {
       "type": "light",
@@ -247,10 +269,6 @@
         "width": 47,
         "diameter": 622
       }
-    },
-    {
-      "type": "wheel",
-      "description": "wheels DT SWISS axes thru et hubs dynamo; hubs front dynamo Shutter Precision PD7, center lock, axle 12X100mm"
     }
   ]
 }

@@ -32,20 +32,23 @@
   },
   "frame": {
     "material": "steel",
-    "top_tube": "horizontal"
+    "top_tube": "horizontal",
+    "seatpost_diameter": 25.4
   },
   "wheels": [
     {
       "bsd": 622,
       "position": [
         "front"
-      ]
+      ],
+      "tire_width": 32
     },
     {
       "bsd": 622,
       "position": [
         "rear"
       ],
+      "tire_width": 32,
       "cassette_interface": "freewheel"
     }
   ],
@@ -54,10 +57,22 @@
     "1-rear"
   ],
   "gearing": {
+    "front": [
+      44
+    ],
     "rear": [
       18
     ]
   },
+  "brakes": [
+    {
+      "type": "caliper",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "weight_limits": [
     {
       "load": "payload",
@@ -95,6 +110,10 @@
       "description": "avec bell"
     },
     {
+      "type": "bottom-bracket",
+      "description": "Bottom bracket THUN TOPAZ 119 mm"
+    },
+    {
       "type": "brake",
       "position": [
         "front",
@@ -108,7 +127,7 @@
         "front",
         "rear"
       ],
-      "description": "crankset en aluminium 44T avec crank de 170 mm"
+      "description": "brakes caliper route avec patins de brakes à cartridge rigide."
     },
     {
       "type": "chain",
@@ -126,8 +145,15 @@
       "description": "freewheel 18T et 30 cliquets type BMX"
     },
     {
+      "type": "crankset",
+      "description": "crankset en aluminium 44T avec crank de 170 mm",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
       "type": "fork",
-      "description": "fork rigide; frame en steel Hi Ten avec entraxe de 120 mm pour la wheel rear; fork en steel Hi Ten avec entraxe de 100 mm pour la wheel front; wheel double paroi 622x17C ETRTO qui permet d'y monter des tyres allant de 25 à 37 mm sur ce vélo; tyre 700x32 mm skinwall 30 TPI avec protection nylon contre la crevaison"
+      "description": "fork rigide; frame en steel Hi Ten avec entraxe de 120 mm pour la wheel rear; fork en steel Hi Ten avec entraxe de 100 mm pour la wheel front"
     },
     {
       "type": "handlebar",
@@ -149,7 +175,7 @@
     },
     {
       "type": "pedals",
-      "description": "plate; pedals grip 520 VTT; BOÎTIER DE PEDALIER THUN TOPAZ 119 mm; brakes caliper route avec patins de brakes à cartridge rigide."
+      "description": "plate; pedals grip 520 VTT"
     },
     {
       "type": "rim",
@@ -162,13 +188,39 @@
     },
     {
       "type": "saddle",
-      "description": "saddle Sport 100; seat post de 25.4 mm en aluminium avec chariot de saddle soudée ce qui ne permet pas d'orienté la saddle mais la rend beaucoup plus résistant dans le temps."
+      "description": "saddle Sport 100"
+    },
+    {
+      "type": "seatpost",
+      "description": "seat post de 25.4 mm en aluminium avec chariot de saddle soudée ce qui ne permet pas d'orienté la saddle mais la rend beaucoup plus résistant dans le temps.",
+      "dimensions": {
+        "diameter": 25.4
+      }
     },
     {
       "type": "stem",
       "description": "headset; stem 60 mm en aluminium",
       "dimensions": {
         "length": 60
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "tyre 700x32 mm skinwall 30 TPI avec protection nylon contre la crevaison",
+      "dimensions": {
+        "width": 32,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "wheel",
+      "description": "wheel double paroi 622x17C ETRTO qui permet d'y monter des tyres allant de 25 à 37 mm sur ce vélo",
+      "dimensions": {
+        "diameter": 622
       }
     }
   ]

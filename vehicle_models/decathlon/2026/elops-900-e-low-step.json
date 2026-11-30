@@ -2,6 +2,7 @@
   "schema_version": "2.2.0",
   "id": "m/decathlon/2026/elops-900-e-low-step",
   "manufacturer": "Decathlon",
+  "model_group": "Elops 900 E",
   "model": "Elops 900 E Low Step",
   "model_configuration": "complete",
   "type": "bike",
@@ -11,7 +12,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/decathlon/2026/elops-900-e-low-step.jpg",
-  "description": "Ce vélo à assistance électrique vous apportera du confort grâce à sa fourche suspendue et sa position droite du dos, typique des vélos hollandais. Son autonomie permet des déplacements de 60km à 90km\n\nContrôle de l'assistance\nUne console de contrôle LCD est accessible à gauche du guidon afin de vous facilitez le choix entre les 3 niveaux d'assistance sans le lâcher :\n\nAutres fonctionnalités de l'écran\nAutonomie restante en pourcentage.\nVitesse instantanée,\nDistance totale (ODO),\nDistance journalière (TRIP: remise à zéro en appuyant plusieurs secondes sur le bouton \"-\",\nDistance pouvant être parcourue avec l'autonomie restante en fonction du mode utilisé (TRIP TO GO\").\nVous pouvez également commander l'allumage des phares qui activera le rétroéclairage de l'écran.\nPort USB intégré sous l'écran pour maintenir le niveau de charge d'un smartphone ou de la batterie externe (accumulateur).\n\nAutonomie\nL'autonomie de la batterie d'une capacité de 417Wh permet de couvrir une distance min de 60km (mode 3 - POWER) et jusqu'à 90km max (mode 1 - ECO).\nCe vélo a passé le test R200 qui est un test normé mis au point par le motoriste BOSCH et qui permet de mesurer l'autonomie des vélos (à 200% d’assistance) afin de pouvoir comparer des vélos électriques entre eux.\nLe résultat du test R200 pour ce vélo est de 49,3 km\nNB: L'autonomie est susceptible de varier en fonction du poids transporté\n\nCadre\nPoids du cadre:\nEntre 4,3 kg et 4,4 kg en fonction des tailles et de la forme du cadre.\nColoris : bleu marine finition mate.\n\nVisibilité\nEclairage AXA à LED avant et arrière alimentées la batterie nécessitant l'allumage de l'écran de contrôle.\nEclairage avant intégré au cadre et éclairage arrière intégré au garde-boue arrière pour éviter la casse.\nIntensité d'éclairage de 20 LUX. Permet d'être vu à 150m à l'arrière et de voir à 30m à l'avant.\n\nDisponibilité des pièces\n10 ans de disponibilité des pièces électriques (moteur, batterie, éléments électriques ou équivalant).",
+  "description": "Ce vélo à assistance électrique vous apportera du confort grâce à sa fourche suspendue et sa position droite du dos, typique des vélos hollandais. Son autonomie permet des déplacements de 60km à 90km\n\nAutres fonctionnalités de l'écran\nAutonomie restante en pourcentage.\nVitesse instantanée,\nDistance totale (ODO),\nDistance journalière (TRIP: remise à zéro en appuyant plusieurs secondes sur le bouton \"-\",\nDistance pouvant être parcourue avec l'autonomie restante en fonction du mode utilisé (TRIP TO GO\").\nVous pouvez également commander l'allumage des phares qui activera le rétroéclairage de l'écran.\nPort USB intégré sous l'écran pour maintenir le niveau de charge d'un smartphone ou de la batterie externe (accumulateur).\n\nAutonomie\nL'autonomie de la batterie d'une capacité de 417Wh permet de couvrir une distance min de 60km (mode 3 - POWER) et jusqu'à 90km max (mode 1 - ECO).\nCe vélo a passé le test R200 qui est un test normé mis au point par le motoriste BOSCH et qui permet de mesurer l'autonomie des vélos (à 200% d’assistance) afin de pouvoir comparer des vélos électriques entre eux.\nLe résultat du test R200 pour ce vélo est de 49,3 km\nNB: L'autonomie est susceptible de varier en fonction du poids transporté\n\nDisponibilité des pièces\n10 ans de disponibilité des pièces électriques (moteur, batterie, éléments électriques ou équivalant).",
   "first_year": 2026,
   "years": {
     "2026": {
@@ -33,7 +34,9 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
-    "top_tube": "step_through"
+    "top_tube": "step_through",
+    "seatpost_diameter": 28.6,
+    "seatpost_clamp_diameter": 34.9
   },
   "suspension": {
     "front": {
@@ -61,6 +64,11 @@
     "1-front",
     "7-rear"
   ],
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Tourney",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-mechanical",
@@ -76,7 +84,8 @@
       "battery": {
         "capacity": 417,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "peak_power": 250,
       "max_torque": 35,
@@ -95,6 +104,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 99
+    },
+    {
+      "load": "gross",
       "weight": 125
     }
   ],
@@ -164,6 +177,10 @@
       "description": "câbles"
     },
     {
+      "type": "ebike-displayremote",
+      "description": "Une console de contrôle LCD est accessible à gauche du handlebar afin de vous facilitez le choix entre les 3 niveaux d'assistance sans le lâcher :"
+    },
+    {
       "type": "ebike-motor",
       "description": "wheel (hub), position rear; motor wheel rear brushless 36 volt, 250 Watt MAX (weight: 2.95kg). Equipé de notre nouveau DRIVER 2024 optimisant l'autonomie et l'assistance motor.; Il développe un torque motor maximum de 35 Nm. Cette valeur permet d'évaluer la facilité avec laquelle le vélo va passer certaines difficultés (une montée par exemple); Le motor est également couplé à un capteur de cadence qui permet de fournir l'assistance électrique sur base du mouvement de pédalage.; Mode Off - Désactivé (le motor ne fonctionne pas).; Mode 1 le motor amplifie votre puissance de pédalage de +100%; Mode 2 le motor amplifie votre puissance de pédalage de +220%; Mode 3 le motor amplifie votre puissance de pédalage de +330%; Mode \"Walk\" (Mode 1+ appuie de 5 sec sur le button \"+\") : il permet de vous accompagner quand vous marchez à côté; - motor axle 12mm, filetage 20 filets au pouce; front"
     },
@@ -187,8 +204,13 @@
       }
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "grips pourvues d'ergots permettant d'y fixer les lumières CL 500 ( référence : 8584259) pour plus de visibilité latérale en usage."
+    },
+    {
       "type": "handlebar",
-      "description": "handlebar de type hollandais et stem plongeur en aluminium (diameter 25.4mm / 1\" 1/8) réglable en height pour une position plus droite et plus confortable.; grips pourvues d'ergots permettant d'y fixer les lumières CL 500 ( référence : 8584259) pour plus de visibilité latérale en usage.",
+      "description": "handlebar de type hollandais et stem plongeur en aluminium (diameter 25.4mm / 1\" 1/8) réglable en height pour une position plus droite et plus confortable.",
       "dimensions": {
         "diameter": 25.4
       }
@@ -203,7 +225,14 @@
     },
     {
       "type": "light",
-      "description": "lighting front, lighting rear"
+      "description": "lighting front, lighting rear; lighting AXA à LED front et rear alimentées la battery nécessitant l'allumage de l'écran de contrôle.; Intensité d'lighting de 20 LUX. Permet d'être vu à 150m rear et de voir à 30m front."
+    },
+    {
+      "type": "light",
+      "position": [
+        "front"
+      ],
+      "description": "lighting front intégré au frame et lighting rear intégré au fenders rear pour éviter la casse."
     },
     {
       "type": "light",
@@ -215,7 +244,7 @@
     },
     {
       "type": "pedals",
-      "description": "classique; crankset mono-plateau 42 teeth, cranks aluminium 170mm, derailleur chape 7 speed actionné par poignée tournante. freewheel 7 speed Shimano TZ500-7 14x28, chain KMC Z7 RB anti-corrosion 114 maillons.; Développement: de 3.21m à 6.42m.; pedals ville en résine pour plus de confort au pédalage et plus légères que l'aluminium."
+      "description": "classique; pedals ville en résine pour plus de confort au pédalage et plus légères que l'aluminium."
     },
     {
       "type": "rack",
@@ -241,8 +270,26 @@
       "description": "double paroie"
     },
     {
+      "type": "saddle",
+      "description": "saddle large avec des mousses adaptées aux points de pression des fesses sur la saddle. Possibilité d'optimiser la position de la saddle grâce au chariot réglable."
+    },
+    {
       "type": "seatpost",
-      "description": "seat post en aluminium (diam. 28.6mm).; saddle large avec des mousses adaptées aux points de pression des fesses sur la saddle. Possibilité d'optimiser la position de la saddle grâce au chariot réglable.; seat clamp (diameter 34.9mm) verrouillé par vis pour éviter le vol opportuniste saddle/seat post."
+      "description": "seat post en aluminium (diam. 28.6mm).",
+      "dimensions": {
+        "diameter": 28.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "description": "seat clamp (diameter 34.9mm) verrouillé par vis pour éviter le vol opportuniste saddle/seat post.",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shifter",
+      "description": "twist shifter; crankset mono-plateau 42 teeth, cranks aluminium 170mm, derailleur chape 7 speed actionné par poignée tournante. freewheel 7 speed Shimano TZ500-7 14x28, chain KMC Z7 RB anti-corrosion 114 maillons.; Développement: de 3.21m à 6.42m."
     },
     {
       "type": "stem",

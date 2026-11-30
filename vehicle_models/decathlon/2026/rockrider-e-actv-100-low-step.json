@@ -94,7 +94,8 @@
       "battery": {
         "capacity": 356,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "peak_power": 250,
       "max_torque": 45,
@@ -102,6 +103,7 @@
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 25,
           "range_claimed": 70,
           "e_vehicle_classifications": [
             "evc/eu/epac"
@@ -113,6 +115,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 97
+    },
+    {
+      "load": "gross",
       "weight": 120
     }
   ],
@@ -138,6 +144,10 @@
     }
   ],
   "components": [
+    {
+      "type": "axle-nuts",
+      "description": "axle lock. Nécessite une clé Allen de 5mm (fournie) pour retirer la wheel front.; Compatible avec axle à attache rapide."
+    },
     {
       "type": "brake",
       "position": [
@@ -177,6 +187,10 @@
       }
     },
     {
+      "type": "chain",
+      "description": "- chain traitée anti-corrosion KMC Z6 CL573 avec maillon rapide"
+    },
+    {
       "type": "chainrings",
       "description": "mono chainring"
     },
@@ -194,7 +208,7 @@
       "position": [
         "rear"
       ],
-      "description": "à visser; - Pignons : 14/28; - chain traitée anti-corrosion KMC Z6 CL573 avec maillon rapide"
+      "description": "à visser; - Pignons : 14/28"
     },
     {
       "type": "derailleur",
@@ -206,7 +220,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "battery au lithium-ion 36v - 356 Wh.; Verrouillée dans le frame du vélo pour une meilleure intégration et protection.; Déverrouillage rapide par clé (3 clés fournies) pour la recharger. Poignée de transport intégrée.; Garantie 500 cycles de charge sans perte d'autonomie.; weight 2.3 kg; Peut-on rouler avec une battery déchargée ?; Oui. Si la battery est déchargée, weight du kit électrique rend le vélo moins roulant qu'un VTC traditionnel. Mais cela reste roulable pour dépanner.; Recharge complète en 4h30 avec charger 2A fourni.; La battery doit être extraite du vélo à l'aide des clés fournies pour pouvoir la recharger.; Compatible avec les chargeurs Rockrider 4A (Ref. : 8753941) pour une recharge plus rapide.; - Niveau de battery restant; - Lumières allumées ou non; Actions :; - Allumer / éteindre le vélo; - Sélectionner le mode d'assistance; - Allumer / éteindre les lumières; Connectez votre vélo à votre téléphone pour bénéficier des informations speed, distance, distance parcourue et parcours GPS."
+      "description": "battery au lithium-ion 36v - 356 Wh.; Verrouillée dans le frame du vélo pour une meilleure intégration et protection.; Déverrouillage rapide par clé (3 clés fournies) pour la recharger. Poignée de transport intégrée.; Garantie 500 cycles de charge sans perte d'autonomie.; weight 2.3 kg; Peut-on rouler avec une battery déchargée ?; Oui. Si la battery est déchargée, weight du kit électrique rend le vélo moins roulant qu'un VTC traditionnel. Mais cela reste roulable pour dépanner.; Recharge complète en 4h30 avec charger 2A fourni.; La battery doit être extraite du vélo à l'aide des clés fournies pour pouvoir la recharger.; Compatible avec les chargeurs Rockrider 4A (Ref. : 8753941) pour une recharge plus rapide.; Les batteries lithium-ion n’ont pas d’effet mémoire, elles peuvent donc être chargées à tout moment.; Il est conseillé de charger votre battery régulièrement front la décharge totale pour préserver ses bonnes performances.; - Niveau de battery restant; - Lumières allumées ou non; Actions :; - Allumer / éteindre le vélo; - Sélectionner le mode d'assistance; - Allumer / éteindre les lumières; Connectez votre vélo à votre téléphone pour bénéficier des informations speed, distance, distance parcourue et parcours GPS."
     },
     {
       "type": "ebike-charger",
@@ -214,11 +228,11 @@
     },
     {
       "type": "ebike-charger",
-      "description": "Quand recharger ma battery ?; Les batteries lithium-ion n’ont pas d’effet mémoire, elles peuvent donc être chargées à tout moment.; Il est conseillé de charger votre battery régulièrement front la décharge totale pour préserver ses bonnes performances."
+      "description": "Quand recharger ma battery ?"
     },
     {
       "type": "ebike-motor",
-      "description": "wheel (hub), position rear; motor wheel rear Rockrider brushless 36V.; Puissance max : 250W; torque max : 45 Nm; Idéal pour des terrains à dénivelé moyen, jusqu’à 10 % de pente et 500 m de dénivelé consécutif. Non recommandé pour les cols en montagne.; L’assistance électrique s'arrête au-delà de 25 km/h, conformément à la réglementation européenne."
+      "description": "wheel (hub), position rear; motor wheel rear Rockrider brushless 36V.; Puissance max : 250W; torque max : 45 Nm; Idéal pour des terrains à dénivelé moyen, jusqu’à 10 % de pente et 500 m de dénivelé consécutif. Non recommandé pour les cols en montagne.; motor. axle plein fixé avec écrou. Nécessite une clé plate de 19mm pour retirer la wheel rear."
     },
     {
       "type": "fender",
@@ -264,14 +278,14 @@
       "position": [
         "front"
       ],
-      "description": "hub front :; Roulements à cartridge étanche.; axle lock. Nécessite une clé Allen de 5mm (fournie) pour retirer la wheel front.; Compatible avec axle à attache rapide."
+      "description": "hub front :; Roulements à cartridge étanche."
     },
     {
       "type": "hub",
       "position": [
         "rear"
       ],
-      "description": "hub rear :; motor. axle plein fixé avec écrou. Nécessite une clé plate de 19mm pour retirer la wheel rear."
+      "description": "hub rear :"
     },
     {
       "type": "light",
@@ -300,6 +314,10 @@
     {
       "type": "saddle",
       "description": "saddle Rockrider Trekking.; Le réglage de la height de saddle se fait grâce à une clé Allen pour limiter le risque de vol de saddle. Si vous souhaitez une attache rapide, il est possible d'en installer une. Demandez conseil à votre vendeur."
+    },
+    {
+      "type": "shifter",
+      "description": "twist shifter; - Sélecteur de speed : poignée tournante; - Nombre de speed : 6 speed"
     },
     {
       "type": "spokes",
@@ -331,15 +349,11 @@
         "front",
         "rear"
       ],
-      "description": "tyres tout chemin Rockrider Trekking offrant une excellente protection anti crevaison (niveau maximum 4.5/5).; Dimensions : 700x47mm (ETRTO 47-622); Niveau de protection anti crevaison : 4.5/5; Type de protection : Double protection polyamide; Carcasse : 60 TPI; Pression recommandée : environ 3 bars.; size de tyre maximum compatible avec fenders : 700x47mm.",
+      "description": "tyres tout chemin Rockrider Trekking offrant une excellente protection anti crevaison (niveau maximum 4.5/5).; Dimensions : 700x47mm (ETRTO 47-622); Niveau de protection anti crevaison : 4.5/5; Type de protection : Double protection polyamide; Carcasse : 60 TPI; Pression recommandée : environ 3 bars.",
       "dimensions": {
         "width": 47,
         "diameter": 622
       }
-    },
-    {
-      "type": "tube",
-      "description": "Tube diagonal hydroformé."
     }
   ]
 }

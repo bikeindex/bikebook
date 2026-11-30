@@ -80,7 +80,8 @@
       "battery": {
         "capacity": 504,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "rated_power": 250,
       "max_torque": 45,
@@ -98,7 +99,15 @@
   ],
   "weight_limits": [
     {
+      "load": "cargo",
+      "weight": 27
+    },
+    {
       "load": "payload",
+      "weight": 127
+    },
+    {
+      "load": "gross",
       "weight": 150
     }
   ],
@@ -138,6 +147,10 @@
       "description": "avec bell"
     },
     {
+      "type": "bottom-bracket",
+      "description": "bottom bracket interne faisant office de capteur de torque et assurant un pédalage naturel."
+    },
+    {
       "type": "brake",
       "position": [
         "front",
@@ -162,6 +175,10 @@
       "description": "Diamètres de rotor 180 mm AR 160 mm AV."
     },
     {
+      "type": "chain",
+      "description": "- chain KMC 8.3 EPT avec attache rapide et traitement anti-rouille"
+    },
+    {
       "type": "chainrings",
       "description": "mono chainring"
     },
@@ -179,11 +196,11 @@
       "position": [
         "rear"
       ],
-      "description": "- Cassette 8 speed MICROSHIFT H081 11/36; - chain KMC 8.3 EPT avec attache rapide et traitement anti-rouille"
+      "description": "- Cassette 8 speed MICROSHIFT H081 11/36"
     },
     {
       "type": "crankset",
-      "description": "cranks aluminium de 170 mm de length.; bottom bracket interne faisant office de capteur de torque et assurant un pédalage naturel.",
+      "description": "cranks aluminium de 170 mm de length.",
       "dimensions": {
         "length": 170
       }
@@ -222,34 +239,64 @@
     },
     {
       "type": "fender",
-      "description": "Afin de pouvoir transporter ses affaires et rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble rack / fenders dessinés exclusivement pour cette gamme de vélo.; rack permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages Elops vendus chez DECATHLON.; Gardes boue fixés avec double tringle vissée pour une stabilité et solidité maximum."
+      "description": "Afin de pouvoir transporter ses affaires et rester propre et sec en toutes circonstances, le vélo est équipé d'un ensemble rack / fenders dessinés exclusivement pour cette gamme de vélo."
     },
     {
       "type": "fork",
       "description": "fork steel; frame aluminium de type 6061; Passage de câbles et gaines à l'intérieur du frame.; 1.9 kilogrammes."
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "grips ergonomiques confortables pour une prise en main naturelle."
+    },
+    {
       "type": "handlebar",
-      "description": "handlebar \"oversize\"(31.8mm) semi relevé en aluminium.; width de handlebar 62 cm.; stem \"oversize\" (31.8 mm) aluminium forgé en 1 pouce 1/8 avec un angle de +8°",
+      "description": "handlebar \"oversize\"(31.8mm) semi relevé en aluminium.; width de handlebar 62 cm.",
       "dimensions": {
         "diameter": 31.8
       }
     },
     {
       "type": "headset",
-      "description": "headset head set semi intégré en 1 pouce 1/8; grips ergonomiques confortables pour une prise en main naturelle."
+      "description": "headset head set semi intégré en 1 pouce 1/8"
     },
     {
       "type": "kickstand",
-      "description": "avec kickstand; La kickstand rear en aluminium résistante à 35 kg de charge garantie une meilleure stabilité du vélo lorsque celui ci est chargé de sacoches sur le rack.; La kickstand rear ne touche pas les cranks lorsque l'on pousse le vélo vers l'front ou vers l'rear lors de manœuvres à l'arrêt."
+      "description": "avec kickstand"
+    },
+    {
+      "type": "kickstand",
+      "position": [
+        "rear"
+      ],
+      "description": "La kickstand rear en aluminium résistante à 35 kg de charge garantie une meilleure stabilité du vélo lorsque celui ci est chargé de sacoches sur le rack.; La kickstand rear ne touche pas les cranks lorsque l'on pousse le vélo vers l'front ou vers l'rear lors de manœuvres à l'arrêt."
     },
     {
       "type": "light",
-      "description": "powered by the battery; L'lighting puissant powered by the battery du vélo vous garantie de voir et d'être vu en toutes circonstance afin de rouler en toute sécurité.; lighting front 30 Lux AXA BLUELINE qui permet de voir à 30 m être vu à 3000 m (test interne); lighting rear AXA BLUELINE qui permet d'ête vu à 600 m et 220°; L'ajout d'un condensateur permet au vélo de rester éclairé rear pendant 4 minutes à l'arrêt, même vélo éteint."
+      "description": "powered by the battery; L'lighting puissant powered by the battery du vélo vous garantie de voir et d'être vu en toutes circonstance afin de rouler en toute sécurité."
+    },
+    {
+      "type": "light",
+      "position": [
+        "front"
+      ],
+      "description": "lighting front 30 Lux AXA BLUELINE qui permet de voir à 30 m être vu à 3000 m (test interne)"
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "lighting rear AXA BLUELINE qui permet d'ête vu à 600 m et 220°; L'ajout d'un condensateur permet au vélo de rester éclairé rear pendant 4 minutes à l'arrêt, même vélo éteint."
     },
     {
       "type": "pedals",
       "description": "plate; pedals ville axle métal, corps aluminium.; Surface d'appui large et dessin assurant un bon confort et une bonne accroche de vos chaussures."
+    },
+    {
+      "type": "rack",
+      "description": "rack permettant de transporter up to 27 kg, dont un siège bébé. Le diameter des tubes de 12 mm permet de fixer l'ensemble de la gamme de bagages Elops vendus chez DECATHLON.; Gardes boue fixés avec double tringle vissée pour une stabilité et solidité maximum."
     },
     {
       "type": "rim",
@@ -261,8 +308,12 @@
       "description": "double paroie"
     },
     {
+      "type": "saddle",
+      "description": "saddle B'TWIN SPORT 500 en mousse vous garantissant un bon confort lors de vos trajets."
+    },
+    {
       "type": "seatpost",
-      "description": "saddle B'TWIN SPORT 500 en mousse vous garantissant un bon confort lors de vos trajets.; seat post en aluminium, graduée pour facilité le réglage.; height seat post = 350 mm.; diameter collier = 32 mm.; diameter seat post = 31.6 mm.; Fixation de la seat post vissée pour limiter le risque de vol opportuniste.",
+      "description": "seat post en aluminium, graduée pour facilité le réglage.; height seat post = 350 mm.; diameter collier = 32 mm.; diameter seat post = 31.6 mm.; Fixation de la seat post vissée pour limiter le risque de vol opportuniste.",
       "dimensions": {
         "length": 350,
         "diameter": 31.6
@@ -270,7 +321,13 @@
     },
     {
       "type": "stem",
-      "description": "headset"
+      "description": "headset; stem \"oversize\" (31.8 mm) aluminium forgé en 1 pouce 1/8 avec un angle de +8°",
+      "dimensions": {
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 8
+      }
     },
     {
       "type": "tire",

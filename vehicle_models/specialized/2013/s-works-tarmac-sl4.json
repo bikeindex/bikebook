@@ -11,37 +11,27 @@
   "primary_activity": "road-biking",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/specialized/2013/s-works-tarmac-sl4.jpg",
-  "description": "S-Works SL4 FACT 11r, FACT IS construction, compact race design, 1-3/8\" lower bearing, carbon OSBB",
+  "description": "S-Works SL4 FACT 11r, FACT IS construction, tapered/shaped HT, compact race design, 1-3/8\" lower HS bearing, carbon OSBB",
   "first_year": 2013,
   "final_year": 2013,
   "years": {
     "2013": {
-      "original_msrp": 900000,
-      "original_msrp_currency": "USD",
       "colorways": [
-        {
-          "name": "Black",
-          "colors": [
-            "black"
-          ]
-        },
         {
           "name": "Carbon Satin/Red Keyline",
           "colors": [
             "black",
             "red"
-          ]
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/specialized/2013/s-works-tarmac-sl4.jpg"
         }
       ],
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/specialized/2013/s_works_tarmac_sl4_black.json",
+      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/specialized/2013/s_works_tarmac_sl4_red.json",
       "url_live": false
     }
   },
   "frame": {
     "material": "composite",
-    "bottom_bracket": {
-      "shell": "BB30"
-    },
     "seatpost_diameter": 27.2,
     "seatpost_clamp_diameter": 32.6
   },
@@ -52,7 +42,6 @@
         "front"
       ],
       "tire_width": 23,
-      "tire_system": "tubular",
       "axle": "bolt_on"
     },
     {
@@ -60,8 +49,7 @@
       "position": [
         "rear"
       ],
-      "tire_width": 23,
-      "tire_system": "tubular"
+      "tire_width": 23
     }
   ],
   "drivetrain": [
@@ -75,7 +63,7 @@
     ],
     "rear": [
       11,
-      25
+      26
     ]
   },
   "groupset": {
@@ -95,8 +83,8 @@
   "components": [
     {
       "type": "bottom-bracket",
-      "manufacturer": "SRAM",
-      "description": "SRAM ceramic press in BB30 bearings"
+      "manufacturer": "CeramicSpeed",
+      "description": "Ceramic Speed, OSBB integrated ceramic, 30x42x7mm"
     },
     {
       "type": "brake",
@@ -105,12 +93,12 @@
         "rear"
       ],
       "manufacturer": "SRAM",
-      "description": "New SRAM Red"
+      "description": "New SRAM RED"
     },
     {
       "type": "brake-lever",
       "manufacturer": "SRAM",
-      "description": "New SRAM Red"
+      "description": "New SRAM RED"
     },
     {
       "type": "chain",
@@ -127,12 +115,11 @@
         "rear"
       ],
       "manufacturer": "SRAM",
-      "description": "SRAM Red 10-speed, 11-25"
+      "description": "New SRAM RED, 10-speed, 11-26"
     },
     {
       "type": "crankset",
-      "manufacturer": "SRAM",
-      "description": "New SRAM Red"
+      "description": "S-Works FACT carbon"
     },
     {
       "type": "derailleur",
@@ -141,11 +128,11 @@
         "rear"
       ],
       "manufacturer": "SRAM",
-      "description": "New SRAM Red"
+      "description": "New SRAM RED"
     },
     {
       "type": "fork",
-      "description": "S-Works FACT carbon, full monocoque, OS race for 1-3/8\" bearing"
+      "description": "S-Works Tarmac, FACT carbon, full monocoque, OS race for 1-3/8\" bearing"
     },
     {
       "type": "frame-protection",
@@ -155,7 +142,7 @@
       "type": "gripstape",
       "type_detail": "Bar Tape",
       "manufacturer": "Specialized",
-      "description": "Specialized Pro D2"
+      "description": "Specialized S-Works wrap"
     },
     {
       "type": "handlebar",
@@ -163,7 +150,7 @@
     },
     {
       "type": "headset",
-      "description": "1-1/8\" upper and 1-3/8\" lower Cr-Mo cartridge bearings, w/ 8mm carbon cone spacer and 20mm of carbon spacers"
+      "description": "1-1/8\" upper and 1-3/8\" lower stainless steel cartridge bearings, w/ 8mm carbon cone spacer and 20mm of carbon spacers"
     },
     {
       "type": "pedals",
@@ -171,18 +158,21 @@
     },
     {
       "type": "saddle",
-      "description": "Body Geometry Toupe Pro, carbon rails"
+      "description": "Body Geometry Toupé Pro, carbon rails, 143mm",
+      "dimensions": {
+        "width": 143
+      }
     },
     {
       "type": "seatpost",
-      "description": "S-Works SL FACT carbon, 27.2mm",
+      "description": "S-Works SL, FACT carbon, 27.2mm",
       "dimensions": {
         "diameter": 27.2
       }
     },
     {
       "type": "seatpost-clamp",
-      "description": "Forged alloy,Ti bolt and nut, 32.6mm",
+      "description": "Forged bolt and nut, 32.6mm",
       "dimensions": {
         "diameter": 32.6
       }
@@ -190,14 +180,11 @@
     {
       "type": "shifter",
       "manufacturer": "SRAM",
-      "description": "New SRAM Red"
+      "description": "New SRAM RED"
     },
     {
       "type": "stem",
-      "description": "New S-Works ProSet stem, 7050 3D forged, carbon-clip front cap/cone, 4-degree shim, CNC head bolts",
-      "angles": {
-        "angle": 4
-      }
+      "description": "New S-Works SL stem, 7050 3D-forged, CNC head bolts"
     },
     {
       "type": "tire",
@@ -205,11 +192,15 @@
         "front",
         "rear"
       ],
-      "description": "Turbo Tubular, 700x23c",
+      "description": "S-Works Turbo, BlackBelt, 220TPI, aramid bead, 700x23c",
       "dimensions": {
         "width": 23,
         "diameter": 622
       }
+    },
+    {
+      "type": "tube",
+      "description": "Turbo Ultralight, 60mm, presta"
     },
     {
       "type": "unknown",
@@ -229,8 +220,7 @@
         "front",
         "rear"
       ],
-      "manufacturer": "Zipp",
-      "description": "Zipp 404 Firecrest carbon tubular"
+      "description": "Roval Rapide CLX 40 with Ceramic Speed bearings"
     }
   ]
 }

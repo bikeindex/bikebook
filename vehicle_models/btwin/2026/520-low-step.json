@@ -11,7 +11,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/btwin/2026/520-low-step.jpg",
-  "description": "Pour rouler encore plus confortablement lors de vos trajets occasionnels en ville, ce vélo Elops vous propose également un niveau d'équipement complet.\n\nVisibilité\nEclairage autonome par lampes avant et arrière alimentées par dynamo bouteille.\nEclairages arrière intégré au garde-boue et au cadre pour l'avant pour éviter la casse.",
+  "description": "Pour rouler encore plus confortablement lors de vos trajets occasionnels en ville, ce vélo Elops vous propose également un niveau d'équipement complet.",
   "first_year": 2026,
   "years": {
     "2026": {
@@ -32,7 +32,9 @@
   },
   "frame": {
     "material": "steel",
-    "top_tube": "step_through"
+    "top_tube": "step_through",
+    "seatpost_diameter": 28.6,
+    "seatpost_clamp_diameter": 31.8
   },
   "wheels": [
     {
@@ -56,6 +58,14 @@
     "1-front",
     "6-rear"
   ],
+  "gearing": {
+    "front": [
+      40
+    ]
+  },
+  "groupset": {
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "linear-pull",
@@ -69,6 +79,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 81
+    },
+    {
+      "load": "gross",
       "weight": 100
     }
   ],
@@ -130,6 +144,17 @@
       "description": "compatible siège bébé"
     },
     {
+      "type": "crankset",
+      "description": "crankset mono-plateau 40 teeth, cranks steel 170mm, et freewheel 6 speed 14x28, chain KMC anti-corrosion.",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "derailleur",
+      "description": "transmission derailleur à chape 6 speed Btwin By Microshift."
+    },
+    {
       "type": "fender",
       "description": "avec fenders"
     },
@@ -146,8 +171,13 @@
       "description": "fork steel; fork steel pour absorber les imperfections de la route afin d'apporter plus de confort lors du roulage."
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Grips ergonomiques pour plus de confort de position lors d'une utilisation régulière, équipés d'inserts pour y glisser des VIOO clips pour plus de visibilité latérale.; Un ressort de rappel de direction a été ajouté entre la fork et le frame pour stabiliser votre vélo, basket/plateforme chargée, lors de son utilisation ou du stationnement."
+    },
+    {
       "type": "handlebar",
-      "description": "handlebar en steel type hollandais, stem plongeur (diameter 22.2mm) en aluminium réglable en height pour amener à une position droite très confortable.; Grips ergonomiques pour plus de confort de position lors d'une utilisation régulière, équipés d'inserts pour y glisser des VIOO clips pour plus de visibilité latérale.; Un ressort de rappel de direction a été ajouté entre la fork et le frame pour stabiliser votre vélo, basket/plateforme chargée, lors de son utilisation ou du stationnement.",
+      "description": "handlebar en steel type hollandais, stem plongeur (diameter 22.2mm) en aluminium réglable en height pour amener à une position droite très confortable.",
       "dimensions": {
         "diameter": 22.2
       }
@@ -162,7 +192,7 @@
     },
     {
       "type": "light",
-      "description": "lighting dynamo"
+      "description": "lighting dynamo; lighting autonome par lights front et rear alimentées par dynamo bouteille.; Eclairages rear intégré au fenders et au frame pour l'front pour éviter la casse."
     },
     {
       "type": "light",
@@ -170,7 +200,7 @@
     },
     {
       "type": "pedals",
-      "description": "classique; transmission derailleur à chape 6 speed Btwin By Microshift.; crankset mono-plateau 40 teeth, cranks steel 170mm, et freewheel 6 speed 14x28, chain KMC anti-corrosion.; Poignée tournante 6 speed Btwin By Microshift.; Développement: de 3.15m à 6.29m."
+      "description": "classique"
     },
     {
       "type": "rack",
@@ -196,8 +226,26 @@
       "description": "simple paroie"
     },
     {
+      "type": "saddle",
+      "description": "saddle large avec des duretés de mousse adaptées aux points de pression des fesses sur la saddle.; saddle réglée à une inclinaison de 12° pour plus de confort et chariot soudé pour plus de sécurité."
+    },
+    {
       "type": "seatpost",
-      "description": "seat post (diameter 28.6mm), réglable en height, et en steel pour absorber plus efficacement les vibrations et apporter plus de confort.; saddle large avec des duretés de mousse adaptées aux points de pression des fesses sur la saddle.; saddle réglée à une inclinaison de 12° pour plus de confort et chariot soudé pour plus de sécurité.; seat clamp (diameter 31.8mm) verrouillé par vis pour éviter le vol opportuniste saddle/seat post."
+      "description": "seat post (diameter 28.6mm), réglable en height, et en steel pour absorber plus efficacement les vibrations et apporter plus de confort.",
+      "dimensions": {
+        "diameter": 28.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "description": "seat clamp (diameter 31.8mm) verrouillé par vis pour éviter le vol opportuniste saddle/seat post.",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "shifter",
+      "description": "twist shifter; Poignée tournante 6 speed Btwin By Microshift.; Développement: de 3.15m à 6.29m."
     },
     {
       "type": "stem",
@@ -213,7 +261,14 @@
     },
     {
       "type": "wheel",
-      "description": "wheels de 28\" front et rear en aluminium simple paroi, 36 spokes; wheels de 26\" en size XS; Pourquoi ce choix?; Pour que nos utilisateurs bénéficient du meilleur confort et qualité de roulage que procure le 28\".; Les wheels front et rear sont serrées à l'aide de boulons afin d'être plus dissuasif contre le vol opportuniste.; Pour le transport aisé du vélo dans un véhicule par exemple, une clé plate (anglaise) de 15mm sera nécessaire au dévissage.; Axes de wheel front/rear filetés de 9mm"
+      "description": "wheels de 28\" front et rear en aluminium simple paroi, 36 spokes; wheels de 26\" en size XS; Pourquoi ce choix?; Pour que nos utilisateurs bénéficient du meilleur confort et qualité de roulage que procure le 28\".; Axes de wheel front/rear filetés de 9mm"
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "front"
+      ],
+      "description": "Les wheels front et rear sont serrées à l'aide de boulons afin d'être plus dissuasif contre le vol opportuniste.; Pour le transport aisé du vélo dans un véhicule par exemple, une clé plate (anglaise) de 15mm sera nécessaire au dévissage."
     }
   ]
 }

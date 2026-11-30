@@ -40,6 +40,9 @@
         "location": "downtube"
       }
     ],
+    "bottom_bracket": {
+      "spindle": "Shimano EP8"
+    },
     "seatpost_diameter": 31.6,
     "seatpost_clamp_diameter": 36
   },
@@ -61,7 +64,6 @@
       "position": [
         "front"
       ],
-      "tire_width": 61,
       "tire_system": "tubeless_ready",
       "axle_diameter": 15,
       "axle_spacing": 110
@@ -71,7 +73,6 @@
       "position": [
         "rear"
       ],
-      "tire_width": 61,
       "tire_system": "tubeless_ready"
     }
   ],
@@ -91,6 +92,7 @@
   "groupset": {
     "manufacturer": "Shimano",
     "series": "Cues",
+    "description": "SHIMANO CUES LinkGlide 11 speed",
     "electronic": false
   },
   "brakes": [
@@ -105,13 +107,23 @@
   ],
   "motors": [
     {
+      "id": "c/shimano/2022/ep600-du-ep600",
       "drive_wheel": "rear",
+      "manufacturer": "SHIMANO",
+      "model": "DU-EP600",
+      "model_group": "EP600",
       "kind": "mid-drive",
+      "spindle": "Shimano EP8",
+      "sensor_cadence": true,
+      "certifications": [
+        "UL 2849"
+      ],
       "water_rating": "IPX5",
       "battery": {
         "capacity": 630,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "rated_power": 250,
       "max_torque": 85,
@@ -245,7 +257,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "battery intégrée pour tube diagonal. Elle se caractérise par une conception compacte qui offre un centre de gravité abaissé pour des sensations plus naturelles en roulant; Marque : SHIMANO BT- EN806; Capacité : 630 Wh (36 V, 17.5 Ah); weight : 3.7 kg; Type : Lithium-ion; Recharge complète : 6 heures avec le charger 4A; Cycles de recharge : 1 000 (plus de 60 %); Température : de 0°C à + 40°C (pendant la charge), de -10°C à + 50°C (utilisation); résistance à l'eau : IPX5; battery complétement intégrée, à sortie verticale; Douille de direction conique; diameter de seat tube 31.6 mm; Fixation 1 porte bidon; Fabriqué au CANADA"
+      "description": "battery intégrée pour tube diagonal. Elle se caractérise par une conception compacte qui offre un centre de gravité abaissé pour des sensations plus naturelles en roulant; Marque : SHIMANO BT- EN806; Capacité : 630 Wh (36 V, 17.5 Ah); weight : 3.7 kg; Type : Lithium-ion; Recharge complète : 6 heures avec le charger 4A; Cycles de recharge : 1 000 (plus de 60 %); Température : de 0°C à + 40°C (pendant la charge), de -10°C à + 50°C (utilisation); résistance à l'eau : IPX5"
     },
     {
       "type": "ebike-charger",
@@ -253,16 +265,16 @@
     },
     {
       "type": "ebike-charger",
-      "description": "charger SHIMANO 4A EC-E8004; Adaptateur SM-BTE80; Outil SHIMANO pour branchement des câbles électriques; Votre VTT est livré avec bell, lights, catadioptres de wheels (réflecteurs) et pedals."
+      "description": "charger SHIMANO 4A EC-E8004; Adaptateur SM-BTE80; Outil SHIMANO pour branchement des câbles électriques; Votre VTT est livré avec bell, lights, wheel reflectors, pedals."
     },
     {
       "type": "ebike-displayremote",
       "manufacturer": "Shimano",
-      "description": "SHIMANO SC-EN600; Écran LCD couleur compact de 1.4\", installé en position centrale droite, protégé en cas de chute et de retournement du vélo.; Modes d'assistance : de 3 à 15 paramétrables; Profils utilisateurs : 2 profils (EXPL et FEEL paramétrés d'origine); Mode piéton : assistance à la marche avec 2 niveaux de puissance; Connecté via Bluetooth.; Commande séparée ergonomique (installée sur le côté gauche du handlebar) mod. SW- EN600-L"
+      "description": "SHIMANO SC-EN600; Écran LCD couleur compact de 1.4\", installé en mid-drive droite, protégé en cas de chute et de retournement du vélo.; Modes d'assistance : de 3 à 15 paramétrables; Profils utilisateurs : 2 profils (EXPL et FEEL paramétrés d'origine); Mode piéton : assistance à la marche avec 2 niveaux de puissance; Connecté via Bluetooth.; Commande séparée ergonomique (installée sur le côté gauche du handlebar) mod. SW- EN600-L"
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale; motor SHIMANO EP600; Position centrale; torque de 85 Nm; Puissance nominale 250W; Puissance Maximale 500W; Capteur de torque; Assistance max. 350 %; Arrêt de l'assistance électrique au-delà de 25 KM/h selon la réglementation européenne; weight motor : 3.0 Kg"
+      "description": "mid-drive; motor SHIMANO EP600; torque de 85 Nm; Puissance nominale 250W; Puissance Maximale 500W; Capteur de torque; Assistance max. 350 %; weight motor : 3.0 Kg"
     },
     {
       "type": "fork",
@@ -277,7 +289,7 @@
     {
       "type": "gripstape",
       "type_detail": "Grips",
-      "description": "Grips :; ROCKRIDER ERGO LOCK ON"
+      "description": "Grips :; ROCKRIDER ERGO LOCK ON; ROCKRIDER GRIP 500; 29\" x 2.4\"; TUBELESS READY; Tringle : souple; Carcasse : 60 TPI 1 pli; Flancs : Skinwall avec bande latérale anti-crevaison; Bande de roulement : Bi-gomme"
     },
     {
       "type": "handlebar",
@@ -354,19 +366,6 @@
       },
       "angles": {
         "angle": 0
-      }
-    },
-    {
-      "type": "tire",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "manufacturer": "Rockrider",
-      "description": "ROCKRIDER GRIP 500; 29\" x 2.4\"; TUBELESS READY; Tringle : souple; Carcasse : 60 TPI 1 pli; Flancs : Skinwall avec bande latérale anti-crevaison; Bande de roulement : Bi-gomme",
-      "dimensions": {
-        "width": 60.96,
-        "diameter": 622
       }
     },
     {

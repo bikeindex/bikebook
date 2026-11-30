@@ -9,8 +9,8 @@
   "propulsion": [
     "pedal-assist"
   ],
-  "primary_activity": "commuting",
-  "handlebar_type": "horizontal",
+  "primary_activity": "road-biking",
+  "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/van-rysel/2026/e-edr-af-sram-apex.jpg",
   "description": "Ce vélo de route électrique intègre le kit Mahle X35 et une batterie de 250Wh pour 100km d'autonomie. Sa transmission SRAM APEX 1x12S facilite vos montées raides sans vous pénaliser sur le plat.",
   "first_year": 2026,
@@ -18,6 +18,15 @@
     "2026": {
       "original_msrp": 249999,
       "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Rouge",
+          "colors": [
+            "red"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/van-rysel/2026/e-edr-af-sram-apex.jpg"
+        }
+      ],
       "url": "https://www.decathlon.fr/p/velo-de-route-electrique-sram-apex-1x12v-e-edr-af-rouge/366119/m8945475",
       "url_live": true
     }
@@ -112,6 +121,9 @@
   "motors": [
     {
       "kind": "hub-drive",
+      "battery": {
+        "removable": false
+      },
       "max_torque": 40,
       "operating_modes": [
         {
@@ -185,6 +197,14 @@
       "type": "axle-nuts",
       "type_detail": "Axles",
       "description": "axle thru, écrou"
+    },
+    {
+      "type": "axle-nuts",
+      "description": "axle front 12x100; axle rear spécifique",
+      "dimensions": {
+        "axle_diameter": 12,
+        "axle_spacing": 100
+      }
     },
     {
       "type": "bottom-bracket",
@@ -274,7 +294,7 @@
     },
     {
       "type": "fork",
-      "description": "fork full carbon; La géométrie du frame est typée endurance. Le plaisir de rouler est au cœur du programme de ce vélo.; Les soudures sont polies au niveau des jonctions les plus visibles pour plus d'élégance.; La fork est 100% carbon pour une précision de pilotage accrue. Elle dispose aussi d'œillets de fixations latéraux pour porter up to 4kg sur chaque fourreau.; Vous pourrez charger up to 10kg sur le porte bagage si vous souhaitez en installer un.; tyre clearance up to 700x35"
+      "description": "fork full carbon; La géométrie du frame est typée endurance. Le plaisir de rouler est au cœur du programme de ce vélo.; Les soudures sont polies au niveau des jonctions les plus visibles pour plus d'élégance.; La fork est 100% carbon pour une précision de pilotage accrue. Elle dispose aussi d'œillets de fixations latéraux pour porter up to 4kg sur chaque fourreau.; Vous pourrez charger up to 10kg sur le porte bagage si vous souhaitez en installer un."
     },
     {
       "type": "handlebar",
@@ -362,9 +382,8 @@
         "front",
         "rear"
       ],
-      "description": "wheels VAN RYSEL étudiée spécifiquement pour les VAE.; internal width 19C; axle front 12x100; axle rear spécifique",
+      "description": "tyre clearance up to 700x35; tyre VAN RYSEL de 32 mm, excellent compromis rendement et résistance. Nous estimons une durée de vie à 6000km dans des conditions d'usage normale sur la route.",
       "dimensions": {
-        "width": 100,
         "diameter": 622
       }
     },
@@ -380,7 +399,10 @@
     },
     {
       "type": "wheel",
-      "description": "wheel tubeless ready; Nous attirons votre attention : pensez à partir avec une clé de 17 pour pouvoir enlever votre wheel rear en cas de crevaison !; tyre VAN RYSEL de 32 mm, excellent compromis rendement et résistance. Nous estimons une durée de vie à 6000km dans des conditions d'usage normale sur la route."
+      "description": "wheels VAN RYSEL étudiée spécifiquement pour les VAE.; internal width 19C; wheel tubeless ready; Nous attirons votre attention : pensez à partir avec une clé de 17 pour pouvoir enlever votre wheel rear en cas de crevaison !",
+      "dimensions": {
+        "diameter": 622
+      }
     }
   ]
 }

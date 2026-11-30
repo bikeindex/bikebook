@@ -91,10 +91,13 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
       "battery": {
         "capacity": 504,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "peak_power": 250,
       "max_torque": 55,
@@ -114,6 +117,10 @@
   "weight_limits": [
     {
       "load": "payload",
+      "weight": 95
+    },
+    {
+      "load": "gross",
       "weight": 120
     }
   ],
@@ -229,7 +236,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "battery au lithium-ion 36v - 504 Wh.; Verrouillée dans le frame du vélo pour une meilleure intégration et protection.; Déverrouillage rapide par clé (3 clés fournies) pour la recharger. Poignée de transport intégrée.; weight 3.1 kg; Compatible avec une extension de battery de 360Wh, vendue séparément. Référence : 8655251; Recharge possible directement sur le vélo ou en dehors du vélo.; Recharge complète en 7h avec charger 2A fourni.; Compatible avec le charger Rockrider 4A pour une recharge plus rapide (Ref. : 8753941).; - pourcentage de battery; - autonomie restante estimée (en km); - distance parcourue sur le trajet (remise à 0 manuelle); - distance totale du vélo; Sélection du mode d'assistance grâce au sélecteur situé à côté de la poignée gauche du vélo.; Port USB (type USB-A) pour recharge d'un smartphone (courant 1.5 A).; 24.5 kg en size M avec battery; 21.4 kg en size M sans battery"
+      "description": "battery au lithium-ion 36v - 504 Wh.; Verrouillée dans le frame du vélo pour une meilleure intégration et protection.; Déverrouillage rapide par clé (3 clés fournies) pour la recharger. Poignée de transport intégrée.; weight 3.1 kg; Compatible avec une extension de battery de 360Wh, vendue séparément. Référence : 8655251; Recharge possible directement sur le vélo ou en dehors du vélo.; Recharge complète en 7h avec charger 2A fourni.; Compatible avec le charger Rockrider 4A pour une recharge plus rapide (Ref. : 8753941).; - pourcentage de battery; - autonomie restante estimée (en km); - distance parcourue sur le trajet (remise à 0 manuelle); - distance totale du vélo; Sélection du mode d'assistance grâce au sélecteur situé à côté de la poignée gauche du vélo.; Port USB (type USB-A) pour recharge d'un smartphone (courant 1.5 A)."
     },
     {
       "type": "ebike-charger",
@@ -237,7 +244,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "position centrale; Yamaha PW-C2; Puissance max : 250W; La puissance maximum (à équilibre thermique) est limitée par la norme vélo électrique. Tous les vélos ont la même puissance maximum.; torque max : 55 Nm; Le torque est un meilleur élément de comparaison des moteurs de vélos électriques. Le torque motor correspond à la force que le motor est capable d'exercer sur le crankset.; Arrêt de l'assistance électrique au-delà de 25 km/h selon la réglementation européenne.; Sur un motor central, la puissance de l'assistance est directement ajustée en fonction de votre effort :; - Lorsque la pente du chemin s'intensifie, le motor détecte que vous appuyez plus fort sur les pedals et vous assiste instantanément davantage.; - Lorsque vous ralentissez, le motor détecte que vous relâchez votre pédalage et réduit instantanément l’assistance.; Résultat : une assistance facile à prendre en main.; Gestion de l'assistance par capteur de torque.; Le motor central bénéficie comme vous, de la démultiplication de la transmission du vélo.; L'assistance est donc plus efficace en côte qu'un motor wheel de puissance équivalente.; L'efficacité énergétique du motor central est également meilleure que sur un motor wheel. L'autonomie du vélo est donc augmentée par rapport à un motor wheel associé à une battery équivalente.; - puissance motor & puissance utilisateur"
+      "description": "mid-drive; Yamaha PW-C2; Puissance max : 250W; La puissance maximum (à équilibre thermique) est limitée par la norme vélo électrique. Tous les vélos ont la même puissance maximum.; torque max : 55 Nm; Le torque est un meilleur élément de comparaison des moteurs de vélos électriques. Le torque motor correspond à la force que le motor est capable d'exercer sur le crankset.; Sur un motor central, la puissance de l'assistance est directement ajustée en fonction de votre effort :; - Lorsque la pente du chemin s'intensifie, le motor détecte que vous appuyez plus fort sur les pedals et vous assiste instantanément davantage.; - Lorsque vous ralentissez, le motor détecte que vous relâchez votre pédalage et réduit instantanément l’assistance.; Résultat : une assistance facile à prendre en main.; Gestion de l'assistance par capteur de torque.; Le motor central bénéficie comme vous, de la démultiplication de la transmission du vélo.; L'assistance est donc plus efficace en côte qu'un motor wheel de puissance équivalente.; L'efficacité énergétique du motor central est également meilleure que sur un motor wheel. L'autonomie du vélo est donc augmentée par rapport à un motor wheel associé à une battery équivalente.; - puissance motor & puissance utilisateur"
     },
     {
       "type": "fender",
@@ -354,6 +361,10 @@
         "width": 47,
         "diameter": 622
       }
+    },
+    {
+      "type": "tube",
+      "description": "Le tube principal est réalisé en moulage par gravité (gravity casting). Cette technologie permet de réaliser un tube principal de forme complexe et d'épaisseur variable. Cela nous permet de renforcer le tube là où c'est nécessaire pour assurer la rigidité et la résistance du frame."
     },
     {
       "type": "unknown",
