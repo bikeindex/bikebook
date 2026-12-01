@@ -12,18 +12,20 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/polygon/2020/path-e5-gent.png",
-  "description": "Explore the city with style and comfort. The Polygon 2020 PATH E5 GENT City E-Bike is your reliable companion for daily adventures.",
+  "description": "Eksplor kotamu dengan nyaman bersama PATH E5 GENT City E-Bike 2020 asli Indonesia. Siap menjadi teman setia dalam petualangan sehari-hari.",
   "first_year": 2020,
   "final_year": 2020,
   "years": {
     "2020": {
-      "original_msrp": 224900,
-      "original_msrp_currency": "USD",
+      "original_msrp": 2250000000,
+      "original_msrp_currency": "IDR",
       "colorways": [
         {
           "name": "Black",
           "colors": [
-            "black"
+            "black",
+            "teal",
+            "blue"
           ],
           "stock_photo": "https://bikebook.bikeindex.org/polygon/2020/path-e5-gent.png",
           "variants": [
@@ -42,7 +44,7 @@
           ]
         }
       ],
-      "url": "https://www.polygonbikes.com/path-e5-gent/",
+      "url": "https://www.polygonbikes.com/id/path-e5-gent/",
       "url_live": true
     }
   },
@@ -60,11 +62,24 @@
     {
       "bsd": 584,
       "position": [
-        "front",
+        "front"
+      ],
+      "tire_width": 61,
+      "tire_system": "tubeless_ready",
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 584,
+      "position": [
         "rear"
       ],
       "tire_width": 61,
-      "tire_system": "tubeless_ready"
+      "tire_system": "tubeless_ready",
+      "axle_diameter": 10,
+      "axle_spacing": 135
     }
   ],
   "drivetrain": [
@@ -91,7 +106,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
     }
   ],
   "motors": [
@@ -113,11 +129,7 @@
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock",
-          "max_speed": 32,
-          "e_vehicle_classifications": [
-            "evc/us/class-1"
-          ]
+          "availability": "stock"
         }
       ]
     }
@@ -126,7 +138,8 @@
     {
       "name": "S",
       "geometry": {
-        "stem_length": 60
+        "stem_length": 60,
+        "crank_length": 165
       }
     },
     {
@@ -145,6 +158,7 @@
         "bb_drop": 70,
         "bb_height": 287,
         "stem_length": 80,
+        "crank_length": 165,
         "rider_height_min": 1600,
         "rider_height_max": 1702
       }
@@ -165,6 +179,7 @@
         "bb_drop": 70,
         "bb_height": 287,
         "stem_length": 80,
+        "crank_length": 170,
         "total_weight": 19.9,
         "rider_height_min": 1702,
         "rider_height_max": 1803
@@ -173,9 +188,28 @@
   ],
   "components": [
     {
-      "type": "brake-lever",
+      "type": "brake",
+      "type_detail": "Brake Caliper",
+      "position": [
+        "front",
+        "rear"
+      ],
       "manufacturer": "Shimano",
-      "description": "SHIMANO BR-MT201"
+      "description": "SHIMANO MT200 DISC BRAKE"
+    },
+    {
+      "type": "brake-lever",
+      "description": "SET W ITH ABOVE"
+    },
+    {
+      "type": "brake-rotor",
+      "type_detail": "Rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO F: SM-RT10 160mm & R: RT-EM600 180mm CENTER-LOCK"
     },
     {
       "type": "chain",
@@ -188,12 +222,13 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "SHIMANO DEORE CS-HG500, 11-34T"
+      "description": "SHIMANO TIAGRA CS-HG500 11-34T"
     },
     {
       "type": "crankset",
       "type_detail": "Crank",
-      "description": "CHAINWHEEL SHIMANO FC-E5010 170MM (43-49MM) 175MM (52MM), CHAINRING SHIMANO SM-CRE50 44T"
+      "manufacturer": "Shimano",
+      "description": "SHIMANO FC-E5010 44T, 165mm (XS, S, M) / 170mm (L), MAX: 44T"
     },
     {
       "type": "derailleur",
@@ -201,7 +236,7 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "SHIMANO DEORE RD-6000SGS"
+      "description": "SHIMANO DEORE RDT6000 DIRECT ATTACH"
     },
     {
       "type": "ebike-battery",
@@ -214,28 +249,39 @@
       "description": "SHIMANO CYCLE COMPUTER SC-E7000 W / SW ITCH SW -E6060"
     },
     {
-      "type": "ebike-motor",
-      "manufacturer": "Shimano",
-      "description": "(MID MOTOR) SHIMANO DRIVE UNIT DU-E5000"
-    },
-    {
       "type": "fork",
-      "description": "FULL CARBON RIGID FORK"
+      "description": "ACX CARBON RIGID TREKKING FORK"
     },
     {
       "type": "handlebar",
-      "description": "ENTITY XPERT, ALLOY, 700MM",
+      "description": "ENTITY EXPERT ALLOY, W: 680mm, BB: 31.8mm, R/D: 0mm, B: 6degree",
       "dimensions": {
-        "width": 700
+        "width": 680,
+        "diameter": 31.8
       }
     },
     {
       "type": "headset",
-      "description": "ZS 44/28.6 | ZS 56/40"
+      "description": "ZERO STACK (ZS) SEALED BEARING FOR TAPER HEAD TUBE, ZS 44/28.6 | ZS 56/40"
+    },
+    {
+      "type": "hub",
+      "description": "F: ALLOY THRU AXLE 12x100mm 32H SEALED BEARING CENTER-LOCK / R: ALLOY QRx135mm 32H SEALED BEARING CENTER-LOCK",
+      "dimensions": {
+        "axle_diameter": 12,
+        "axle_spacing": 100
+      }
     },
     {
       "type": "pedals",
-      "description": "FLAT ALLOY PEDAL"
+      "description": "PP PEDALS W / REFLECTOR"
+    },
+    {
+      "type": "rim",
+      "description": "ALLOY DOUBLE W ALL 584-30 FOR TYRE 584-54/76",
+      "dimensions": {
+        "diameter": 584
+      }
     },
     {
       "type": "saddle",
@@ -257,12 +303,19 @@
     {
       "type": "shifter",
       "manufacturer": "Shimano",
-      "description": "SHIMANO DEORE SL-6000-R"
+      "description": "SHIMANO SL-M4100-R, 1x10-SPEED TRIGGER"
     },
     {
       "type": "stem",
       "type_detail": "Handlestem",
-      "description": "ENTITY XPERT, ALLOY, 60MM (XS-S), 80MM (M-L)"
+      "description": "ENTITY XPERT ALLOY, EXT: 60mm, BB: 31.8mm, R/D: 7degree",
+      "dimensions": {
+        "length": 60,
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 7
+      }
     },
     {
       "type": "tire",
@@ -280,7 +333,322 @@
     {
       "type": "wheel",
       "type_detail": "Wheel Set",
-      "description": "ALLOY DOUBLE WALL RIMS WITH ALLOY HUB (TUBELESS READY)"
+      "description": "ALLOY DOUBLE WALL"
     }
-  ]
+  ],
+  "market_variants": {
+    "CA": {
+      "markets": [
+        "CA"
+      ],
+      "description": "Explore the city with style and comfort. The Polygon 2020 Path E5 Gent City E-Bike is your reliable companion for daily adventures at CA.",
+      "years": {
+        "2026": {
+          "original_msrp": 224900,
+          "original_msrp_currency": "CAD",
+          "colorways": [
+            {
+              "name": "Black",
+              "colors": [
+                "black"
+              ],
+              "stock_photo": "https://bikebook.bikeindex.org/polygon/2020/path-e5-gent.png",
+              "variants": [
+                {
+                  "sku": "502694004",
+                  "size": "S"
+                },
+                {
+                  "sku": "502694005",
+                  "size": "M"
+                },
+                {
+                  "sku": "502694006",
+                  "size": "L"
+                }
+              ]
+            }
+          ],
+          "url": "https://www.polygonbikes.com/ca/path-e5-gent-2020/",
+          "url_live": true
+        },
+        "2020": {
+          "original_msrp": null,
+          "original_msrp_currency": null,
+          "colorways": null,
+          "url": null,
+          "url_live": null
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "max_speed": 32,
+              "e_vehicle_classifications": [
+                "evc/ca/power-assisted-bicycle"
+              ]
+            }
+          }
+        }
+      },
+      "components": [
+        {
+          "type": "brake-lever",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO BR-MT201"
+        },
+        {
+          "type": "chain",
+          "manufacturer": "KMC",
+          "description": "KMC X10E"
+        },
+        {
+          "type": "cogcassettefreewheel",
+          "position": [
+            "rear"
+          ],
+          "manufacturer": "Shimano",
+          "description": "SHIMANO DEORE CS-HG500, 11-34T"
+        },
+        {
+          "type": "crankset",
+          "type_detail": "Crank",
+          "description": "CHAINWHEEL SHIMANO FC-E5010 170MM (43-49MM) 175MM (52MM), CHAINRING SHIMANO SM-CRE50 44T"
+        },
+        {
+          "type": "derailleur",
+          "position": [
+            "rear"
+          ],
+          "manufacturer": "Shimano",
+          "description": "SHIMANO DEORE RD-6000SGS"
+        },
+        {
+          "type": "ebike-battery",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO BT-E8010, 504W h"
+        },
+        {
+          "type": "ebike-displayremote",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO CYCLE COMPUTER SC-E7000 W / SW ITCH SW -E6060"
+        },
+        {
+          "type": "ebike-motor",
+          "manufacturer": "Shimano",
+          "description": "(MID MOTOR) SHIMANO DRIVE UNIT DU-E5000"
+        },
+        {
+          "type": "fork",
+          "description": "FULL CARBON RIGID FORK"
+        },
+        {
+          "type": "handlebar",
+          "description": "ENTITY XPERT, ALLOY, 700MM",
+          "dimensions": {
+            "width": 700
+          }
+        },
+        {
+          "type": "headset",
+          "description": "ZS 44/28.6 | ZS 56/40"
+        },
+        {
+          "type": "pedals",
+          "description": "FLAT ALLOY PEDAL"
+        },
+        {
+          "type": "saddle",
+          "description": "ENTITY SADDLE, STEEL RAIL"
+        },
+        {
+          "type": "seatpost",
+          "description": "ENTITY XPERT, ALLOY, 27.2X300MM",
+          "dimensions": {
+            "length": 300,
+            "diameter": 27.2
+          }
+        },
+        {
+          "type": "sensor",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO SPEED SENSOR UNIT"
+        },
+        {
+          "type": "shifter",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO DEORE SL-6000-R"
+        },
+        {
+          "type": "stem",
+          "type_detail": "Handlestem",
+          "description": "ENTITY XPERT, ALLOY, 60MM (XS-S), 80MM (M-L)"
+        },
+        {
+          "type": "tire",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "manufacturer": "Schwalbe",
+          "description": "SCHWALBE SUPER MOTO-X 27.5”X2.40",
+          "dimensions": {
+            "width": 60.96,
+            "diameter": 584
+          }
+        },
+        {
+          "type": "wheel",
+          "type_detail": "Wheel Set",
+          "description": "ALLOY DOUBLE WALL RIMS WITH ALLOY HUB (TUBELESS READY)"
+        }
+      ],
+      "final_year": null
+    },
+    "US": {
+      "markets": [
+        "US"
+      ],
+      "description": "Explore the city with style and comfort. The Polygon 2020 PATH E5 GENT City E-Bike is your reliable companion for daily adventures at US.",
+      "years": {
+        "2020": {
+          "original_msrp": 224900,
+          "original_msrp_currency": "USD",
+          "colorways": {
+            "Black": {
+              "colors": [
+                "black"
+              ]
+            }
+          },
+          "url": "https://www.polygonbikes.com/us/path-e5-gent/"
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "max_speed": 32,
+              "e_vehicle_classifications": [
+                "evc/us/class-1"
+              ]
+            }
+          }
+        }
+      },
+      "components": [
+        {
+          "type": "brake-lever",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO BR-MT201"
+        },
+        {
+          "type": "chain",
+          "manufacturer": "KMC",
+          "description": "KMC X10E"
+        },
+        {
+          "type": "cogcassettefreewheel",
+          "position": [
+            "rear"
+          ],
+          "manufacturer": "Shimano",
+          "description": "SHIMANO DEORE CS-HG500, 11-34T"
+        },
+        {
+          "type": "crankset",
+          "type_detail": "Crank",
+          "description": "CHAINWHEEL SHIMANO FC-E5010 170MM (43-49MM) 175MM (52MM), CHAINRING SHIMANO SM-CRE50 44T"
+        },
+        {
+          "type": "derailleur",
+          "position": [
+            "rear"
+          ],
+          "manufacturer": "Shimano",
+          "description": "SHIMANO DEORE RD-6000SGS"
+        },
+        {
+          "type": "ebike-battery",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO BT-E8010, 504W h"
+        },
+        {
+          "type": "ebike-displayremote",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO CYCLE COMPUTER SC-E7000 W / SW ITCH SW -E6060"
+        },
+        {
+          "type": "ebike-motor",
+          "manufacturer": "Shimano",
+          "description": "(MID MOTOR) SHIMANO DRIVE UNIT DU-E5000"
+        },
+        {
+          "type": "fork",
+          "description": "FULL CARBON RIGID FORK"
+        },
+        {
+          "type": "handlebar",
+          "description": "ENTITY XPERT, ALLOY, 700MM",
+          "dimensions": {
+            "width": 700
+          }
+        },
+        {
+          "type": "headset",
+          "description": "ZS 44/28.6 | ZS 56/40"
+        },
+        {
+          "type": "pedals",
+          "description": "FLAT ALLOY PEDAL"
+        },
+        {
+          "type": "saddle",
+          "description": "ENTITY SADDLE, STEEL RAIL"
+        },
+        {
+          "type": "seatpost",
+          "description": "ENTITY XPERT, ALLOY, 27.2X300MM",
+          "dimensions": {
+            "length": 300,
+            "diameter": 27.2
+          }
+        },
+        {
+          "type": "sensor",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO SPEED SENSOR UNIT"
+        },
+        {
+          "type": "shifter",
+          "manufacturer": "Shimano",
+          "description": "SHIMANO DEORE SL-6000-R"
+        },
+        {
+          "type": "stem",
+          "type_detail": "Handlestem",
+          "description": "ENTITY XPERT, ALLOY, 60MM (XS-S), 80MM (M-L)"
+        },
+        {
+          "type": "tire",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "manufacturer": "Schwalbe",
+          "description": "SCHWALBE SUPER MOTO-X 27.5”X2.40",
+          "dimensions": {
+            "width": 60.96,
+            "diameter": 584
+          }
+        },
+        {
+          "type": "wheel",
+          "type_detail": "Wheel Set",
+          "description": "ALLOY DOUBLE WALL RIMS WITH ALLOY HUB (TUBELESS READY)"
+        }
+      ]
+    }
+  }
 }
