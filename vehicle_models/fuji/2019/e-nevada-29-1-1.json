@@ -35,6 +35,9 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "A1-SL Aluminum",
+    "bottom_bracket": {
+      "spindle": "square taper"
+    },
     "headset": "ZS44/28.6 | ZS56/40",
     "seatpost_diameter": 30.9
   },
@@ -105,14 +108,26 @@
   ],
   "motors": [
     {
+      "id": "c/bafang/m400-mm-g330-250-c",
       "drive_wheel": "rear",
       "manufacturer": "Bafang",
-      "model": "M400",
+      "model": "MM G330.250.C",
+      "model_group": "M400",
       "kind": "mid-drive",
+      "spindle": "square taper",
+      "sensor_cadence": true,
+      "sensor_torque": "bottom_bracket_spindle",
+      "certifications": [
+        "EN 14764",
+        "CE",
+        "RoHS"
+      ],
+      "water_rating": "IPX5",
       "battery": {
         "capacity": 417
       },
       "rated_power": 250,
+      "max_torque": 80,
       "operating_modes": [
         {
           "mode": "assist",

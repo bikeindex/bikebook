@@ -5,23 +5,20 @@
   "model_group": "Gili",
   "model": "Gili Velo",
   "model_configuration": "complete",
-  "markets": [
-    "US"
-  ],
   "type": "bike",
   "propulsion": [
     "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
-  "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo-us.png",
-  "description": "Enjoy the ease and comfort of the Polygon 2023 GILI VELO Electric Mini Velo. It's compact, lightweight, and perfect for city adventures at US!",
+  "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo.png",
+  "description": "Rasakan kenyamanan dan kepraktisan dengan GILI VELO Electric Mini Velo 2023 asli Indonesia. Ringkas, ringan, dan ideal untuk petualangan kota Anda!",
   "first_year": 2023,
-  "final_year": 2023,
+  "final_year": 2026,
   "years": {
-    "2023": {
-      "original_msrp": 134900,
-      "original_msrp_currency": "USD",
+    "2026": {
+      "original_msrp": 1280000000,
+      "original_msrp_currency": "IDR",
       "colorways": [
         {
           "name": "Light Brown",
@@ -30,7 +27,7 @@
             "black",
             "green"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo-us.png",
+          "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo.png",
           "variants": [
             {
               "sku": "502984001",
@@ -45,7 +42,7 @@
             "black",
             "teal"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo-us-white.png",
+          "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo-white.png",
           "variants": [
             {
               "sku": "502984002",
@@ -54,9 +51,10 @@
           ]
         }
       ],
-      "url": "https://www.polygonbikes.com/us/gili-velo-2023/",
+      "url": "https://www.polygonbikes.com/id/gili-velo-2023-2023/",
       "url_live": true
-    }
+    },
+    "2023": {}
   },
   "frame": {
     "material": "aluminum",
@@ -126,14 +124,32 @@
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 85
         }
       ]
     }
   ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "reach": 412.5,
+        "stack": 567.9,
+        "top_tube_effective": 570,
+        "seat_tube_ct": 360,
+        "head_angle": 70,
+        "seat_angle": 74.5,
+        "head_tube": 250,
+        "chainstay": 400,
+        "wheelbase": 1078.5,
+        "standover": 594,
+        "bb_drop": 35,
+        "bb_height": 290,
+        "rider_height_min": 1499,
+        "rider_height_max": 1753
+      }
     }
   ],
   "components": [
@@ -296,5 +312,92 @@
       "type_detail": "Wheel Set",
       "description": "XL2 TUBELESS READY"
     }
-  ]
+  ],
+  "market_variants": {
+    "CA": {
+      "markets": [
+        "CA"
+      ],
+      "description": "Enjoy the ease and comfort of the Polygon 2023 GILI VELO Electric Mini Velo. It's compact, lightweight, and perfect for city adventures at CA!",
+      "years": {
+        "2026": {
+          "url": "https://www.polygonbikes.com/ca/gili-velo-2023/",
+          "original_msrp": null,
+          "original_msrp_currency": null
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "e_vehicle_classifications": [
+                "evc/ca/power-assisted-bicycle"
+              ],
+              "max_speed": null,
+              "range_claimed": null
+            }
+          }
+        }
+      },
+      "final_year": null
+    },
+    "US": {
+      "markets": [
+        "US"
+      ],
+      "description": "Enjoy the ease and comfort of the Polygon 2023 GILI VELO Electric Mini Velo. It's compact, lightweight, and perfect for city adventures at US!",
+      "final_year": 2023,
+      "years": {
+        "2023": {
+          "original_msrp": 134900,
+          "original_msrp_currency": "USD",
+          "colorways": [
+            {
+              "name": "Light Brown",
+              "colors": [
+                "brown",
+                "black",
+                "green"
+              ],
+              "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo.png",
+              "variants": [
+                {
+                  "sku": "502984001",
+                  "size": "One Size"
+                }
+              ]
+            },
+            {
+              "name": "White",
+              "colors": [
+                "white",
+                "black",
+                "teal"
+              ],
+              "stock_photo": "https://bikebook.bikeindex.org/polygon/2023/gili-velo-us-white.png",
+              "variants": [
+                {
+                  "sku": "502984002",
+                  "size": "One Size"
+                }
+              ]
+            }
+          ],
+          "url": "https://www.polygonbikes.com/us/gili-velo-2023/",
+          "url_live": true
+        },
+        "2026": false
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "max_speed": null,
+              "range_claimed": null
+            }
+          }
+        }
+      }
+    }
+  }
 }

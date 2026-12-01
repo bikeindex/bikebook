@@ -18,8 +18,11 @@
   "stock_photo": "https://bikebook.bikeindex.org/ezee/2022/raptor-us.png",
   "description": "Full Suspension Electric Bike",
   "first_year": 2022,
-  "final_year": 2025,
   "years": {
+    "2026": {
+      "url": "https://www.ezeebike.com/product/raptor/",
+      "url_live": true
+    },
     "2025": {
       "url": "https://index.commoncrawl.org/CC-MAIN-2025-26/20250616115739/https://www.ezeebike.com/product/raptor/",
       "url_live": false
@@ -42,10 +45,17 @@
     {
       "bsd": 559,
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "tire_width": 44
+    },
+    {
+      "bsd": 559,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 44,
+      "cassette_interface": "freewheel"
     }
   ],
   "drivetrain": [
@@ -53,7 +63,7 @@
     "9-rear"
   ],
   "groupset": {
-    "manufacturer": "DNP",
+    "manufacturer": "Shimano",
     "series": "Alivio",
     "electronic": false
   },
@@ -122,10 +132,27 @@
       "description": "Magura hydraulic brakes, Front 160mm,, Rear 180mm"
     },
     {
-      "type": "derailleur",
-      "type_detail": "Gears",
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC Z99RB Rust buster chain"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "type_detail": "Freewheel",
+      "position": [
+        "rear"
+      ],
       "manufacturer": "DNP",
-      "description": "DNP 9 Speed freewheel, Shimano Alivio derailleur and shifter, KMC Z99RB Rust buster chain"
+      "description": "DNP 9 Speed freewheel"
+    },
+    {
+      "type": "derailleur",
+      "type_detail": "Shifter and Derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Alivio derailleur and shifter"
     },
     {
       "type": "ebike-battery",
@@ -167,6 +194,12 @@
     {
       "type": "saddle",
       "description": "Salle Royal."
+    },
+    {
+      "type": "shifter",
+      "type_detail": "Shifter and Derailleur",
+      "manufacturer": "Shimano",
+      "description": "Shimano Alivio derailleur and shifter"
     },
     {
       "type": "unknown",
