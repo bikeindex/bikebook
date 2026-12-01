@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.2.0",
+  "id": "m/sunn/2023/urb-rely",
+  "manufacturer": "Sunn",
+  "model_group": "Urb Rely",
+  "model": "Urb Rely",
+  "model_configuration": "complete",
+  "type": "bike",
+  "propulsion": [
+    "pedal-assist"
+  ],
+  "primary_activity": "commuting",
+  "handlebar_type": "horizontal",
+  "first_year": 2023,
+  "final_year": 2026,
+  "years": {
+    "2026": {
+      "url": "https://www.sunn.fr/fr/vae-urb-rely/",
+      "url_live": true
+    },
+    "2023": {}
+  },
+  "frame": {
+    "material": "steel",
+    "bottom_bracket": {
+      "spindle": "BNI"
+    }
+  },
+  "motors": [
+    {
+      "id": "c/bosch/2019/performance-line-bdu365",
+      "drive_wheel": "rear",
+      "manufacturer": "Bosch",
+      "model": "BDU365",
+      "model_group": "Performance Line",
+      "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
+      "battery": {
+        "capacity": 500,
+        "chemistry": "li-ion"
+      },
+      "rated_power": 250,
+      "peak_power": 600,
+      "max_torque": 65,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 25,
+          "e_vehicle_classifications": [
+            "evc/eu/epac"
+          ]
+        }
+      ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "M",
+      "geometry": {
+        "top_tube_effective": 600,
+        "seat_tube_ct": 450,
+        "head_angle": 69,
+        "seat_angle": 72.5,
+        "head_tube": 180,
+        "chainstay": 465,
+        "wheelbase": 1132,
+        "bb_drop": 60,
+        "rider_height_min": 1650,
+        "rider_height_max": 1800
+      }
+    },
+    {
+      "name": "L",
+      "geometry": {
+        "top_tube_effective": 620,
+        "seat_tube_ct": 500,
+        "head_angle": 69,
+        "seat_angle": 72.5,
+        "head_tube": 200,
+        "chainstay": 465,
+        "wheelbase": 1154,
+        "bb_drop": 60,
+        "rider_height_min": 1750,
+        "rider_height_max": 1900
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "ebike-battery",
+      "manufacturer": "Bosch",
+      "description": "Bosch Powertube 500Wh"
+    }
+  ]
+}
