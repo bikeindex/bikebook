@@ -28,13 +28,15 @@
           "name": "Chili Matt",
           "colors": [
             "red"
-          ]
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2023/packster-70-vario-chili-matt.jpg"
         },
         {
           "name": "Urban Grey Matt",
           "colors": [
             "silver"
-          ]
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2023/packster-70-vario-urban-grey-matt.jpg"
         },
         {
           "name": "White",
@@ -68,7 +70,11 @@
     "front": {
       "travel": 80
     },
-    "rear": {}
+    "rear": {
+      "travel": 80,
+      "shock_length": 165,
+      "shock_mount": "22x8 front and rear"
+    }
   },
   "wheels": [
     {
@@ -147,6 +153,10 @@
   },
   "weight_limits": [
     {
+      "load": "payload",
+      "weight": 158
+    },
+    {
       "load": "gross",
       "weight": 200
     },
@@ -171,13 +181,21 @@
         "dimensions": {
           "length": 2490
         },
+        "total_weight": 42,
         "rider_height_min": 1500,
         "rider_height_max": 2000,
         "extra_measurements": {
+          "chainstay_length_ct": 465,
           "childseat_compatibility_carrier": "yes",
           "compatibility_tagalong_trailer_bike": "no",
+          "gear_ratios": "2460-9340",
+          "headset_size": 28.6,
+          "overall_length_ct": 2515,
+          "rear_suspension_ratio": 2.2,
           "trailer_compatibility_single_wheel_single_attachment_point": "no",
-          "trailer_compatibility_two_wheel_single_attachment_point": "yes"
+          "trailer_compatibility_two_wheel_single_attachment_point": "yes",
+          "weight_rating_luggage_rack_kg_ct": 15,
+          "wheelbase_ct": 1895
         }
       }
     }
@@ -450,7 +468,17 @@
             }
           }
         }
-      }
+      },
+      "weight_limits": [
+        {
+          "load": "gross",
+          "weight": 200
+        },
+        {
+          "load": "rear_rack",
+          "weight": 27.5
+        }
+      ]
     }
   }
 }
