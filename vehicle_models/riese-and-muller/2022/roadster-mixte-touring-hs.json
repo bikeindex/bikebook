@@ -27,14 +27,15 @@
           "name": "Crystal White",
           "colors": [
             "white"
-          ]
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2022/roadster-mixte-touring-hs.jpg"
         },
         {
           "name": "Salvia Matt",
           "colors": [
             "green"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2022/roadster-mixte-touring-hs.jpg"
+          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2022/roadster-mixte-touring-hs-2023-salvia-matt.jpg"
         }
       ],
       "url": "https://web.archive.org/web/20230610205847/https://www.r-m.de/en-fi/bikes/roadster-mixte/",
@@ -48,14 +49,15 @@
           "name": "Crystal White",
           "colors": [
             "white"
-          ]
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2022/roadster-mixte-touring-hs.jpg"
         },
         {
           "name": "Salvia Matt",
           "colors": [
             "green"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2022/roadster-mixte-touring-hs.jpg"
+          "stock_photo": "https://bikebook.bikeindex.org/riese-and-muller/2022/roadster-mixte-touring-hs-salvia-matt.jpg"
         }
       ],
       "url": "https://web.archive.org/web/20220810140110/https://www.r-m.de/en-fi/bikes/roadster-mixte/",
@@ -157,6 +159,10 @@
   ],
   "weight_limits": [
     {
+      "load": "rider",
+      "weight": 110
+    },
+    {
       "load": "gross",
       "weight": 150
     },
@@ -191,10 +197,13 @@
         "dimensions": {
           "length": 1780
         },
+        "total_weight": 23.5,
         "extra_measurements": {
           "childseat_compatibility": "yes",
           "childseat_compatibility_carrier": "no",
+          "compatibility_bike_trailer_through_hub_quick_release_attachment": "yes",
           "compatibility_tagalong_trailer_bike": "yes",
+          "gear_ratios": "2290-9560",
           "trailer_compatibility_single_wheel_single_attachment_point": "yes",
           "trailer_compatibility_two_wheel_single_attachment_point": "yes"
         }
@@ -217,10 +226,13 @@
         "dimensions": {
           "length": 1795
         },
+        "total_weight": 23.8,
         "extra_measurements": {
           "childseat_compatibility": "yes",
           "childseat_compatibility_carrier": "no",
+          "compatibility_bike_trailer_through_hub_quick_release_attachment": "yes",
           "compatibility_tagalong_trailer_bike": "yes",
+          "gear_ratios": "2290-9560",
           "trailer_compatibility_single_wheel_single_attachment_point": "yes",
           "trailer_compatibility_two_wheel_single_attachment_point": "yes"
         }
@@ -466,6 +478,10 @@
       },
       "weight_limits": [
         {
+          "load": "payload",
+          "weight": 126
+        },
+        {
           "load": "gross",
           "weight": 150
         },
@@ -474,10 +490,30 @@
           "weight": 20
         },
         {
+          "load": "front_rack",
+          "weight": 5
+        },
+        {
           "load": "handlebar_basket",
           "weight": 5
         }
-      ]
+      ],
+      "sizes": {
+        "Mixte 45 cm": {
+          "geometry": {
+            "extra_measurements": {
+              "childseat_compatibility_carrier": "yes"
+            }
+          }
+        },
+        "Mixte 53 cm": {
+          "geometry": {
+            "extra_measurements": {
+              "childseat_compatibility_carrier": "yes"
+            }
+          }
+        }
+      }
     }
   }
 }
