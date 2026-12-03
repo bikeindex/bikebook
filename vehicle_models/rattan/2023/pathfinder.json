@@ -6,7 +6,7 @@
   "model": "Pathfinder",
   "model_configuration": "complete",
   "markets": [
-    "EU"
+    "US"
   ],
   "type": "bike",
   "propulsion": [
@@ -15,20 +15,20 @@
   ],
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
-  "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu.jpg",
+  "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-us.jpg",
   "description": "26” Fat tire eBike for enthusiasts, LCD Display, Powerful motor, 48V 720Wh Battery, 100km max range, and a step-over frame.",
   "first_year": 2023,
   "years": {
     "2026": {
-      "original_msrp": 189900,
-      "original_msrp_currency": "EUR",
+      "original_msrp": 169900,
+      "original_msrp_currency": "USD",
       "colorways": [
         {
           "name": "Midnight Green",
           "colors": [
             "green"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-us.jpg",
           "variants": [
             {
               "sku": "RP-EE",
@@ -42,7 +42,7 @@
           "colors": [
             "silver"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu-space-gray.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-us-space-gray.jpg",
           "variants": [
             {
               "sku": "RP-GR",
@@ -56,7 +56,7 @@
           "colors": [
             "white"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu-swan-white.png",
+          "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-us-swan-white.png",
           "variants": [
             {
               "sku": "RP-WH",
@@ -66,7 +66,7 @@
           ]
         }
       ],
-      "url": "https://eu.rattanebike.com/products/pathfinder",
+      "url": "https://rattanebike.com/products/rattan-pathfinder-us",
       "url_live": true
     },
     "2023": {}
@@ -107,6 +107,7 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
       "kind": "hub-drive",
       "certifications": [
         "UL 2849"
@@ -117,26 +118,24 @@
         "voltage": 48,
         "charging_time": 300
       },
-      "peak_power": 1500,
+      "rated_power": 750,
+      "peak_power": 1200,
       "max_torque": 80,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 25,
-          "range_claimed": 100,
+          "max_speed": 45,
+          "range_claimed": 105,
           "levels": 5,
           "e_vehicle_classifications": [
-            "evc/l1e-a-powered-cycle"
+            "evc/us/class-3"
           ]
         },
         {
           "mode": "throttle",
           "availability": "stock",
-          "throttle_type": "Twist",
-          "e_vehicle_classifications": [
-            "evc/l1e-a-powered-cycle"
-          ]
+          "throttle_type": "Twist"
         }
       ]
     }
@@ -201,7 +200,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "48v 720Wh 15AH semi-integrated battery"
+      "description": "48v 15AH semi-integrated battery Long endurance"
     },
     {
       "type": "ebike-battery",
@@ -225,14 +224,11 @@
     },
     {
       "type": "ebike-motor",
-      "description": "48V Brushless Gear Hub Motor"
+      "description": "750w 48V Brushless Rear Hub Motor, 1200W (Peak) 750W (Sustained), to ride the ebike at ease without a load"
     },
     {
       "type": "ebike-motor",
-      "position": [
-        "rear"
-      ],
-      "description": "48V Brushless Rear Hub Motor"
+      "description": "750W (1200W peak)"
     },
     {
       "type": "fork",
@@ -245,9 +241,9 @@
     {
       "type": "light",
       "position": [
-        "front"
+        "rear"
       ],
-      "description": "Automatic integrated front light and Integrated taillight with brake light indicator functionality"
+      "description": "Automatic integrated frontlight and Integrated taillight with brake light indicator functionality"
     },
     {
       "type": "pedals",
@@ -267,11 +263,11 @@
     },
     {
       "type": "throttle",
-      "description": "Haif-twist throttle (on the right side)"
+      "description": "Half-Twist Throttle (on the right side)"
     },
     {
       "type": "throttle",
-      "description": "Haif-twist throttle (on the right side)"
+      "description": "Half-twist throttle (on the right side)"
     },
     {
       "type": "tire",
@@ -302,5 +298,186 @@
       "type": "unknown",
       "description": "Ergonomic Comfort"
     }
-  ]
+  ],
+  "market_variants": {
+    "EU": {
+      "markets": [
+        "EU"
+      ],
+      "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu.jpg",
+      "years": {
+        "2026": {
+          "original_msrp": 189900,
+          "original_msrp_currency": "EUR",
+          "colorways": {
+            "Midnight Green": {
+              "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu.jpg"
+            },
+            "Space Gray": {
+              "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu-space-gray.jpg"
+            },
+            "Swan White": {
+              "stock_photo": "https://bikebook.bikeindex.org/rattan/2023/pathfinder-eu-swan-white.png"
+            }
+          },
+          "url": "https://eu.rattanebike.com/products/pathfinder"
+        }
+      },
+      "motors": {
+        "0": {
+          "peak_power": 1500,
+          "operating_modes": {
+            "assist stock": {
+              "max_speed": 25,
+              "range_claimed": 100,
+              "e_vehicle_classifications": [
+                "evc/l1e-a-powered-cycle"
+              ]
+            },
+            "throttle stock": {
+              "e_vehicle_classifications": [
+                "evc/l1e-a-powered-cycle"
+              ]
+            }
+          },
+          "drive_wheel": null,
+          "rated_power": null
+        }
+      },
+      "components": [
+        {
+          "type": "brake",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "description": "Hydraulic"
+        },
+        {
+          "type": "brake",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "description": "Front 180mm and rear 180mm hydraulic brake"
+        },
+        {
+          "type": "brake",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "description": "Hydraulic Disc Brakes，Shimano 7-speed."
+        },
+        {
+          "type": "derailleur",
+          "type_detail": "Shimano Derailleur",
+          "description": "7-Speed"
+        },
+        {
+          "type": "ebike-battery",
+          "description": "48v 720Wh 15AH semi-integrated battery"
+        },
+        {
+          "type": "ebike-battery",
+          "description": "15AH"
+        },
+        {
+          "type": "ebike-battery",
+          "description": "Battery UL 2849 Rated"
+        },
+        {
+          "type": "ebike-charger",
+          "description": "3A Charger"
+        },
+        {
+          "type": "ebike-charger",
+          "description": "3A fast charger"
+        },
+        {
+          "type": "ebike-displayremote",
+          "description": "LCD Display"
+        },
+        {
+          "type": "ebike-motor",
+          "description": "48V Brushless Gear Hub Motor"
+        },
+        {
+          "type": "ebike-motor",
+          "position": [
+            "rear"
+          ],
+          "description": "48V Brushless Rear Hub Motor"
+        },
+        {
+          "type": "fork",
+          "description": "Remote Lock-out Suspension Fork with adjustment Convenient and safe"
+        },
+        {
+          "type": "fork",
+          "description": "Remote Lock-out Suspension Fork"
+        },
+        {
+          "type": "light",
+          "position": [
+            "front"
+          ],
+          "description": "Automatic integrated front light and Integrated taillight with brake light indicator functionality"
+        },
+        {
+          "type": "pedals",
+          "description": "well go alloy 9/16\" big platform pedal"
+        },
+        {
+          "type": "remote",
+          "description": "Remote Lock-out Suspension Fork with adjustment Convenient and safe"
+        },
+        {
+          "type": "remote",
+          "description": "Remote Lock-out Suspension Fork"
+        },
+        {
+          "type": "shifter",
+          "description": "7-speed gear shift system"
+        },
+        {
+          "type": "throttle",
+          "description": "Haif-twist throttle (on the right side)"
+        },
+        {
+          "type": "throttle",
+          "description": "Haif-twist throttle (on the right side)"
+        },
+        {
+          "type": "tire",
+          "type_detail": "Kenda Fat Tire",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "description": "26x4\"",
+          "dimensions": {
+            "width": 101.6,
+            "diameter": 559
+          }
+        },
+        {
+          "type": "tire",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "description": "Reflective stripe tires, CST, custom 26\" x 4.0\"",
+          "dimensions": {
+            "width": 101.6,
+            "diameter": 559
+          }
+        },
+        {
+          "type": "unknown",
+          "description": "Ergonomic Comfort"
+        }
+      ]
+    }
+  }
 }
