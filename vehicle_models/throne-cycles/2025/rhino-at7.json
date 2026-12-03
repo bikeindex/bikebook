@@ -82,6 +82,7 @@
         "charging_time": 360
       },
       "rated_power": 1200,
+      "max_torque": 120,
       "operating_modes": [
         {
           "mode": "throttle",
@@ -102,7 +103,6 @@
   "components": [
     {
       "type": "brake",
-      "type_detail": "Brake System",
       "position": [
         "front",
         "rear"
@@ -116,10 +116,6 @@
     {
       "type": "ebike-charger",
       "description": "52V, 3A Direct Plug"
-    },
-    {
-      "type": "ebike-displayremote",
-      "description": "Smart controller - 48V Sine-wave"
     },
     {
       "type": "ebike-motor",
@@ -164,6 +160,11 @@
       "type": "unknown",
       "type_detail": "Limited Speed",
       "description": "20 Mph"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Controller",
+      "description": "Smart controller - 48V Sine-wave"
     }
   ]
 }
