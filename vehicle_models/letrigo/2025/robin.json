@@ -1,0 +1,297 @@
+{
+  "schema_version": "2.2.0",
+  "id": "m/letrigo/2025/robin",
+  "manufacturer": "Letrigo",
+  "model": "Robin",
+  "model_configuration": "complete",
+  "type": "cargo-trike-rear",
+  "propulsion": [
+    "pedal-assist",
+    "throttle"
+  ],
+  "primary_activity": "cargo",
+  "handlebar_type": "horizontal",
+  "stock_photo": "https://bikebook.bikeindex.org/letrigo/2025/robin.webp",
+  "description": "The Robin’s mid-drive motor unleashes 130Nm raw torque – enough to conquer 25° slopes with a 500lbs payload in tow. Its torque senser syncs seamlessly with pedals, delivering 3.8s 0-30km/h acceleration and 95% energy efficiency for longer rides. Unlike panting hub motors that overheat on hills, it stays cool under pressure thanks to a centrally balanced design that mirrors natural cycling dynamics. *For the Canadian market, this model is configured with a 500W motor.",
+  "first_year": 2025,
+  "years": {
+    "2026": {
+      "original_msrp": 299900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/letrigo/2025/robin.webp"
+        },
+        {
+          "name": "Red",
+          "colors": [
+            "red"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/letrigo/2025/robin-red.webp"
+        }
+      ],
+      "url": "https://letrigo.com/products/robin-electric-trike",
+      "url_live": true
+    },
+    "2025": {}
+  },
+  "frame": {
+    "material": "aluminum",
+    "material_detail": "6061 Aluminum",
+    "seatpost_diameter": 34.9,
+    "seatpost_clamp_diameter": 40.1
+  },
+  "suspension": {
+    "front": {
+      "travel": 60
+    },
+    "rear": {}
+  },
+  "wheels": [
+    {
+      "bsd": 406,
+      "position": [
+        "front",
+        "rear"
+      ],
+      "tire_width": 54
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "8-rear"
+  ],
+  "groupset": {
+    "manufacturer": "Shimano",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "rear"
+      ],
+      "rotor_diameter": 160
+    }
+  ],
+  "motors": [
+    {
+      "drive_wheel": "rear",
+      "manufacturer": "Ananda",
+      "model": "M100 Cargoline torque sensing",
+      "kind": "mid-drive",
+      "sensor_torque": "bottom_bracket_spindle",
+      "certifications": [
+        "UL 2849"
+      ],
+      "battery": {
+        "capacity": 960,
+        "voltage": 48,
+        "chemistry": "li-ion",
+        "cells": "LG",
+        "certifications": [
+          "UL 2271"
+        ]
+      },
+      "rated_power": 500,
+      "peak_power": 750,
+      "max_torque": 130,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 97,
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 227
+    },
+    {
+      "load": "rear_rack",
+      "weight": 82
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 59
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "type_detail": "Brake Calipers",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Hydraulic 4 Pistons, heavy duty brakes"
+    },
+    {
+      "type": "brake-lever",
+      "description": "Forged aluminum, 2 finger levers, with power cut-off when braking"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "180mm front and 160mm rear"
+    },
+    {
+      "type": "crankset",
+      "description": "Prowheel, aluminum chainwheel, with 152mm cranks",
+      "dimensions": {
+        "length": 152
+      }
+    },
+    {
+      "type": "ebike-battery",
+      "description": "Default removable 48V/20AH battery Powered by 18650 LG cells Certified to UL 2271 by SGS"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "48V, 3 Amp smart charger, 3 Pin Ports"
+    },
+    {
+      "type": "ebike-displayremote",
+      "description": "Smart color display Backlit LCD With USB charger Letrigo Custom App compatible On-the-air update with latest software via Bluetooth"
+    },
+    {
+      "type": "ebike-motor",
+      "manufacturer": "Ananda",
+      "description": "Ananda M100 Cargoline torque sensing mid motor 500W rated power, peak 750w For the Canadian market, this model is configured with a 500W motor. 130 Nm of torque"
+    },
+    {
+      "type": "fork",
+      "description": "Suspension hydraulic fork, 6061 aluminum, 60mm travel",
+      "dimensions": {
+        "travel": 60
+      }
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "Promax",
+      "description": "Promax 31.8mm * 680mm, aluminum, high rise handlebar for upright riding position",
+      "dimensions": {
+        "width": 680,
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "headset",
+      "description": "Sealed bearing, aluminum"
+    },
+    {
+      "type": "kickstand",
+      "description": "Center mount, dual kickstand, aluminum, foldable heavy duty"
+    },
+    {
+      "type": "light",
+      "description": "Front: LED front light. Rear: LED Tail/Brake turning lights"
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo, aluminum platform"
+    },
+    {
+      "type": "rear-suspension",
+      "position": [
+        "rear"
+      ],
+      "description": "independent rear suspensions"
+    },
+    {
+      "type": "rim",
+      "description": "20*2.125\" aluminum, double wall, 36H",
+      "dimensions": {
+        "diameter": 406
+      }
+    },
+    {
+      "type": "saddle",
+      "description": "Knus soft gel ergo saddle"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Promax",
+      "description": "Promax, 34.9mm * 440mm",
+      "dimensions": {
+        "length": 440,
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "manufacturer": "Gineyea",
+      "description": "Gineyea, 40.1mm, aluminum",
+      "dimensions": {
+        "diameter": 40.1
+      }
+    },
+    {
+      "type": "shifter",
+      "manufacturer": "Shimano",
+      "description": "Shimano 8 speed, trigger shifter with shifting sensor"
+    },
+    {
+      "type": "spokes",
+      "description": "13-gauge stainless steel, black"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "Promax",
+      "description": "Promax MQ-565, aluminium stem, high polished"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda Cargo tires 20\" * 2.125\"",
+      "dimensions": {
+        "width": 53.98,
+        "diameter": 406
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Controller",
+      "description": "48V, 20 amps"
+    }
+  ]
+}
