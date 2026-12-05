@@ -117,28 +117,43 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 45,
+          "max_speed": 32,
           "range_claimed": 97,
           "levels": 5,
           "e_vehicle_classifications": [
-            "evc/us/class-3"
+            "evc/us/class-2"
           ]
         },
         {
           "mode": "throttle",
-          "availability": "stock"
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
+        },
+        {
+          "mode": "assist",
+          "availability": "app_update",
+          "max_speed": 45,
+          "e_vehicle_classifications": [
+            "evc/us/class-3"
+          ]
         }
       ]
     }
   ],
   "weight_limits": [
     {
-      "load": "rider",
-      "weight": 136
-    },
-    {
       "load": "cargo",
       "weight": 22
+    },
+    {
+      "load": "payload",
+      "weight": 105
+    },
+    {
+      "load": "gross",
+      "weight": 136
     }
   ],
   "sizes": [
@@ -158,6 +173,8 @@
         "fork_rake": 42,
         "fork_length_a2c": 480,
         "crank_length": 170,
+        "rider_height_min": 1626,
+        "rider_height_max": 1702,
         "rider_inseam_min": 711,
         "rider_inseam_max": 787
       }
@@ -179,6 +196,8 @@
         "fork_length_a2c": 480,
         "crank_length": 170,
         "total_weight": 30.8,
+        "rider_height_min": 1702,
+        "rider_height_max": 1778,
         "rider_inseam_min": 762,
         "rider_inseam_max": 838
       }
@@ -199,6 +218,8 @@
         "fork_rake": 42,
         "fork_length_a2c": 480,
         "crank_length": 170,
+        "rider_height_min": 1778,
+        "rider_height_max": 1905,
         "rider_inseam_min": 813,
         "rider_inseam_max": 889
       }
