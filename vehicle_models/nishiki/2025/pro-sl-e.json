@@ -82,6 +82,7 @@
   ],
   "motors": [
     {
+      "id": "c/yamaha/2017/pw-se",
       "drive_wheel": "rear",
       "manufacturer": "Yamaha",
       "model": "PW-SE",
@@ -91,10 +92,13 @@
         "voltage": 36,
         "chemistry": "li-ion"
       },
+      "rated_power": 250,
+      "max_torque": 70,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 25,
           "range_claimed": 130,
           "e_vehicle_classifications": [
             "evc/eu/epac"
@@ -143,11 +147,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Yamaha",
       "description": "Yamaha Display A"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Yamaha",
-      "description": "Yamaha PW-SE mid-drive motor"
     },
     {
       "type": "fork",

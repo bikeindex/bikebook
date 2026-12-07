@@ -17,9 +17,15 @@
   ],
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
+  "stock_photo": "https://bikebook.bikeindex.org/benno/2020/boost-e-10d-sport.jpg",
+  "description": "Please select Boost E configuration (Motor, Color and Frame). Click tab for detailed bike specs further below.",
   "first_year": 2020,
-  "final_year": 2020,
+  "final_year": 2021,
   "years": {
+    "2021": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-25/20210621171839/https://www.bennobikes.com/products/boost-e-10d/",
+      "url_live": false
+    },
     "2020": {
       "url": "https://bennobikes.com/support-main/boost-specifications/",
       "url_live": true
@@ -40,9 +46,6 @@
         "description": "Rail System"
       }
     ],
-    "bottom_bracket": {
-      "spindle": "BNI"
-    },
     "seatpost_diameter": 30.9,
     "seatpost_clamp_diameter": 34.9
   },
@@ -85,30 +88,22 @@
   ],
   "motors": [
     {
-      "id": "c/bosch/2019/performance-line-bdu365",
       "drive_wheel": "rear",
-      "manufacturer": "Bosch",
-      "model": "BDU365",
-      "model_group": "Performance Line",
+      "manufacturer": "Performance",
       "kind": "mid-drive",
-      "spindle": "BNI",
-      "certifications": [
-        "UL 2849"
-      ],
       "battery": {
         "capacity": 400,
         "chemistry": "li-ion",
         "charging_time": 390
       },
       "rated_power": 250,
-      "peak_power": 600,
       "max_torque": 65,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 32,
-          "range_claimed": 120,
+          "range_claimed": 257,
           "e_vehicle_classifications": [
             "evc/us/class-1",
             "evc/ca/power-assisted-bicycle"
@@ -122,7 +117,7 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 25,
-          "range_claimed": 120,
+          "range_claimed": 257,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ],
@@ -134,6 +129,7 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 45,
+          "range_claimed": 257,
           "e_vehicle_classifications": [
             "evc/us/class-3"
           ],
@@ -143,6 +139,21 @@
           ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "gross",
+      "weight": 200
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "rider_height_min": 1550,
+        "rider_height_max": 1900
+      }
     }
   ],
   "components": [

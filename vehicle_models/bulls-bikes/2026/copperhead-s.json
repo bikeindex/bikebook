@@ -45,7 +45,10 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
-    "cable_routing": "internal"
+    "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "ISIS"
+    }
   },
   "suspension": {
     "front": {
@@ -111,10 +114,13 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2025/performance-line-speed-bdu388y",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance Speed",
+      "model": "BDU388Y",
+      "model_group": "Performance Line Speed",
       "kind": "mid-drive",
+      "spindle": "ISIS",
       "certifications": [
         "UL 2849"
       ],
@@ -123,6 +129,9 @@
         "chemistry": "li-ion",
         "charging_time": 360
       },
+      "rated_power": 250,
+      "peak_power": 750,
+      "max_torque": 100,
       "operating_modes": [
         {
           "mode": "assist",
@@ -190,11 +199,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Bosch",
       "description": "Bosch Purion 200"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance Speed, Smart System"
     },
     {
       "type": "ebike-motor",

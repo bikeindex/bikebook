@@ -33,7 +33,10 @@
     "2025": {}
   },
   "frame": {
-    "material": "composite"
+    "material": "composite",
+    "bottom_bracket": {
+      "spindle": "ISIS"
+    }
   },
   "suspension": {
     "front": {
@@ -100,17 +103,30 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2022/performance-line-cx-race-limited-edition-bdu376y",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance CX Race Edition",
+      "model": "BDU376Y",
+      "model_group": "Performance Line CX Race Limited Edition",
       "kind": "mid-drive",
+      "spindle": "ISIS",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 750
       },
+      "rated_power": 250,
+      "peak_power": 600,
+      "max_torque": 85,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ]
         }
       ]
     }
@@ -325,11 +341,6 @@
       ],
       "manufacturer": "SRAM",
       "description": "Sram X0 Eagle Transmission 12-Speed"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance CX Race Edition 750wh"
     },
     {
       "type": "fork",

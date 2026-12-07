@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.2.0",
+  "id": "m/benno/2017/ejoy-9d",
+  "manufacturer": "Benno",
+  "model_group": "eJoy",
+  "model": "eJoy 9D",
+  "model_configuration": "complete",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "type": "cargo",
+  "propulsion": [
+    "pedal-assist"
+  ],
+  "primary_activity": "cargo",
+  "handlebar_type": "horizontal",
+  "first_year": 2017,
+  "final_year": 2019,
+  "years": {
+    "2019": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-35/20190821165641/https://www.bennobikes.com/e-bikes/ejoy/",
+      "url_live": false
+    },
+    "2018": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-30/20180721053725/https://www.bennobikes.com/e-bikes/ejoy/",
+      "url_live": false
+    },
+    "2017": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-51/20171217171937/http://www.bennobikes.com/e-bikes/ejoy/",
+      "url_live": false
+    }
+  },
+  "frame": {
+    "material": "aluminum",
+    "material_detail": "6061 Aluminum",
+    "mounts": [
+      {
+        "type": "rack",
+        "position": [
+          "front"
+        ]
+      }
+    ],
+    "bottom_bracket": {
+      "spindle": "BNI"
+    },
+    "seatpost_clamp_diameter": 31.8
+  },
+  "wheels": [
+    {
+      "bsd": 559,
+      "position": [
+        "front",
+        "rear"
+      ],
+      "tire_width": 60
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "9-rear"
+  ],
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Alivio",
+    "description": "Shimano Alivio 9-speed",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
+  "motors": [
+    {
+      "id": "c/bosch/2017/active-line-bdu310",
+      "drive_wheel": "rear",
+      "manufacturer": "Bosch",
+      "model": "BDU310",
+      "model_group": "Active Line",
+      "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
+      "battery": {
+        "capacity": 400,
+        "chemistry": "li-ion",
+        "charging_time": 390
+      },
+      "rated_power": 250,
+      "peak_power": 290,
+      "max_torque": 40,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 130,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 25,
+          "range_claimed": 130,
+          "e_vehicle_classifications": [
+            "evc/eu/epac"
+          ],
+          "markets": [
+            "EU"
+          ]
+        }
+      ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "cargo",
+      "weight": 40
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "hydraulic disk brakes"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Alivio 9-speed"
+    },
+    {
+      "type": "ebike-battery",
+      "manufacturer": "Bosch",
+      "description": "Bosch PowerPack 400 watt hour lithium-ion battery"
+    },
+    {
+      "type": "ebike-charger",
+      "manufacturer": "Bosch",
+      "description": "Bosch 2 amp compact charger (6.5h/full charge)"
+    },
+    {
+      "type": "ebike-displayremote",
+      "manufacturer": "Bosch",
+      "description": "Bosch Purion on-board computer (5 riding modes)"
+    },
+    {
+      "type": "fork",
+      "description": "Oversized CRMO fork with integrated headset"
+    },
+    {
+      "type": "light",
+      "description": "German Supernova E3 front and rear lights"
+    },
+    {
+      "type": "pannier",
+      "description": "Fits most aftermarket pannier bags and accessories"
+    },
+    {
+      "type": "rack",
+      "description": "Large aluminum rear rack (max. load 88lbs/40kg)"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Puncture resistance 26″x 2.35″ Balloon Tires (60tpi)",
+      "dimensions": {
+        "width": 59.69,
+        "diameter": 559
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Features",
+      "description": "Secure Yepp and Hamax baby seat installation"
+    }
+  ],
+  "market_variants": {
+    "EU": {
+      "markets": [
+        "EU"
+      ],
+      "final_year": 2018,
+      "years": {
+        "2019": false
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock EU": {
+              "max_speed": 32,
+              "e_vehicle_classifications": [
+                "evc/l1e-b-moped"
+              ]
+            },
+            "assist stock US": false
+          }
+        }
+      },
+      "components": {
+        "derailleur rear": false,
+        "pannier": false
+      }
+    }
+  }
+}
