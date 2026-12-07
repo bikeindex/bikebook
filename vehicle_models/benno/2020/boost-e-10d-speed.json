@@ -16,10 +16,46 @@
   ],
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
+  "stock_photo": "https://bikebook.bikeindex.org/benno/2020/boost-e-10d-speed.jpg",
+  "description": "Please select Boost E configuration (Motor, Color and Frame). Click tab for detailed bike specs further below.",
   "first_year": 2020,
-  "final_year": 2020,
+  "final_year": 2021,
   "years": {
+    "2021": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-25/20210621171839/https://www.bennobikes.com/products/boost-e-10d/",
+      "url_live": false
+    },
     "2020": {
+      "colorways": [
+        {
+          "name": "Bone Gray",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/benno/2020/boost-e-10d-speed.jpg"
+        },
+        {
+          "name": "Machine Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/benno/2020/boost-e-10d-speed-machine-blue.jpg"
+        },
+        {
+          "name": "Anthracite Gray",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/benno/2020/boost-e-10d-speed-anthracite-gray.jpg"
+        },
+        {
+          "name": "Neon Orange",
+          "colors": [
+            "orange"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/benno/2020/boost-e-10d-speed-neon-orange.jpg"
+        }
+      ],
       "url": "https://bennobikes.com/support-main/boost-specifications/",
       "url_live": true
     }
@@ -81,18 +117,29 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2019/performance-line-speed-bdu490p",
+      "drive_wheel": "rear",
+      "manufacturer": "Bosch",
+      "model": "BDU490P",
+      "model_group": "Performance Line Speed",
+      "kind": "mid-drive",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 500,
         "chemistry": "li-ion",
         "charging_time": 270
       },
       "rated_power": 250,
+      "peak_power": 600,
       "max_torque": 85,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 45,
+          "range_claimed": 257,
           "e_vehicle_classifications": [
             "evc/us/class-3"
           ],
@@ -103,6 +150,27 @@
           ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "gross",
+      "weight": 200
+    }
+  ],
+  "sizes": [
+    {
+      "name": "Step Through"
+    },
+    {
+      "name": "Regular"
+    },
+    {
+      "name": "One Size",
+      "geometry": {
+        "rider_height_min": 1550,
+        "rider_height_max": 1900
+      }
     }
   ],
   "components": [

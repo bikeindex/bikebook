@@ -28,7 +28,10 @@
       {
         "type": "rack"
       }
-    ]
+    ],
+    "bottom_bracket": {
+      "spindle": "ISIS"
+    }
   },
   "wheels": [
     {
@@ -59,21 +62,34 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2025/performance-line-speed-bdu388y",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance Speed",
+      "model": "BDU388Y",
+      "model_group": "Performance Line Speed",
       "kind": "mid-drive",
+      "spindle": "ISIS",
       "sensor_torque": "bottom_bracket_spindle",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "voltage": 36,
         "chemistry": "li-ion",
         "charging_time": 240
       },
+      "rated_power": 250,
+      "peak_power": 750,
+      "max_torque": 100,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 97
+          "max_speed": 45,
+          "range_claimed": 97,
+          "e_vehicle_classifications": [
+            "evc/us/class-3"
+          ]
         }
       ]
     }

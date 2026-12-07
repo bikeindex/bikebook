@@ -77,19 +77,30 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2019/performance-line-speed-bdu490p",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance Speed",
+      "model": "BDU490P",
+      "model_group": "Performance Line Speed",
       "kind": "mid-drive",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 500,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
+      "peak_power": 600,
+      "max_torque": 85,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 45,
+          "e_vehicle_classifications": [
+            "evc/us/class-3"
+          ]
         }
       ]
     }
@@ -136,11 +147,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Bosch",
       "description": "Bosch Purion computer display unit"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance Speed, 250 watts"
     },
     {
       "type": "fender",

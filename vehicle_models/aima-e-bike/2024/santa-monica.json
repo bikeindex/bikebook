@@ -72,6 +72,59 @@
       "url": "https://www.aimatech.us/products/santa-monica-electric-bike",
       "url_live": true
     },
+    "2025": {
+      "original_msrp": 194900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Metallic Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/aima-e-bike/2024/santa-monica-2025-metallic-blue.jpg"
+        },
+        {
+          "name": "Matte Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/aima-e-bike/2024/santa-monica-2025-matte-black.jpg",
+          "variants": [
+            {
+              "sku": "AIMA-SM-BLK-S",
+              "gtin": "850060090127",
+              "size": "Small"
+            },
+            {
+              "sku": "AIMA-SM-BLK-M",
+              "gtin": "850060090134",
+              "size": "Medium"
+            }
+          ]
+        },
+        {
+          "name": "Ivory White",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/aima-e-bike/2024/santa-monica-2025-ivory-white.jpg",
+          "variants": [
+            {
+              "sku": "AIMA-SM-WHT-S",
+              "gtin": "850060090141",
+              "size": "Small"
+            },
+            {
+              "sku": "AIMA-SM-WHT-M",
+              "gtin": "850060090158",
+              "size": "Medium"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-13/20250323110705/https://www.aimatech.us/products/santa-monica-ebike",
+      "url_live": false
+    },
     "2024": {}
   },
   "frame": {
@@ -163,6 +216,7 @@
         {
           "mode": "throttle",
           "availability": "stock",
+          "max_speed": 32,
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -171,6 +225,10 @@
     }
   ],
   "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 181
+    },
     {
       "load": "payload",
       "weight": 181
@@ -198,6 +256,15 @@
       }
     },
     {
+      "name": "Small",
+      "geometry": {
+        "stem_length": 90,
+        "total_weight": 29,
+        "rider_height_min": 1549,
+        "rider_height_max": 1880
+      }
+    },
+    {
       "name": "Large",
       "geometry": {
         "reach": 422,
@@ -210,6 +277,14 @@
         "dimensions": {
           "length": 1930
         },
+        "rider_height_min": 1651,
+        "rider_height_max": 1905
+      }
+    },
+    {
+      "name": "Medium",
+      "geometry": {
+        "stem_length": 110,
         "rider_height_min": 1651,
         "rider_height_max": 1905
       }

@@ -104,19 +104,30 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/performance-line-speed-bdu290p",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance Speed",
+      "model": "BDU290P",
+      "model_group": "Performance Line Speed",
       "kind": "mid-drive",
+      "certifications": [
+        "UL 2849"
+      ],
+      "water_rating": "IP54",
       "battery": {
         "capacity": 500,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
+      "max_torque": 63,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 45,
+          "e_vehicle_classifications": [
+            "evc/us/class-3"
+          ]
         }
       ]
     }
@@ -195,11 +206,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Bosch",
       "description": "Bosch Purion"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance Speed 250W"
     },
     {
       "type": "fork",
