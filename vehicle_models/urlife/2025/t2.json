@@ -101,7 +101,8 @@
       "battery": {
         "capacity": 749,
         "voltage": 48,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "charging_time": 480
       },
       "rated_power": 750,
       "peak_power": 1400,
@@ -111,13 +112,23 @@
           "availability": "stock",
           "max_speed": 45,
           "range_claimed": 161,
+          "max_slope": 15,
+          "operating_temperature": {
+            "min": -10,
+            "max": 45
+          },
           "e_vehicle_classifications": [
             "evc/us/class-3"
           ]
         },
         {
           "mode": "throttle",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 45,
+          "range_claimed": 113,
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
         }
       ]
     }
@@ -132,12 +143,16 @@
     {
       "name": "One Size",
       "geometry": {
+        "wheelbase": 800,
         "dimensions": {
           "length": 1700,
           "width": 690,
           "height": 1170
         },
-        "total_weight": 40.5
+        "total_weight": 40.5,
+        "extra_measurements": {
+          "pedal_height": 120
+        }
       }
     }
   ],
@@ -232,7 +247,9 @@
               "e_vehicle_classifications": [
                 "evc/l1e-a-powered-cycle"
               ],
-              "max_speed": null
+              "max_speed": null,
+              "max_slope": null,
+              "operating_temperature": false
             },
             "throttle stock": false
           }

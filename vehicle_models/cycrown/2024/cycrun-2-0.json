@@ -8,7 +8,8 @@
   "type": "bike",
   "type_detail": "bench-seat",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -71,7 +72,10 @@
     {
       "sensor_speed": "spoke_magnet",
       "battery": {
-        "capacity": 749,
+        "capacity": 499,
+        "capacity_options": [
+          1248
+        ],
         "voltage": 48,
         "charging_time": 300
       },
@@ -90,6 +94,11 @@
           "e_vehicle_classifications": [
             "evc/us/class-3"
           ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Twist"
         }
       ]
     }

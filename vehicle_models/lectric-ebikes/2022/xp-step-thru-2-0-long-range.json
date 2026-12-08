@@ -31,6 +31,19 @@
               "size": "One Size"
             }
           ]
+        },
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/lectric-ebikes/2022/xp-step-thru-2-0-long-range-black.jpg",
+          "variants": [
+            {
+              "sku": "401-00038-B201",
+              "size": "One Size"
+            }
+          ]
         }
       ],
       "url": "https://web.archive.org/web/20221019152507/https://lectricebikes.com/products/xp-step-thru-2-0-white-long-range",
@@ -40,7 +53,12 @@
   "frame": {
     "material": "aluminum",
     "top_tube": "step_through",
-    "folding": "half-fold"
+    "folding": "half-fold",
+    "mounts": [
+      {
+        "type": "rack"
+      }
+    ]
   },
   "suspension": {
     "front": {
@@ -74,9 +92,11 @@
   "motors": [
     {
       "kind": "hub-drive",
+      "water_rating": "IP65",
       "battery": {
         "capacity": 672,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "weight": 3.18
       },
       "rated_power": 500,
       "peak_power": 850,
@@ -91,6 +111,8 @@
         },
         {
           "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -99,6 +121,10 @@
     }
   ],
   "weight_limits": [
+    {
+      "load": "cargo",
+      "weight": 24.95
+    },
     {
       "load": "payload",
       "weight": 150
@@ -112,6 +138,10 @@
     {
       "name": "One Size",
       "geometry": {
+        "standover": 470,
+        "handlebar_width": 635,
+        "seat_height_min": 762,
+        "seat_height_max": 1016,
         "dimensions": {
           "length": 1702,
           "width": 635,
@@ -122,7 +152,17 @@
           "width": 457,
           "height": 711
         },
-        "total_weight": 29.03
+        "total_weight": 29.03,
+        "rider_height_min": 1473,
+        "rider_height_max": 1905,
+        "extra_measurements": {
+          "handlebar_height_max": 1219,
+          "handlebar_height_min": 1143,
+          "handlebar_reach_max": 508,
+          "handlebar_reach_min": 470,
+          "rear_rack_length": 381,
+          "rear_rack_width": 178
+        }
       }
     }
   ],

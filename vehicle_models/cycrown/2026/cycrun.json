@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -87,6 +88,10 @@
     {
       "sensor_speed": "spoke_magnet",
       "battery": {
+        "capacity": 374,
+        "capacity_options": [
+          936
+        ],
         "voltage": 36,
         "charging_time": 300
       },
@@ -103,8 +108,13 @@
             "max": 60
           },
           "e_vehicle_classifications": [
-            "evc/us/class-1"
+            "evc/us/class-2"
           ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Twist"
         }
       ]
     }
