@@ -63,7 +63,12 @@
   },
   "frame": {
     "material": "aluminum",
-    "folding": "half-fold"
+    "folding": "half-fold",
+    "mounts": [
+      {
+        "type": "rack"
+      }
+    ]
   },
   "suspension": {
     "front": {
@@ -97,9 +102,11 @@
   "motors": [
     {
       "kind": "hub-drive",
+      "water_rating": "IP65",
       "battery": {
         "capacity": 461,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "weight": 3.18
       },
       "rated_power": 500,
       "peak_power": 800,
@@ -114,6 +121,8 @@
         },
         {
           "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -122,6 +131,10 @@
     }
   ],
   "weight_limits": [
+    {
+      "load": "cargo",
+      "weight": 24.95
+    },
     {
       "load": "payload",
       "weight": 150
@@ -135,6 +148,10 @@
     {
       "name": "One Size",
       "geometry": {
+        "standover": 610,
+        "handlebar_width": 635,
+        "seat_height_min": 813,
+        "seat_height_max": 1067,
         "dimensions": {
           "length": 1702,
           "width": 457,
@@ -145,7 +162,17 @@
           "width": 457,
           "height": 686
         },
-        "total_weight": 28.58
+        "total_weight": 28.58,
+        "rider_height_min": 1473,
+        "rider_height_max": 1956,
+        "extra_measurements": {
+          "handlebar_height_max": 1219,
+          "handlebar_height_min": 1143,
+          "handlebar_reach_max": 508,
+          "handlebar_reach_min": 470,
+          "rear_rack_length": 432,
+          "rear_rack_width": 178
+        }
       }
     }
   ],
