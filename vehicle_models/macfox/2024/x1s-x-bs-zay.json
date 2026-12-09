@@ -11,37 +11,67 @@
     "pedal-assist",
     "throttle"
   ],
-  "primary_activity": "commuting",
-  "handlebar_type": "horizontal",
+  "primary_activity": "road-all-road",
+  "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/macfox/2024/x1s-x-bs-zay.webp",
-  "description": "Stand out with the Macfox X1S x Bs.zay moped-style eBike in white and purple, blending bold design with everyday ebike performance. View the Bs.zay edition.",
+  "description": "Adventure with Macfox, the popular brand of modified outdoor e-bikes. Our innovative designs offer your riding partner unparalleled performance, durability and style, tailored to meet the needs of every outdoor enthusiast. Click The adventure begins here!",
   "first_year": 2024,
+  "final_year": 2025,
   "years": {
-    "2026": {
-      "original_msrp": 139900,
+    "2025": {
+      "original_msrp": 108900,
       "original_msrp_currency": "USD",
       "colorways": [
         {
           "stock_photo": "https://bikebook.bikeindex.org/macfox/2024/x1s-x-bs-zay.webp",
           "variants": [
             {
-              "sku": "M20P1W",
-              "gtin": "792838298420",
+              "sku": "M20P1",
               "size": "One Size"
             },
             {
-              "sku": "M20P2W",
-              "gtin": "768937584559",
+              "sku": "M20P1W",
               "size": "One Size",
-              "original_msrp": 169800
+              "original_msrp": 109900
+            },
+            {
+              "sku": "M20P2",
+              "size": "One Size",
+              "original_msrp": 138800
+            },
+            {
+              "sku": "M20P2W",
+              "size": "One Size",
+              "original_msrp": 139800
             }
           ]
         }
       ],
-      "url": "https://macfoxbike.com/products/x1s-x-bs-zay",
-      "url_live": true
+      "url": "https://web.archive.org/web/20250219072327/https://macfoxbike.com/products/x1s-x-bs-zay",
+      "url_live": false
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 111900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/macfox/2024/x1s-x-bs-zay.webp",
+          "variants": [
+            {
+              "sku": "M20P1",
+              "size": "One Size"
+            },
+            {
+              "sku": "M20P2",
+              "size": "One Size",
+              "original_msrp": 141900
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20240529135950/https://macfoxbike.com/products/x1s-x-bs-zay",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel"
@@ -65,7 +95,7 @@
   ],
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "disc-mechanical",
       "position": [
         "front",
         "rear"
@@ -74,35 +104,31 @@
   ],
   "motors": [
     {
-      "certifications": [
-        "UL 2849"
-      ],
       "battery": {
-        "capacity": 500,
+        "capacity": 499,
         "voltage": 48,
-        "charging_time": 360,
-        "certifications": [
-          "UL 2271"
-        ]
+        "charging_time": 360
       },
       "rated_power": 500,
       "peak_power": 750,
+      "max_torque": 65,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 32,
-          "range_claimed": 45,
+          "max_speed": 40,
+          "range_claimed": 122,
           "e_vehicle_classifications": [
-            "evc/us/class-2"
+            "evc/us/class-3"
           ]
         },
         {
           "mode": "throttle",
           "availability": "stock",
-          "throttle_type": "Thumb",
+          "max_speed": 40,
+          "throttle_type": "Twist",
           "e_vehicle_classifications": [
-            "evc/us/class-2"
+            "evc/off-highway-motorcycle"
           ]
         }
       ]
@@ -111,22 +137,21 @@
   "weight_limits": [
     {
       "load": "rider",
-      "weight": 100
+      "weight": 136
     }
   ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "seat_height_min": 800,
-        "seat_height_max": 800,
+        "seat_height_min": 838,
+        "seat_height_max": 838,
         "dimensions": {
           "length": 1803,
           "width": 686,
           "height": 1067
         },
-        "total_weight": 29.5,
-        "rider_height_min": 1600
+        "total_weight": 29.5
       }
     }
   ],
@@ -137,15 +162,15 @@
         "front",
         "rear"
       ],
-      "description": "Hydraulic Disc Brakes"
+      "description": "Mechanical disc brake"
     },
     {
       "type": "ebike-battery",
-      "description": "500Wh (48V 10.4Ah)"
+      "description": "500W/H (48V 10.4ah)"
     },
     {
       "type": "ebike-motor",
-      "description": "500w"
+      "description": "500w nominal / 750w peak"
     },
     {
       "type": "light",
@@ -153,7 +178,7 @@
       "position": [
         "front"
       ],
-      "description": "LED"
+      "description": "LCD"
     },
     {
       "type": "light",
@@ -161,11 +186,11 @@
       "position": [
         "rear"
       ],
-      "description": "LED"
+      "description": "LCD(Purchase on the customize page)"
     },
     {
       "type": "throttle",
-      "description": "Thumb Throttle"
+      "description": "Twist Throttle"
     },
     {
       "type": "tire",
@@ -173,21 +198,11 @@
         "front",
         "rear"
       ],
-      "description": "20''*4.0''",
+      "description": "20\"*4.0\" CST Tires",
       "dimensions": {
         "width": 101.6,
         "diameter": 406
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Range(Dual Battery)",
-      "description": "Up to 56 miles"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Model Code",
-      "description": "EL-M20P"
     }
   ]
 }

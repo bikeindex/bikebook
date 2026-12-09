@@ -6,7 +6,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -120,8 +121,19 @@
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 32,
           "range_claimed": 48,
-          "levels": 5
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
         }
       ]
     }

@@ -2,6 +2,7 @@
   "schema_version": "2.2.0",
   "id": "m/huffy/2025/centuric-class-2",
   "manufacturer": "Huffy",
+  "model_group": "Centuric",
   "model": "Centuric Class 2",
   "model_configuration": "complete",
   "type": "bike",
@@ -82,12 +83,17 @@
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 32,
           "range_claimed": 64,
-          "levels": 5
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
         },
         {
           "mode": "throttle",
           "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -133,9 +139,11 @@
       "description": "350W"
     },
     {
-      "type": "unknown",
-      "type_detail": "Features",
-      "description": "Rear Rack"
+      "type": "rack",
+      "position": [
+        "rear"
+      ],
+      "description": "Included"
     }
   ]
 }

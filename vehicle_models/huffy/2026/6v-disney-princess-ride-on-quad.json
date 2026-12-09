@@ -37,9 +37,24 @@
       "url_live": true
     }
   },
-  "drivetrain": [
-    "1-front",
-    "1-rear"
+  "frame": {
+    "material": "steel"
+  },
+  "motors": [
+    {
+      "battery": {
+        "voltage": 6
+      },
+      "operating_modes": [
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/us/ca/off-highway-motor-vehicle"
+          ]
+        }
+      ]
+    }
   ],
   "sizes": [
     {
@@ -54,19 +69,22 @@
   ],
   "components": [
     {
-      "type": "unknown",
-      "type_detail": "Features",
-      "description": "Lights & Sounds"
+      "type": "ebike-battery",
+      "description": "6 V"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "6 V"
+    },
+    {
+      "type": "light",
+      "type_detail": "Lights & Sounds",
+      "description": "Included"
     },
     {
       "type": "unknown",
       "type_detail": "License",
       "description": "Disney"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Battery",
-      "description": "6 V"
     }
   ]
 }

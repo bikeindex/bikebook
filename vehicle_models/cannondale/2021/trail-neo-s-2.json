@@ -74,6 +74,9 @@
       }
     ],
     "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "Shimano E8000"
+    },
     "headset": "IS42/28.6 | IS52/40",
     "seatpost_diameter": 31.6
   },
@@ -145,19 +148,25 @@
   ],
   "motors": [
     {
+      "id": "c/shimano/2018/e7000-du-e7000",
       "drive_wheel": "rear",
       "manufacturer": "Shimano",
-      "model": "STEPS DU-EP7000",
+      "model": "DU-E7000",
+      "model_group": "E7000",
       "kind": "mid-drive",
+      "spindle": "Shimano E8000",
+      "sensor_cadence": true,
       "battery": {
         "capacity": 504,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
+      "max_torque": 60,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 25,
           "range_claimed": 97,
           "e_vehicle_classifications": [
             "evc/gb/electrically-assisted-pedal-cycle"
@@ -253,11 +262,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Shimano",
       "description": "Shimano SC-E7000, Bluetooth enabled"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Shimano",
-      "description": "Shimano STEPS DU-EP7000 250W"
     },
     {
       "type": "fork",

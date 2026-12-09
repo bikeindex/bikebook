@@ -46,14 +46,16 @@
     }
   },
   "frame": {
-    "material": "steel"
+    "material": "steel",
+    "coil_compatible": true
   },
   "suspension": {
     "front": {
       "travel": 140
     },
     "rear": {
-      "travel": 55
+      "travel": 55,
+      "spring": "coil"
     }
   },
   "wheels": [
@@ -201,6 +203,13 @@
       "description": "Taillight with Brake & Turn Signals"
     },
     {
+      "type": "rear-suspension",
+      "position": [
+        "rear"
+      ],
+      "description": "Rear Spring Suspension. T: 55mm"
+    },
+    {
       "type": "tire",
       "position": [
         "front",
@@ -211,14 +220,6 @@
         "width": 101.6,
         "diameter": 406
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Rear",
-      "position": [
-        "rear"
-      ],
-      "description": "Rear Spring Suspension. T: 55mm"
     },
     {
       "type": "unknown",

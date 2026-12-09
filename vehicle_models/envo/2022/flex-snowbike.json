@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -32,10 +33,27 @@
       "url": "https://envodrive.com/products/envo-flex-snowbike",
       "url_live": true
     },
-    "2022": {}
+    "2022": {
+      "original_msrp": 422900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/envo/2022/flex-snowbike.png",
+          "variants": [
+            {
+              "sku": "FLEXSB1000W"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20220811185007/https://envodrive.com/products/envo-flex-snowbike",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "steel"
+    "material": "aluminum",
+    "material_detail": "6061 Foldable Aluminum",
+    "folding": "half-fold"
   },
   "suspension": {
     "front": {}
@@ -62,6 +80,7 @@
   ],
   "motors": [
     {
+      "kind": "hub-drive",
       "battery": {
         "capacity": 840,
         "voltage": 48,
@@ -76,6 +95,14 @@
           "availability": "stock",
           "max_speed": 20,
           "range_claimed": 50,
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/pedal-moped"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
           "e_vehicle_classifications": [
             "evc/pedal-moped"
           ]

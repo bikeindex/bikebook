@@ -42,9 +42,7 @@
     "material": "aluminum"
   },
   "suspension": {
-    "front": {
-      "lockout": true
-    },
+    "front": {},
     "rear": {}
   },
   "wheels": [
@@ -70,8 +68,7 @@
       "position": [
         "front",
         "rear"
-      ],
-      "rotor_diameter": 160
+      ]
     }
   ],
   "motors": [
@@ -196,11 +193,6 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Fully suspension",
-      "description": "Suspension Front Fork and Suspension Middle Device"
-    },
-    {
-      "type": "unknown",
       "type_detail": "Transportation: Sea/Rail transport. It takes about 10 working days for production and 40 working days for shipping, total about 50 working days.",
       "description": "FacebookTwitterWhatsAppPinterest"
     }
@@ -227,10 +219,20 @@
           "url": "https://www.hotebike.com/electric-bike-full-suspension-bicycle-27-5-x-2-6-750w-with-48v-battery/"
         }
       },
+      "suspension": {
+        "front": {
+          "lockout": true
+        }
+      },
       "drivetrain": [
         "1-front",
         "9-rear"
       ],
+      "brakes": {
+        "front+rear": {
+          "rotor_diameter": 160
+        }
+      },
       "motors": {
         "0": {
           "operating_modes": {
@@ -342,11 +344,6 @@
           "type": "unknown",
           "type_detail": "Controller",
           "description": "48V 750W Intelligent Brushless Controller"
-        },
-        {
-          "type": "unknown",
-          "type_detail": "Fully suspension",
-          "description": "Suspension Front Fork and Suspension Middle Device"
         }
       ]
     }

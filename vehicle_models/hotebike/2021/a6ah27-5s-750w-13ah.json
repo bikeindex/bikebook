@@ -41,12 +41,8 @@
     "material": "steel"
   },
   "suspension": {
-    "front": {
-      "travel": 80
-    },
-    "rear": {
-      "travel": 65
-    }
+    "front": {},
+    "rear": {}
   },
   "wheels": [
     {
@@ -93,7 +89,6 @@
           "availability": "stock",
           "max_speed": 40,
           "range_claimed": 100,
-          "levels": 21,
           "e_vehicle_classifications": [
             "evc/pedal-moped"
           ]
@@ -101,18 +96,9 @@
       ]
     }
   ],
-  "weight_limits": [
-    {
-      "load": "payload",
-      "weight": 150
-    }
-  ],
   "sizes": [
     {
-      "name": "One Size",
-      "geometry": {
-        "total_weight": 30.8
-      }
+      "name": "One Size"
     }
   ],
   "components": [
@@ -166,11 +152,6 @@
       "type": "unknown",
       "type_detail": "Controller",
       "description": "48V 750W intelligent brushless controller"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Fully suspension",
-      "description": "suspension front fork and suspension middle device"
     }
   ],
   "market_variants": {
@@ -205,12 +186,21 @@
         "material": "aluminum",
         "material_detail": "6061 Aluminum"
       },
+      "suspension": {
+        "front": {
+          "travel": 80
+        },
+        "rear": {
+          "travel": 65
+        }
+      },
       "motors": {
         "0": {
           "peak_power": 1200,
           "max_torque": 80,
           "operating_modes": {
             "assist stock": {
+              "levels": 5,
               "e_vehicle_classifications": null
             },
             "throttle stock": {
@@ -218,6 +208,19 @@
               "availability": "stock",
               "max_speed": 40
             }
+          }
+        }
+      },
+      "weight_limits": [
+        {
+          "load": "payload",
+          "weight": 150
+        }
+      ],
+      "sizes": {
+        "One Size": {
+          "geometry": {
+            "total_weight": 30.8
           }
         }
       },
@@ -298,11 +301,6 @@
           "type": "unknown",
           "type_detail": "Controller",
           "description": "48V 750W intelligent brushless controller"
-        },
-        {
-          "type": "unknown",
-          "type_detail": "Fully suspension",
-          "description": "suspension front fork and suspension middle device"
         }
       ]
     }

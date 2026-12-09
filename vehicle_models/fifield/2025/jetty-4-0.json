@@ -87,6 +87,7 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
       "manufacturer": "Bafang",
       "model": "RM G05.350.DC",
       "kind": "hub-drive",
@@ -103,8 +104,12 @@
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 32,
           "range_claimed": 97,
-          "levels": 5
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
         },
         {
           "mode": "throttle",
