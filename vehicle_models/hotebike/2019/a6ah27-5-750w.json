@@ -43,13 +43,10 @@
     "2019": {}
   },
   "frame": {
-    "material": "aluminum",
-    "material_detail": "6061 Aluminum"
+    "material": "aluminum"
   },
   "suspension": {
-    "front": {
-      "travel": 80
-    }
+    "front": {}
   },
   "wheels": [
     {
@@ -203,6 +200,14 @@
             }
           },
           "url": "https://www.hotebike.com/750w-fast-adult-electric-bike/"
+        }
+      },
+      "frame": {
+        "material_detail": "6061 Aluminum"
+      },
+      "suspension": {
+        "front": {
+          "travel": 80
         }
       },
       "wheels": {
@@ -359,6 +364,14 @@
             }
           },
           "url": "https://www.hotebike.com/27-5-750w-powerful-electric-mountain-bike-a6ah26-27-5/"
+        }
+      },
+      "frame": {
+        "material_detail": "6061 Aluminum"
+      },
+      "suspension": {
+        "front": {
+          "travel": 80
         }
       },
       "wheels": {
@@ -521,6 +534,14 @@
           "url": "https://www.hotebike.com/48v-750w-mountain-electric-bike-27-5-electric-powered-bicycle-with-hidden-battery-a6ah26/"
         }
       },
+      "frame": {
+        "material_detail": "6061 Aluminum"
+      },
+      "suspension": {
+        "front": {
+          "travel": 80
+        }
+      },
       "wheels": {
         "front+rear 584": {
           "tire_width": 50
@@ -607,6 +628,14 @@
           "url": "https://www.hotebike.com/electric-bicycle-48v-750w-25mph-27-5-inch-with-removable-battery/"
         }
       },
+      "frame": {
+        "material_detail": "6061 Aluminum"
+      },
+      "suspension": {
+        "front": {
+          "travel": 80
+        }
+      },
       "motors": {
         "0": {
           "battery": {
@@ -619,7 +648,11 @@
               ]
             },
             "throttle stock": {
-              "throttle_type": "Thumb"
+              "max_speed": 40,
+              "throttle_type": "Thumb",
+              "e_vehicle_classifications": [
+                "evc/off-highway-motorcycle"
+              ]
             }
           }
         }
@@ -666,6 +699,10 @@
           "description": "48V 13Ah removable lithium‑ion (LG cells)"
         },
         {
+          "type": "ebike-battery",
+          "description": "lockable battery"
+        },
+        {
           "type": "ebike-displayremote",
           "description": "Multi function LCD3 display"
         },
@@ -687,6 +724,10 @@
             "front"
           ],
           "description": "Suspension aluminium alloy front fork"
+        },
+        {
+          "type": "kickstand",
+          "description": "kickstand"
         },
         {
           "type": "light",
@@ -720,8 +761,7 @@
         },
         {
           "type": "unknown",
-          "type_detail": "Additional",
-          "description": "USB charging port, lockable battery, kickstand"
+          "description": "USB charging port"
         }
       ]
     }

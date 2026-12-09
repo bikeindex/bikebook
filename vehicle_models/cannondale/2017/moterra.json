@@ -102,23 +102,30 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/performance-line-cx-bdu250p-cx",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance CX",
+      "model": "BDU250P CX",
       "model_group": "Performance Line CX",
       "kind": "mid-drive",
       "certifications": [
         "UL 2849"
       ],
+      "water_rating": "IP54",
       "battery": {
         "capacity": 500,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
+      "max_torque": 75,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 25,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ]
         }
       ]
     }

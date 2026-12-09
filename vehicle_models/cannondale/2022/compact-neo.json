@@ -156,7 +156,12 @@
       "kind": "hub-drive",
       "sensor_torque": "bottom_bracket_spindle",
       "battery": {
-        "capacity": 250
+        "capacity": 250,
+        "certifications": [
+          "UL 2271",
+          "IEC 62133",
+          "UN 38.3"
+        ]
       },
       "rated_power": 250,
       "max_torque": 40,
@@ -164,9 +169,25 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 76,
+          "max_speed": 32,
+          "range_claimed": 75,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 25,
+          "range_claimed": 75,
           "e_vehicle_classifications": [
             "evc/gb/electrically-assisted-pedal-cycle"
+          ],
+          "markets": [
+            "GB"
           ]
         }
       ]

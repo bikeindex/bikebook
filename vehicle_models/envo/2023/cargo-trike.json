@@ -6,7 +6,8 @@
   "model_configuration": "complete",
   "type": "cargo-trike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
@@ -20,9 +21,259 @@
       "url": "https://envodrive.com/products/envo-flex-cargo",
       "url_live": true
     },
-    "2023": {}
+    "2023": {
+      "original_msrp": 1175000,
+      "original_msrp_currency": "CAD",
+      "url": "https://web.archive.org/web/20230715221840/https://envodrive.com/products/envo-flex-cargo",
+      "url_live": false
+    }
   },
   "frame": {
-    "top_tube": "step_through"
-  }
+    "material": "aluminum",
+    "material_detail": "6061 Foldable Aluminum",
+    "top_tube": "step_through",
+    "folding": "half-fold"
+  },
+  "wheels": [
+    {
+      "bsd": 406,
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "8-rear"
+  ],
+  "gearing": {
+    "front": [
+      52
+    ],
+    "rear": [
+      11,
+      32
+    ]
+  },
+  "groupset": {
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-mechanical",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 180
+    }
+  ],
+  "motors": [
+    {
+      "kind": "hub-drive",
+      "battery": {
+        "capacity": 920,
+        "chemistry": "li-ion",
+        "cells": "LG or Panasonic"
+      },
+      "rated_power": 500,
+      "max_torque": 60,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "range_claimed": 48,
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/ca/power-assisted-bicycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Thumb",
+          "e_vehicle_classifications": [
+            "evc/ca/power-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 180
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size"
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "type_detail": "DISK BRAKE",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Top of the line mechanical disk brakes equipped with electric cut-off sensors provide more safety to the bike as well as the rider. Flex Trike comes with brakes on all of the wheels, allowing for better handling and safer ride."
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Mechanical Disc Brake"
+    },
+    {
+      "type": "brake-pad",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Ceramic Pad"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "180mm",
+      "dimensions": {
+        "diameter": 180
+      }
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "type_detail": "Freewheel",
+      "position": [
+        "rear"
+      ],
+      "description": "11-32T"
+    },
+    {
+      "type": "crankset",
+      "description": "52T, 170mm crank",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "derailleur",
+      "description": "8 Speed"
+    },
+    {
+      "type": "e-bike-wiring-harness",
+      "description": "Water Resistant Wiring"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "The ENVO Battery powering the Flex Trike is super lightweight, down tube mounting Li-Ion pack in a stylish thin ABS case with an auto-connect socket, a charge indicator, security lock. The battery is removable and can reach a range of up to 50km / 30miles per charge on pedal assist level 1. The battery can be charged on or off the bike frame using the little portable CC-CV smart Li-Ion battery charger. The ENVO Battery is an A-grade branded Li-Ion battery, comprising of LG or Panasonic Li-Ion cells and a BMS that avoids battery from overcharging, overloading, and other hazardous activities, thereby increasing both cyclic and calendar life of the battery. Battery cells have been selected for best operating in freezing temperatures. Flex comes with a dual battery option, allowing you to go twice as far in your travels. Dual batteries on Flex Cargo Trike gives you 920Wh of battery capacity, allowing you to travel up to 100km / 62miles on a single charge."
+    },
+    {
+      "type": "ebike-battery",
+      "description": "36V, 12.8Ah"
+    },
+    {
+      "type": "ebike-displayremote",
+      "description": "LCD Display with speedometer, odometer, pedal-assist indicator, etc"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "The ENVO Flex is equipped with an advanced pedal-assist sensor with an optimized torque emulation software. The advanced torque emulating Pedal Assist Sensor (PAS) signals the controller to run the motor between 5 levels of pedal assist, providing a boost to your pedalling depending on the level of assistance you select while riding. The ENVO Flex is equipped with an on-demand thumb throttle that gives you an extra boost which activates the motor proportionally to the twist, does not matter if you are pedaling, to give you a fully electric ride in case you cannot pedal or need an instant acceleration or uphill push."
+    },
+    {
+      "type": "ebike-motor",
+      "manufacturer": "Envo",
+      "description": "ENVO FLEX Flex is equipped with a sealed, powerful, upkeep free, geared hub motor that offers 500W power and 60Nm torque. Our motors are designed efficiently and hence are lighter than most powered geared hub motors in Canada, yet they deliver high torque and efficiency. These ENVO motors are developed for over 20,000Km / 12,500miles maintenance-free ride."
+    },
+    {
+      "type": "ebike-motor",
+      "description": "500W"
+    },
+    {
+      "type": "fender",
+      "description": "Front and Rear"
+    },
+    {
+      "type": "fork",
+      "description": "Solid Fork"
+    },
+    {
+      "type": "handlebar",
+      "description": "Foldable Telescopic"
+    },
+    {
+      "type": "light",
+      "type_detail": "HEADLIGHT",
+      "position": [
+        "front"
+      ],
+      "description": "The FLEX Trike is fitted with high efficiency and bright LED headlight powered by the main battery and controlled by a keypad on the handlebar."
+    },
+    {
+      "type": "light",
+      "description": "Brake triggered Backlight"
+    },
+    {
+      "type": "rack",
+      "description": "Front Rack"
+    },
+    {
+      "type": "saddle",
+      "description": "The unisex saddles, professionally designed with cuts and curves for high performance pedaling, and wide enough for long upright cruises, are the most relaxing, cushion saddles with ultimate comfort and style for all riders."
+    },
+    {
+      "type": "saddle",
+      "description": "Ergonomic Saddle with suspension seat post"
+    },
+    {
+      "type": "stem",
+      "type_detail": "ADJUSTABLE STEM",
+      "description": "The FLEX Trike comes with an adjustable telescopic handlebar, this lets the rider do the ergonomic fine tuning allowing them to choose efficient pedaling position."
+    },
+    {
+      "type": "tire",
+      "type_detail": "Engineered in Canada, the Flex Trike is a stylish light, and compact 20 inch fat tire electric adult trike with foldable aluminum unisex and unisize step-thru frame",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Engineered to be a full-featured, no compromise bicycle first, with the added benefit of power assist when you need it. Switch the power off and experience the unparalleled ride quality of this hybrid bicycle.; ESE – ENVO Sustainable Engineering; Full cargo capacity, with front rack.; Torque emulating smooth PAS, providing incomparable riding experience.; 20in off road style fat tires – perfect for low noise and low drag yet provides adequate grip and load capacity",
+      "dimensions": {
+        "diameter": 406
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Flex Trike comes with 20inch urban style fat tires. These fat tires are cushion enough to improve ride comfort, dynamic maneuverability, and handling in different terrains. Tires are fat and knobby enough for the best grip on wet cement, asphalt paved, dirt or gravel trails which creates minimum noise and drag for normal urban paved rides.",
+      "dimensions": {
+        "diameter": 406
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "TRANSMISSION SYSTEM",
+      "description": "Well-engineered 52T chain ring and 7 speed 11-32 teeth cassette transmission help you overcome up to 25% grade when climbing a hill on gear 1 or 40km/h / 25mph speed on gear 6 with gentle peddling."
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Electronics",
+      "description": "Trike"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Controller",
+      "description": "36V, 500W"
+    }
+  ]
 }

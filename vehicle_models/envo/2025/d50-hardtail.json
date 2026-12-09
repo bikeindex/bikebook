@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
@@ -33,11 +34,35 @@
       "url": "https://envodrive.com/products/envo-d50-electric-hardtail-mountain-bike",
       "url_live": true
     },
-    "2025": {}
+    "2025": {
+      "original_msrp": 319900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Mustard",
+          "colors": [
+            "yellow"
+          ],
+          "variants": [
+            {
+              "sku": "END50B4815MB",
+              "size": "Large"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20250806031353/https://envodrive.com/products/envo-d50-electric-hardtail-mountain-bike",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
+    "mounts": [
+      {
+        "type": "rack"
+      }
+    ],
     "bottom_bracket": {
       "width": 68
     },
@@ -113,6 +138,15 @@
           "availability": "stock",
           "max_speed": 45,
           "range_claimed": 150,
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/pedal-moped"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/pedal-moped"
           ]

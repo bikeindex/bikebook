@@ -61,10 +61,6 @@
     "3-front",
     "7-rear"
   ],
-  "groupset": {
-    "manufacturer": "Shimano",
-    "electronic": false
-  },
   "brakes": [
     {
       "type": "disc-mechanical",
@@ -100,6 +96,7 @@
           "mode": "throttle",
           "availability": "stock",
           "max_speed": 32,
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -214,6 +211,10 @@
           "tire_width": 50
         }
       },
+      "groupset": {
+        "manufacturer": "Shimano",
+        "electronic": false
+      },
       "brakes": {
         "front+rear": {
           "type": "disc-hydraulic"
@@ -229,10 +230,11 @@
               ]
             },
             "throttle stock": {
+              "max_speed": 40,
               "e_vehicle_classifications": [
                 "evc/pedal-moped"
               ],
-              "max_speed": null
+              "throttle_type": null
             }
           }
         }
@@ -347,6 +349,10 @@
           "tire_width": 50
         }
       },
+      "groupset": {
+        "manufacturer": "Shimano",
+        "electronic": false
+      },
       "motors": {
         "0": {
           "drive_wheel": "rear",
@@ -362,7 +368,6 @@
               ]
             },
             "throttle stock": {
-              "throttle_type": "Thumb",
               "e_vehicle_classifications": [
                 "evc/l1e-b-moped"
               ],
@@ -437,6 +442,10 @@
           "tire_width": 50
         }
       },
+      "groupset": {
+        "manufacturer": "Shimano",
+        "electronic": false
+      },
       "brakes": {
         "front+rear": {
           "type": "disc-hydraulic"
@@ -449,7 +458,6 @@
               "e_vehicle_classifications": null
             },
             "throttle stock": {
-              "throttle_type": "Thumb",
               "max_speed": null,
               "e_vehicle_classifications": null
             }

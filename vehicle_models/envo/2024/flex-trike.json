@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "tricycle",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -31,7 +32,39 @@
       "url": "https://envodrive.com/products/envo-flex-trike",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 342900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/envo/2024/flex-trike-black.png",
+          "variants": [
+            {
+              "sku": "FLTRK-BLKS",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "variants": [
+            {
+              "sku": "FLTRK-ORS",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20240623140058/https://envodrive.com/products/envo-flex-trike",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -92,6 +125,7 @@
         "voltage": 48
       },
       "rated_power": 1000,
+      "peak_power": 1000,
       "max_torque": 80,
       "operating_modes": [
         {
@@ -100,6 +134,14 @@
           "max_speed": 45,
           "range_claimed": 100,
           "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/pedal-moped"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/pedal-moped"
           ]

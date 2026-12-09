@@ -6,7 +6,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -137,6 +138,15 @@
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 40,
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/off-highway-motorcycle"
           ]

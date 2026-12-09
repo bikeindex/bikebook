@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -72,6 +73,150 @@
       "url": "https://envodrive.com/products/envo-flex-urban",
       "url_live": true
     },
-    "2022": {}
-  }
+    "2022": {
+      "original_msrp": 279900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "FLEX500WFHM-BLKL",
+              "size": "One Size",
+              "original_msrp": 282900
+            },
+            {
+              "sku": "FLEX500WFHM-BLKLD",
+              "size": "One Size",
+              "original_msrp": 347900
+            },
+            {
+              "sku": "FLEX500WFHM-BLKS",
+              "size": "One Size"
+            },
+            {
+              "sku": "FLEX500WFHM-BLKSD",
+              "size": "One Size",
+              "original_msrp": 344900
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/envo/2022/flex-urban.png",
+          "variants": [
+            {
+              "sku": "FLEX500WFHM-BLUS",
+              "size": "One Size"
+            },
+            {
+              "sku": "FLEX500WFHM-BLUSD",
+              "size": "One Size",
+              "original_msrp": 344900
+            }
+          ]
+        },
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "variants": [
+            {
+              "sku": "FLEX500WFHM-ORL",
+              "size": "One Size",
+              "original_msrp": 282900
+            },
+            {
+              "sku": "FLEX500WFHM-ORLD",
+              "size": "One Size",
+              "original_msrp": 347900
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20220811174000/https://envodrive.com/products/envo-flex-urban",
+      "url_live": false
+    }
+  },
+  "frame": {
+    "material": "aluminum"
+  },
+  "wheels": [
+    {
+      "bsd": 406,
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "8-rear"
+  ],
+  "brakes": [
+    {
+      "type": "disc-mechanical",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
+  "motors": [
+    {
+      "kind": "hub-drive",
+      "battery": {
+        "capacity": 461
+      },
+      "rated_power": 500,
+      "max_torque": 60,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 100,
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/ca/power-assisted-bicycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Thumb",
+          "e_vehicle_classifications": [
+            "evc/pedal-moped"
+          ]
+        },
+        {
+          "mode": "assist",
+          "availability": "app_update",
+          "max_speed": 50,
+          "e_vehicle_classifications": [
+            "evc/pedal-moped"
+          ]
+        }
+      ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 180
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size"
+    }
+  ]
 }

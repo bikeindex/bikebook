@@ -6,7 +6,8 @@
   "model_configuration": "complete",
   "type": "cargo",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
@@ -72,7 +73,37 @@
       "url": "https://envodrive.com/products/envo-st50-electric-bike",
       "url_live": true
     },
-    "2023": {}
+    "2023": {
+      "original_msrp": 267900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Cactus",
+          "stock_photo": "https://bikebook.bikeindex.org/envo/2023/st50.png",
+          "variants": [
+            {
+              "sku": "ENST50R14M17",
+              "size": "Small"
+            }
+          ]
+        },
+        {
+          "name": "Maroon",
+          "colors": [
+            "red"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/envo/2023/st50-maroon.png",
+          "variants": [
+            {
+              "sku": "ENST50R14M20",
+              "size": "Large"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20230610104914/https://envodrive.com/products/envo-st50-electric-bike",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -132,6 +163,7 @@
       "drive_wheel": "rear",
       "kind": "hub-drive",
       "sensor_cadence": true,
+      "sensor_speed": "spoke_magnet",
       "sensor_torque": "bottom_bracket_spindle",
       "certifications": [
         "UL 2849"
@@ -150,6 +182,15 @@
           "availability": "stock",
           "max_speed": 45,
           "range_claimed": 150,
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/pedal-moped"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/pedal-moped"
           ]
@@ -158,6 +199,10 @@
     }
   ],
   "weight_limits": [
+    {
+      "load": "cargo",
+      "weight": 25
+    },
     {
       "load": "payload",
       "weight": 200

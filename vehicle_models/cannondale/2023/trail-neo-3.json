@@ -100,9 +100,7 @@
       ],
       "tire_width": 61,
       "tire_system": "tubeless_ready",
-      "axle": "quick_release",
-      "axle_diameter": 9,
-      "axle_spacing": 135
+      "axle": "quick_release"
     }
   ],
   "drivetrain": [
@@ -155,7 +153,8 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 32,
+          "max_speed": 25,
+          "range_claimed": 140,
           "e_vehicle_classifications": [
             "evc/us/class-1"
           ]
@@ -393,14 +392,20 @@
         },
         "2025": false
       },
+      "wheels": {
+        "rear 622": {
+          "axle_diameter": 9,
+          "axle_spacing": 135
+        }
+      },
       "motors": {
         "0": {
           "operating_modes": {
             "assist stock": {
-              "max_speed": 25,
               "e_vehicle_classifications": [
                 "evc/eu/epac"
-              ]
+              ],
+              "range_claimed": null
             }
           }
         }

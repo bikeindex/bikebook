@@ -63,7 +63,10 @@
         ],
         "interface": "mik"
       }
-    ]
+    ],
+    "bottom_bracket": {
+      "spindle": "Shimano EP8"
+    }
   },
   "wheels": [
     {
@@ -104,15 +107,20 @@
   ],
   "motors": [
     {
+      "id": "c/shimano/2024/ep500-du-ep500",
       "drive_wheel": "rear",
       "manufacturer": "Shimano",
-      "model": "EP5",
+      "model": "DU-EP500",
+      "model_group": "EP500",
       "kind": "mid-drive",
+      "spindle": "Shimano EP8",
+      "sensor_cadence": true,
       "battery": {
         "capacity": 504,
         "voltage": 36,
         "chemistry": "li-ion"
       },
+      "rated_power": 250,
       "max_torque": 50,
       "operating_modes": [
         {

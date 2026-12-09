@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "road-biking",
   "handlebar_type": "horizontal",
@@ -32,11 +33,35 @@
       "url": "https://envodrive.com/products/envo-stax-electric-road-bike",
       "url_live": true
     },
-    "2025": {}
+    "2025": {
+      "original_msrp": 247900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/envo/2025/stax.png",
+          "variants": [
+            {
+              "sku": "SCBUL",
+              "gtin": "665878845100"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20250702074841/https://envodrive.com/products/envo-stax-electric-road-bike",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
     "material_detail": "6061-T6 Aluminum",
+    "mounts": [
+      {
+        "type": "fender"
+      },
+      {
+        "type": "rack"
+      }
+    ],
     "cable_routing": "stealth",
     "bottom_bracket": {
       "width": 73
@@ -60,6 +85,22 @@
         "rear"
       ],
       "tire_width": 40
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "front"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "rear"
+      ]
     }
   ],
   "drivetrain": [
@@ -111,6 +152,15 @@
           "availability": "stock",
           "max_speed": 32,
           "range_claimed": 100,
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/ca/power-assisted-bicycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/ca/power-assisted-bicycle"
           ]
