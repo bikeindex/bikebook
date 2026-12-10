@@ -11,7 +11,7 @@
   ],
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -38,6 +38,8 @@
     }
   },
   "frame": {
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum",
     "mounts": [
       {
         "type": "fender"
@@ -45,6 +47,372 @@
       {
         "type": "rack"
       }
+    ],
+    "bottom_bracket": {
+      "spindle": "Shimano EP8"
+    },
+    "seatpost_diameter": 31.6,
+    "seatpost_clamp_diameter": 34.9
+  },
+  "suspension": {
+    "front": {
+      "travel": 100
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 58,
+      "axle": "thru_axle",
+      "axle_diameter": 15,
+      "axle_spacing": 100,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 58,
+      "axle_diameter": 10,
+      "axle_spacing": 135,
+      "cassette_interface": "hg"
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "11-rear"
+  ],
+  "gearing": {
+    "front": [
+      38
+    ],
+    "rear": [
+      11,
+      40
     ]
-  }
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Deore",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 180
+    }
+  ],
+  "motors": [
+    {
+      "id": "c/shimano/2022/ep801-du-ep801",
+      "drive_wheel": "rear",
+      "manufacturer": "Shimano",
+      "model": "DU-EP801",
+      "model_group": "EP801",
+      "kind": "mid-drive",
+      "spindle": "Shimano EP8",
+      "sensor_cadence": true,
+      "certifications": [
+        "UL 2849"
+      ],
+      "battery": {
+        "capacity": 725
+      },
+      "rated_power": 250,
+      "max_torque": 85,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-1",
+            "evc/ca/power-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "S",
+      "geometry": {
+        "reach": 420,
+        "stack": 662,
+        "top_tube_effective": 622,
+        "seat_tube_ct": 400,
+        "head_angle": 68,
+        "seat_angle": 73,
+        "head_tube": 160,
+        "chainstay": 480,
+        "wheelbase": 1181,
+        "standover": 695,
+        "bb_height": 295,
+        "rider_height_min": 1520,
+        "rider_height_max": 1680
+      }
+    },
+    {
+      "name": "M",
+      "geometry": {
+        "reach": 430,
+        "stack": 680,
+        "top_tube_effective": 638,
+        "seat_tube_ct": 460,
+        "head_angle": 68,
+        "seat_angle": 73,
+        "head_tube": 180,
+        "chainstay": 480,
+        "wheelbase": 1199,
+        "standover": 750,
+        "bb_height": 295,
+        "total_weight": 26.48,
+        "rider_height_min": 1680,
+        "rider_height_max": 1800
+      }
+    },
+    {
+      "name": "L",
+      "geometry": {
+        "reach": 440,
+        "stack": 699,
+        "top_tube_effective": 654,
+        "seat_tube_ct": 525,
+        "head_angle": 68,
+        "seat_angle": 73,
+        "head_tube": 200,
+        "chainstay": 480,
+        "wheelbase": 1216,
+        "standover": 810,
+        "bb_height": 295,
+        "rider_height_min": 1800,
+        "rider_height_max": 1930
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M4100/MT410 | 2 Pistons"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano RT66 | 180mm",
+      "dimensions": {
+        "diameter": 180
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano HG601 | 11s"
+    },
+    {
+      "type": "chainrings",
+      "manufacturer": "Shimano",
+      "description": "Shimano E-BIKE SYSTEMS CRET600 | 38T Single chain guard"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SLX 11s 11-40T"
+    },
+    {
+      "type": "computer",
+      "manufacturer": "Shimano",
+      "description": "Shimano E-BIKE SYSTEMS EN610"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "CRANKARM",
+      "manufacturer": "Shimano",
+      "description": "Shimano M8150"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M4120 | 10/11s"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "BMZ Gen2 725Wh"
+    },
+    {
+      "type": "ebike-motor",
+      "manufacturer": "Shimano",
+      "description": "Shimano E-BIKE SYSTEMS EP801 | 250W | 85Nm"
+    },
+    {
+      "type": "fender",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Sunny Wheel"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "SR Suntour",
+      "description": "Suntour Mobie 34 100mm w/Preload adjuster",
+      "dimensions": {
+        "travel": 100
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Soft Comfort | Single lock"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Comp | 680mm | 25mm rise | 9° backsweep",
+      "dimensions": {
+        "width": 680,
+        "rise": 25
+      },
+      "angles": {
+        "backsweep": 9
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Custom"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula | DC-71 | Sealed | 6bolts TA 15x100mm",
+      "dimensions": {
+        "axle_diameter": 15,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula EHL-135S | Sealed | 6bolts | 10x135mm | HG",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "kickstand",
+      "description": "Kickstand Devinci Black"
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo C211DU"
+    },
+    {
+      "type": "remote",
+      "manufacturer": "TranzX",
+      "description": "TranzX Dropper 31.6mm 1xLever"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front"
+      ],
+      "description": "V2 Comp | 23mm inner",
+      "dimensions": {
+        "inner_width": 23
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "TranzX",
+      "description": "TranzX Dropper 31.6mm 1xLever",
+      "dimensions": {
+        "diameter": 31.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M5100 | 11s"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless 14G"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "TranzX",
+      "description": "TranzX I-Alloy | B:31.8mm | 70mm | 7°",
+      "dimensions": {
+        "length": 70,
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 7
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Continental",
+      "description": "Continental Ruban | Reflex | 29x2.30",
+      "dimensions": {
+        "width": 58.42,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed & Assembled in Canada"
+    }
+  ]
 }

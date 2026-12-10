@@ -32,6 +32,7 @@
   },
   "frame": {
     "material": "aluminum",
+    "material_detail": "Aluminum Optimum G02",
     "mounts": [
       {
         "type": "fender",
@@ -45,8 +46,60 @@
           "rear"
         ]
       }
+    ],
+    "seatpost_diameter": 27.2,
+    "seatpost_clamp_diameter": 31.8
+  },
+  "wheels": [
+    {
+      "bsd": 584,
+      "position": [
+        "front"
+      ],
+      "tire_width": 44,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 44,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "8-rear"
+  ],
+  "gearing": {
+    "front": [
+      36
+    ],
+    "rear": [
+      11,
+      34
     ]
   },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Altus",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-mechanical",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 160
+    }
+  ],
   "sizes": [
     {
       "name": "XS",
@@ -137,6 +190,225 @@
         "rider_height_min": 1850,
         "rider_height_max": 1930
       }
+    },
+    {
+      "name": "XS (N/D)"
+    },
+    {
+      "name": "S (N/D)"
+    },
+    {
+      "name": "M (N/D)",
+      "geometry": {
+        "total_weight": 12.42
+      }
+    },
+    {
+      "name": "L (N/D)"
+    },
+    {
+      "name": "XL (N/D)"
+    }
+  ],
+  "components": [
+    {
+      "type": "bashguardchain-guide",
+      "description": "CD-04D"
+    },
+    {
+      "type": "brake",
+      "type_detail": "REAR BRAKE CALIPER",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro MD-M280 | Mechanical"
+    },
+    {
+      "type": "brake",
+      "type_detail": "FRONT BRAKE CALIPER",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro MD-M280 | Mechanical"
+    },
+    {
+      "type": "brake-lever",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro ML-520"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Stainless | 160mm",
+      "dimensions": {
+        "diameter": 160
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC Z | 8s"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SunRace",
+      "description": "Sunrace | 8s | 11-34T"
+    },
+    {
+      "type": "crankset",
+      "description": "Alloy | 36T"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Altus M310 | Smart Cage | 8s"
+    },
+    {
+      "type": "fender",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Sunny Wheel | 27.5"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "Devinci",
+      "description": "Devinci Aluminum Optimum G02"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "manufacturer": "Devinci",
+      "description": "Devinci Foam | w/lock"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Comp | B:31.8mm | R:10mm | W:680mm",
+      "dimensions": {
+        "width": 680,
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "headset",
+      "description": "CH-9280 | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Disc | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Disc | QR 10x135mm",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo B123"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp db | 18mm inner",
+      "dimensions": {
+        "inner_width": 18
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Devinci",
+      "description": "Devinci | 27.2mm",
+      "dimensions": {
+        "diameter": 27.2
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy | 31.8mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano M310 | 8s"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless 14G"
+    },
+    {
+      "type": "stem",
+      "description": "V2 Pro | B:31.8mm | 17°",
+      "dimensions": {
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 17
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda Kwick Seven.5 | 27.5x1.75",
+      "dimensions": {
+        "width": 44.45,
+        "diameter": 584
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed in Canada"
     }
   ]
 }

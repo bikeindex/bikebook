@@ -8,10 +8,10 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "road-biking",
+  "primary_activity": "atb-cyclocross",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/redline/2014/conquest-team.jpg",
-  "description": "New Conquest Carbon with MSD (Milti Space Design), PF30 BB,Tapered headtube and internal cable routing",
+  "description": "The ultimate build for the very best in a performance cyclo-cross bike. Full carbon fiber UCI approved frame with internal brakes and Di2 cables. For racers wanting to experience the ride of the winningest cyclo-cross bike in America.",
   "first_year": 2014,
   "final_year": 2014,
   "years": {
@@ -28,7 +28,7 @@
           "stock_photo": "https://bikebook.bikeindex.org/redline/2014/conquest-team.jpg"
         }
       ],
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/redline/2014/conquest_team.json",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-43/20171022115720/http://redlinebicycles.com/bikes/2014-conquest-team/",
       "url_live": false
     }
   },
@@ -42,6 +42,15 @@
     "seatpost_diameter": 31.6,
     "seatpost_clamp_diameter": 34.9
   },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "drivetrain": [
     "2-front",
     "10-rear"
@@ -65,6 +74,108 @@
         "rear"
       ],
       "caliper_mount": "Brake Bosses"
+    }
+  ],
+  "sizes": [
+    {
+      "name": "48",
+      "geometry": {
+        "reach": 366,
+        "stack": 538,
+        "top_tube_effective": 520,
+        "seat_tube_ct": 480,
+        "head_angle": 71,
+        "seat_angle": 74,
+        "head_tube": 107,
+        "chainstay": 425,
+        "wheelbase": 993,
+        "standover": 750,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 400,
+        "stem_length": 90,
+        "crank_length": 170
+      }
+    },
+    {
+      "name": "51",
+      "geometry": {
+        "reach": 376,
+        "stack": 538,
+        "top_tube_effective": 530,
+        "seat_tube_ct": 510,
+        "head_angle": 71,
+        "seat_angle": 74,
+        "head_tube": 107,
+        "chainstay": 425,
+        "wheelbase": 1001,
+        "standover": 768,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 420,
+        "stem_length": 100,
+        "crank_length": 172.5
+      }
+    },
+    {
+      "name": "54",
+      "geometry": {
+        "reach": 378,
+        "stack": 554,
+        "top_tube_effective": 547,
+        "seat_tube_ct": 520,
+        "head_angle": 72,
+        "seat_angle": 72,
+        "head_tube": 121,
+        "chainstay": 425,
+        "wheelbase": 1002,
+        "standover": 786,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 420,
+        "stem_length": 100,
+        "crank_length": 172.5
+      }
+    },
+    {
+      "name": "56",
+      "geometry": {
+        "reach": 390,
+        "stack": 573,
+        "top_tube_effective": 565,
+        "seat_tube_ct": 540,
+        "head_angle": 72,
+        "seat_angle": 73,
+        "head_tube": 141,
+        "chainstay": 425,
+        "wheelbase": 1020,
+        "standover": 803,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 440,
+        "stem_length": 110,
+        "crank_length": 172.5
+      }
+    },
+    {
+      "name": "58",
+      "geometry": {
+        "reach": 394,
+        "stack": 590,
+        "top_tube_effective": 585,
+        "seat_tube_ct": 550,
+        "head_angle": 73,
+        "seat_angle": 72,
+        "head_tube": 155,
+        "chainstay": 425,
+        "wheelbase": 1018,
+        "standover": 820,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 440,
+        "stem_length": 110,
+        "crank_length": 175
+      }
     }
   ],
   "components": [
@@ -102,9 +213,18 @@
     },
     {
       "type": "derailleur",
+      "type_detail": "Derailleur-Rear",
       "position": [
-        "front",
         "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Ultegra DI2"
+    },
+    {
+      "type": "derailleur",
+      "type_detail": "Derailleur-Front",
+      "position": [
+        "front"
       ],
       "manufacturer": "Shimano",
       "description": "Shimano Ultegra DI2"
@@ -114,18 +234,18 @@
       "description": "Full Carbon with 11/8\" - 1 1/2\" tapered steerer utilizing RCT construction"
     },
     {
-      "type": "gripstape",
-      "type_detail": "Bar Tape",
-      "manufacturer": "Redline",
-      "description": "Redline poly with gel"
-    },
-    {
       "type": "handlebar",
       "manufacturer": "FSA",
       "description": "FSA Energy compact 31.8MM, 125MM drop",
       "dimensions": {
         "diameter": 31.8
       }
+    },
+    {
+      "type": "handlebar",
+      "type_detail": "Bar Wrap",
+      "manufacturer": "Redline",
+      "description": "Redline poly with gel"
     },
     {
       "type": "headset",
@@ -152,6 +272,7 @@
     },
     {
       "type": "shift-and-brake-lever",
+      "type_detail": "Shifters/Brake Levers",
       "manufacturer": "Shimano",
       "description": "Shimano Ultegra DI2"
     },
@@ -171,6 +292,7 @@
     },
     {
       "type": "wheel",
+      "type_detail": "Wheelset",
       "manufacturer": "Shimano",
       "description": "Shimano Ultegra"
     }

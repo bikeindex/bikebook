@@ -105,6 +105,8 @@
   "motors": [
     {
       "kind": "hub-drive",
+      "sensor_cadence": true,
+      "sensor_torque": "bottom_bracket_spindle",
       "certifications": [
         "UL 2849"
       ],
@@ -133,7 +135,11 @@
         {
           "mode": "throttle",
           "availability": "stock",
-          "throttle_type": "Thumb"
+          "max_speed": 43,
+          "throttle_type": "Thumb",
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
         }
       ]
     }
@@ -365,11 +371,6 @@
       "type": "unknown",
       "type_detail": "Puncture Protection",
       "description": "3mm Anti-Puncture Layer"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Assist System",
-      "description": "Torque Sensor(The instrument can be set with torque or cadence.)"
     },
     {
       "type": "unknown",

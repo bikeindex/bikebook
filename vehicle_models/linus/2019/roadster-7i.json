@@ -25,17 +25,17 @@
           "variants": [
             {
               "sku": "B/AA226MMT1M2",
-              "size": "M"
+              "size": "Medium"
             },
             {
               "sku": "B/AA226MMT1S2",
               "gtin": "817905102766",
-              "size": "S"
+              "size": "Small"
             },
             {
               "sku": "B/AA226MMT1L2",
               "gtin": "817905102742",
-              "size": "L"
+              "size": "Large"
             }
           ]
         },
@@ -49,12 +49,12 @@
             {
               "sku": "B/AA226MSG1M2",
               "gtin": "817905100199",
-              "size": "M"
+              "size": "Medium"
             },
             {
               "sku": "B/AA226MSG1L2",
               "gtin": "817905100182",
-              "size": "L"
+              "size": "Large"
             }
           ]
         }
@@ -62,7 +62,38 @@
       "url": "https://www.linusbike.com/products/roadster-7i",
       "url_live": true
     },
-    "2019": {}
+    "2019": {
+      "original_msrp": 79900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Matte Sea Green",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/linus/2019/roadster-7i.jpg",
+          "variants": [
+            {
+              "sku": "B/AA226MSG1S2",
+              "gtin": "817905100205",
+              "size": "Small"
+            },
+            {
+              "sku": "B/AA226MSG1M2",
+              "gtin": "817905100199",
+              "size": "Medium"
+            },
+            {
+              "sku": "B/AA226MSG1L2",
+              "gtin": "817905100182",
+              "size": "Large"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20190721153337/https://linusbike.com/products/roadster-7i",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel",
@@ -118,16 +149,22 @@
   ],
   "sizes": [
     {
-      "name": "S"
+      "name": "Small"
     },
     {
-      "name": "M",
+      "name": "Medium",
       "geometry": {
-        "total_weight": 15.4
+        "total_weight": 15.4,
+        "rider_height_min": 1625,
+        "rider_height_max": 1752
       }
     },
     {
-      "name": "L"
+      "name": "Large",
+      "geometry": {
+        "rider_height_min": 1752,
+        "rider_height_max": 1879
+      }
     }
   ],
   "components": [

@@ -11,7 +11,7 @@
   ],
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -32,13 +32,103 @@
           "stock_photo": "https://bikebook.bikeindex.org/devinci/2024/e-griffin-ep8-11s.png"
         }
       ],
-      "url": "https://www.devinci.com/en/2025-bikes/e-hybrid-2025/e-griffin-ep8-11s-goldland/",
+      "url": "https://www.devinci.com/en/bikes-2024/e-hybrid-2024/e-griffin-ep8-11s-goldland/",
       "url_live": true
     }
   },
   "frame": {
-    "top_tube": "step_through"
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum",
+    "top_tube": "step_through",
+    "bottom_bracket": {
+      "spindle": "Shimano EP8"
+    },
+    "seatpost_diameter": 31.6,
+    "seatpost_clamp_diameter": 34.9
   },
+  "suspension": {
+    "front": {
+      "travel": 80
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 56
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 56,
+      "axle_diameter": 10,
+      "axle_spacing": 135,
+      "cassette_interface": "hg"
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "11-rear"
+  ],
+  "gearing": {
+    "front": [
+      38
+    ],
+    "rear": [
+      11,
+      40
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Deore",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 180
+    }
+  ],
+  "motors": [
+    {
+      "id": "c/shimano/2022/ep801-du-ep801",
+      "drive_wheel": "rear",
+      "manufacturer": "Shimano",
+      "model": "DU-EP801",
+      "model_group": "EP801",
+      "kind": "mid-drive",
+      "spindle": "Shimano EP8",
+      "sensor_cadence": true,
+      "certifications": [
+        "UL 2849"
+      ],
+      "battery": {
+        "capacity": 725
+      },
+      "rated_power": 250,
+      "max_torque": 85,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-1",
+            "evc/ca/power-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "S",
@@ -72,6 +162,7 @@
         "wheelbase": 1199,
         "standover": 718,
         "bb_height": 295,
+        "total_weight": 26.77,
         "rider_height_min": 1680,
         "rider_height_max": 1800
       }
@@ -93,6 +184,212 @@
         "rider_height_min": 1800,
         "rider_height_max": 1930
       }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M4100/MT410 | 2 Pistons"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano RT66 | 180mm",
+      "dimensions": {
+        "diameter": 180
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano HG601 | 11s"
+    },
+    {
+      "type": "chainrings",
+      "manufacturer": "Shimano",
+      "description": "Shimano E-BIKE SYSTEMS CRET600 | 38T Single chain guard"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SLX 11s 11-40T"
+    },
+    {
+      "type": "computer",
+      "manufacturer": "Shimano",
+      "description": "Shimano E-BIKE SYSTEMS EN610"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "CRANKARM",
+      "manufacturer": "Shimano",
+      "description": "Shimano M8150"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M4120 | 10/11s"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "BMZ Gen2 725Wh"
+    },
+    {
+      "type": "ebike-motor",
+      "manufacturer": "Shimano",
+      "description": "Shimano E-BIKE SYSTEMS EP801 | 250W | 85Nm"
+    },
+    {
+      "type": "fender",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Sunny Wheel"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "SR Suntour",
+      "description": "Suntour Mobie 34 80mm w/Preload adjuster",
+      "dimensions": {
+        "travel": 80
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "manufacturer": "Velo",
+      "description": "Velo Ergo Comfort"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Comp | 640mm | 48mm rise | 40° backsweep",
+      "dimensions": {
+        "width": 640,
+        "rise": 48
+      },
+      "angles": {
+        "backsweep": 40
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Custom"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula EHL-135S | Sealed | 6bolts | 10x135mm | HG",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "kickstand",
+      "description": "Kickstand Devinci Black"
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo C211DU"
+    },
+    {
+      "type": "remote",
+      "manufacturer": "TranzX",
+      "description": "TranzX Dropper 31.6mm 1xLever"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front"
+      ],
+      "description": "V2 Comp | 23mm inner",
+      "dimensions": {
+        "inner_width": 23
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "TranzX",
+      "description": "TranzX Dropper 31.6mm 1xLever",
+      "dimensions": {
+        "diameter": 31.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M5100 | 11s"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless 14G"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "TranzX",
+      "description": "TranzX I-Alloy | B:31.8mm | 70mm | 7°",
+      "dimensions": {
+        "length": 70,
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 7
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda KwickNine | 29x2.2 | KS",
+      "dimensions": {
+        "width": 55.88,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed & Assembled in Canada"
     }
   ]
 }

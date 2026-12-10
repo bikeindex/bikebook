@@ -2,6 +2,7 @@
   "schema_version": "2.2.0",
   "id": "m/devinci/2021/leo-105",
   "manufacturer": "Devinci",
+  "model_group": "Leo",
   "model": "Leo 105",
   "model_configuration": "complete",
   "markets": [
@@ -41,6 +42,65 @@
       "url_live": true
     }
   },
+  "frame": {
+    "material": "composite",
+    "bottom_bracket": {
+      "shell": "BB86",
+      "width": 86.5
+    },
+    "seatpost_diameter": 31.6,
+    "seatpost_clamp_diameter": 34.9
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 25,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 25,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 130
+    }
+  ],
+  "drivetrain": [
+    "2-front",
+    "11-rear"
+  ],
+  "gearing": {
+    "front": [
+      34,
+      50
+    ],
+    "rear": [
+      11,
+      28
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "105",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "caliper",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "XS - 50cm",
@@ -131,6 +191,210 @@
         "rider_height_min": 1850,
         "rider_height_max": 1930
       }
+    },
+    {
+      "name": "XS - 50cm (N/D)"
+    },
+    {
+      "name": "S - 52cm (N/D)"
+    },
+    {
+      "name": "M - 54cm (N/D)",
+      "geometry": {
+        "total_weight": 8.4
+      }
+    },
+    {
+      "name": "L - 57cm (N/D)"
+    },
+    {
+      "name": "XL - 60cm (N/D)"
+    }
+  ],
+  "components": [
+    {
+      "type": "bottom-bracket",
+      "manufacturer": "Shimano",
+      "description": "Shimano BB86 | Pressfit"
+    },
+    {
+      "type": "brake",
+      "type_detail": "REAR BRAKE CALIPER",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro T741R | Direct mount"
+    },
+    {
+      "type": "brake",
+      "type_detail": "FRONT BRAKE CALIPER",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro T531F | Direct mount"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano HG601 | 11s"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano 105 R7000 | 11s | 11-28T | SH"
+    },
+    {
+      "type": "crankset",
+      "manufacturer": "Shimano",
+      "description": "Shimano RS510 | 50/34T"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano 105 R7000 | 11s"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano 105 R7000 | 2s"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "Devinci",
+      "description": "Devinci Carbon Leggera"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "HANDLEBAR TAPE",
+      "description": "Super Soft"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Comp | B:31.8mm | R:75mm | D:120mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Orbit | C40 | Integrated"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula RB-51 | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula RB-5711 | QR 10x130mm | SH",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 130
+      }
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Pro | 18mm inner",
+      "dimensions": {
+        "inner_width": 18
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "description": "V2 Comp | 31.6mm",
+      "dimensions": {
+        "diameter": 31.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shift-and-brake-lever",
+      "type_detail": "FRONT SHIFT / BRAKE LEVER",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano 105 R7000 | 2s"
+    },
+    {
+      "type": "shift-and-brake-lever",
+      "type_detail": "REAR SHIFT / BRAKE LEVER",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano 105 R7000 | 11s"
+    },
+    {
+      "type": "spokes",
+      "description": "Sapim Stainless 14G w/Nylok"
+    },
+    {
+      "type": "stem",
+      "description": "V2 Pro | B:31.8mm | 6°",
+      "dimensions": {
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 6
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Detonator | 700x25c | Silkworm",
+      "dimensions": {
+        "width": 25,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed & Assembled in Canada"
     }
   ]
 }

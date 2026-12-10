@@ -42,8 +42,65 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum G02",
+    "seatpost_diameter": 27.2,
+    "seatpost_clamp_diameter": 31.8
   },
+  "suspension": {
+    "front": {
+      "travel": 63
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 406,
+      "position": [
+        "front"
+      ],
+      "tire_width": 56,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 406,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 56,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "6-rear"
+  ],
+  "gearing": {
+    "front": [
+      28
+    ],
+    "rear": [
+      14,
+      28
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-mechanical",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 160
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
@@ -62,6 +119,205 @@
         "rider_height_min": 1140,
         "rider_height_max": 1320
       }
+    },
+    {
+      "name": "One size (N/D)",
+      "geometry": {
+        "total_weight": 11.38
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "type_detail": "REAR BRAKE CALIPER",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro Aries MD-M280 | Mechanical"
+    },
+    {
+      "type": "brake",
+      "type_detail": "FRONT BRAKE CALIPER",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro Aries MD-M280 | Mechanical"
+    },
+    {
+      "type": "brake-lever",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro JL-510"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Stainless | 160mm",
+      "dimensions": {
+        "diameter": 160
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC Z | 6s"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano | 6s | 14-28T"
+    },
+    {
+      "type": "crankset",
+      "description": "Alloy | 28T Narrow Wide"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano TZ-500 | 6s"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "SR Suntour",
+      "description": "SR Suntour XCT-DS Jr | 63mm",
+      "dimensions": {
+        "travel": 63
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Kraton"
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "Devinci",
+      "description": "Devinci | B:25.4 mm | R:20mm | W:600mm",
+      "dimensions": {
+        "width": 600,
+        "diameter": 25.4
+      }
+    },
+    {
+      "type": "headset",
+      "description": "CH-9280 | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Disc | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Disc | QR 10x135mm",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo M113"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp db | 21mm inner",
+      "dimensions": {
+        "inner_width": 21
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Devinci",
+      "description": "Devinci | 27.2mm",
+      "dimensions": {
+        "diameter": 27.2
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy | Quick Release | 31.8mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano TX-30 | 6s"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless 14G"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "Devinci",
+      "description": "Devinci | B:25.4mm | 10°",
+      "dimensions": {
+        "diameter": 25.4
+      },
+      "angles": {
+        "angle": 10
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda Amrak | 20x2.20",
+      "dimensions": {
+        "width": 55.88,
+        "diameter": 406
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed in Canada"
     }
   ]
 }

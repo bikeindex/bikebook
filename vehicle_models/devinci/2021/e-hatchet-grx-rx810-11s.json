@@ -11,7 +11,7 @@
   ],
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "atb-gravel",
   "handlebar_type": "drop_bar",
@@ -36,6 +36,95 @@
       "url_live": true
     }
   },
+  "frame": {
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum",
+    "bottom_bracket": {
+      "spindle": "Shimano E8000"
+    },
+    "headset": "ZS44/28.6 | ZS56/40",
+    "seatpost_diameter": 30.9,
+    "seatpost_clamp_diameter": 34.9
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 40,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 40,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "11-rear"
+  ],
+  "gearing": {
+    "front": [
+      47
+    ],
+    "rear": [
+      11,
+      34
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "GRX 600",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 160
+    }
+  ],
+  "motors": [
+    {
+      "id": "c/shimano/2018/e6100-du-e6100",
+      "drive_wheel": "rear",
+      "manufacturer": "Shimano",
+      "model": "DU-E6100",
+      "model_group": "E6100",
+      "kind": "mid-drive",
+      "spindle": "Shimano E8000",
+      "sensor_cadence": true,
+      "battery": {
+        "capacity": 418,
+        "chemistry": "li-ion"
+      },
+      "rated_power": 250,
+      "max_torque": 60,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-1",
+            "evc/ca/power-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "S",
@@ -104,6 +193,201 @@
         "rider_height_min": 1870,
         "rider_height_max": 1980
       }
+    },
+    {
+      "name": "S (N/D)"
+    },
+    {
+      "name": "M (N/D)",
+      "geometry": {
+        "total_weight": 17.42
+      }
+    },
+    {
+      "name": "L (N/D)"
+    },
+    {
+      "name": "XL (N/D)"
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano GRX RX600/RX400"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano RT30 | Centerlock | 160mm",
+      "dimensions": {
+        "diameter": 160
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano HG601 | 11s"
+    },
+    {
+      "type": "chainrings",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS SM-CRE80-R | 47T"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano HG800 | 11s | 11-34T | SH"
+    },
+    {
+      "type": "computer",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS E7000"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "CRANKARM",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS E6100"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano GRX RX810 | 11s"
+    },
+    {
+      "type": "ebike-battery",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS E8014 | 418Wh | Lithium-ion"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "Devinci",
+      "description": "Devinci Full Carbon"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "HANDLEBAR TAPE",
+      "description": "Super Soft"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Pro | B:31.8mm | R:70mm | D:120mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Orbit | 1.5 | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula CL-25 | Sealed | Centerlock | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "description": "Fma E-hub ECT-135S | Sealed | Centerlock | QR 10x135mm | SH",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp | 23mm inner",
+      "dimensions": {
+        "inner_width": 23
+      }
+    },
+    {
+      "type": "saddle",
+      "description": "V2 Pro"
+    },
+    {
+      "type": "seatpost",
+      "description": "V2 Comp | 30.9mm",
+      "dimensions": {
+        "diameter": 30.9
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | Quick Release | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shift-and-brake-lever",
+      "type_detail": "REAR SHIFTER / BRAKE",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano GRX RX600/RS785"
+    },
+    {
+      "type": "spokes",
+      "description": "Sapim Stainless 14G w/Nylok"
+    },
+    {
+      "type": "stem",
+      "description": "V2 Pro | B:31.8mm | 6°",
+      "dimensions": {
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 6
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Re-fuse | 700x40c | Maxxshield | Tanwall | TR",
+      "dimensions": {
+        "width": 40,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed & Assembled in Canada"
     }
   ]
 }

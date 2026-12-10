@@ -11,11 +11,12 @@
   ],
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/devinci/2021/dc-xt-12s.png",
+  "geometry_photo": "https://bikebook.bikeindex.org/devinci/2021/dc-xt-12s-geometry.png",
   "description": "What makes DC 29 so dangerously fun is its uncanny ability to acclimate and annihilate anything you point it toward — from technical and gnarled, to rolling and flat-out fast. Agile handling is a function of modern geometry that combines steep seat angles for climbing with slacker head angles for confidence inspiring cornering and control. Made in Canada frame anatomy is crafted from light, tough 6066-T6 Aluminum. Molded frame, motor, and battery protection shields the bike from abuse. And armed with Shimano’s next generation e-engine, that integrates seamlessly into the frame, you’ll experience effortless liftoff as you charge climbing segments at rates that’ll make your heart race. Hop on the DC today for a helluva good time.",
   "first_year": 2021,
   "final_year": 2021,
@@ -32,13 +33,115 @@
           "stock_photo": "https://bikebook.bikeindex.org/devinci/2021/dc-xt-12s.png"
         }
       ],
-      "url": "https://www.devinci.com/en/2022-bikes/electric/dc-xt-12s-charcoal7031-eur/",
+      "url": "https://www.devinci.com/en/bikes-2021/electric/dc-xt-12s-charcoal7031/",
       "url_live": true
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum G04",
+    "bottom_bracket": {
+      "spindle": "Shimano EP8"
+    },
+    "headset": "ZS44/28.6 | ZS56/40",
+    "seatpost_diameter": 31.6,
+    "seatpost_clamp_diameter": 34.9,
+    "chainguide_mount": "ISCG05"
   },
+  "suspension": {
+    "front": {
+      "travel": 160,
+      "spring": "air"
+    },
+    "rear": {
+      "travel": 150,
+      "shock_length": 185,
+      "shock_stroke": 55,
+      "shock_mount": "trunnion",
+      "spring": "air"
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 66,
+      "axle": "thru_axle",
+      "axle_diameter": 15,
+      "axle_spacing": 110,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 66,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 148,
+      "cassette_interface": "micro_spline"
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "12-rear"
+  ],
+  "gearing": {
+    "front": [
+      36
+    ],
+    "rear": [
+      10,
+      51
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Deore XT",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 203
+    }
+  ],
+  "motors": [
+    {
+      "id": "c/shimano/2020/ep800-du-ep800",
+      "drive_wheel": "rear",
+      "manufacturer": "Shimano",
+      "model": "DU-EP800",
+      "model_group": "EP800",
+      "kind": "mid-drive",
+      "spindle": "Shimano EP8",
+      "sensor_cadence": true,
+      "battery": {
+        "capacity": 504,
+        "chemistry": "li-ion"
+      },
+      "rated_power": 250,
+      "max_torque": 85,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-1",
+            "evc/ca/power-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "S",
@@ -111,6 +214,266 @@
         "rider_height_min": 1870,
         "rider_height_max": 1980
       }
+    },
+    {
+      "name": "S (LO)"
+    },
+    {
+      "name": "M (LO)",
+      "geometry": {
+        "total_weight": 23.57
+      }
+    },
+    {
+      "name": "L (LO)"
+    },
+    {
+      "name": "XL (LO)"
     }
-  ]
+  ],
+  "components": [
+    {
+      "type": "bashguardchain-guide",
+      "manufacturer": "e*thirteen",
+      "description": "E*thirteen E*Spec PLus | ISCG05"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano XT M8120/M8100 | 4 Pistons"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano RT66 | 203mm",
+      "dimensions": {
+        "diameter": 203
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano M7100 | 12s"
+    },
+    {
+      "type": "chainrings",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS SM-CRE80 | 36T"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano M7100 | 12s | 10-51T | Microspline"
+    },
+    {
+      "type": "computer",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS EM800"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "CRANKARM",
+      "manufacturer": "Shimano",
+      "description": "Shimano Deoreo XT M8150"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano XT M8100 | 12s"
+    },
+    {
+      "type": "ebike-battery",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS E8035 | 504Wh | Lithium-ion"
+    },
+    {
+      "type": "fork",
+      "type_detail": "SUSPENSION FORK",
+      "manufacturer": "Fox",
+      "description": "Fox Float 38 Performance Elite E-Bike Grip2 160 | 51 Offset",
+      "dimensions": {
+        "travel": 160
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "manufacturer": "Devinci",
+      "description": "Devinci Performance | w/lock-on"
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "RaceFace",
+      "description": "RaceFace Turbine R35 | B:35mm | R:20mm | W:800mm",
+      "dimensions": {
+        "width": 800,
+        "diameter": 35
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Orbit | 1.5 | Zero Stack"
+    },
+    {
+      "type": "rear-suspension",
+      "type_detail": "REAR SHOCK",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Fox",
+      "description": "Fox Float DPX2 P.Elite Trunnion | 0.6Vspacer | 185x55",
+      "dimensions": {
+        "length": 185,
+        "travel": 55
+      }
+    },
+    {
+      "type": "remote",
+      "type_detail": "SEATPOST LEVER",
+      "manufacturer": "Fox",
+      "description": "Fox Transfer | I-Spec EV | 1x Lever"
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "SDG",
+      "description": "SDG BELAIR 3.0"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Fox",
+      "description": "Fox Transfer Performance Elite | 31.6mm",
+      "dimensions": {
+        "diameter": 31.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano XT M8100 | 12s"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "RaceFace",
+      "description": "RaceFace Turbine R35 | B:35mm | L:50mm | 0°",
+      "dimensions": {
+        "length": 50,
+        "diameter": 35
+      },
+      "angles": {
+        "angle": 0
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Minion DHF | 29x2.6wt | 3C MaxxTerra Exo+ TR",
+      "dimensions": {
+        "width": 66.04,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Minion DHRII | 29x2.6WT | 3C MaxxTerra Exo+ TR",
+      "dimensions": {
+        "width": 66.04,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Handcrafted in Canada"
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss H1700 29er TA 15x110mm | 30mm inner TR",
+      "dimensions": {
+        "diameter": 622,
+        "axle_diameter": 15,
+        "axle_spacing": 110,
+        "inner_width": 30
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss H1700 29er TA 12x148mm | 30mm inner TR Microspline",
+      "dimensions": {
+        "diameter": 622,
+        "axle_diameter": 12,
+        "axle_spacing": 148,
+        "inner_width": 30
+      }
+    }
+  ],
+  "market_variants": {
+    "EU": {
+      "markets": [
+        "EU"
+      ],
+      "years": {
+        "2021": {
+          "url": "https://www.devinci.com/en/2022-bikes/electric/dc-xt-12s-charcoal7031-eur/",
+          "original_msrp": null,
+          "original_msrp_currency": null
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "max_speed": 25,
+              "e_vehicle_classifications": [
+                "evc/eu/epac"
+              ]
+            }
+          }
+        }
+      },
+      "components": {
+        "remote SEATPOST LEVER": false
+      }
+    }
+  }
 }

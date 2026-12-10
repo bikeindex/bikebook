@@ -52,7 +52,7 @@
   },
   "frame": {
     "material": "aluminum",
-    "material_detail": "Aluminum Optimum G02",
+    "material_detail": "Aluminum Optimum",
     "mounts": [
       {
         "type": "fender"
@@ -64,7 +64,6 @@
     "bottom_bracket": {
       "width": 73
     },
-    "headset": "IS42/28.6 | IS52/40",
     "seatpost_diameter": 27.2,
     "seatpost_clamp_diameter": 31.8
   },
@@ -78,7 +77,16 @@
     {
       "bsd": 622,
       "position": [
-        "front",
+        "front"
+      ],
+      "tire_width": 42,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 622,
+      "position": [
         "rear"
       ],
       "tire_width": 42
@@ -99,7 +107,7 @@
   },
   "groupset": {
     "manufacturer": "Shimano",
-    "series": "Acera",
+    "series": "Altus",
     "electronic": false
   },
   "brakes": [
@@ -151,6 +159,7 @@
         "head_tube": 130,
         "chainstay": 453,
         "wheelbase": 1090,
+        "standover": 713,
         "bb_height": 295,
         "rider_height_min": 1520,
         "rider_height_max": 1680
@@ -161,13 +170,13 @@
       "geometry": {
         "reach": 383,
         "stack": 613,
-        "top_tube_effective": 638,
         "seat_tube_ct": 450,
         "head_angle": 68,
         "seat_angle": 73,
         "head_tube": 140,
         "chainstay": 453,
         "wheelbase": 1106,
+        "standover": 748,
         "bb_height": 295,
         "total_weight": 23.95,
         "rider_height_min": 1680,
@@ -179,12 +188,14 @@
       "geometry": {
         "reach": 395,
         "stack": 622,
+        "top_tube_effective": 585,
         "seat_tube_ct": 500,
         "head_angle": 68,
         "seat_angle": 73,
         "head_tube": 150,
         "chainstay": 453,
         "wheelbase": 1122,
+        "standover": 785,
         "bb_height": 295,
         "rider_height_min": 1800,
         "rider_height_max": 1930
@@ -193,8 +204,13 @@
   ],
   "components": [
     {
+      "type": "bashguardchain-guide",
+      "type_detail": "CHAINGUARD",
+      "description": "Alloy"
+    },
+    {
       "type": "bottom-bracket",
-      "description": "LDS Torque Sensor | 73mm"
+      "description": "73mm LDS Torque Sensor BBTS1SD"
     },
     {
       "type": "brake",
@@ -203,7 +219,7 @@
         "rear"
       ],
       "manufacturer": "Tektro",
-      "description": "Tektro M285 | Hydraulic"
+      "description": "Tektro HD-M285 | Hydraulic"
     },
     {
       "type": "brake-rotor",
@@ -219,7 +235,11 @@
     {
       "type": "chain",
       "manufacturer": "KMC",
-      "description": "KMC Z8.3 | 8s"
+      "description": "KMC Z | 8s"
+    },
+    {
+      "type": "chainrings",
+      "description": "42T | alloy chainguard"
     },
     {
       "type": "cogcassettefreewheel",
@@ -227,15 +247,16 @@
         "rear"
       ],
       "manufacturer": "SunRace",
-      "description": "Sunrace CSM680 | 11-40T | 8s"
+      "description": "Sunrace | 8s | 11-40T"
     },
     {
       "type": "computer",
-      "description": "HWT 2.0 LCD | Waterproof IPX6"
+      "description": "HWT LED Display"
     },
     {
       "type": "crankset",
-      "description": "Alloy | 42T | BCD104"
+      "type_detail": "CRANKARM",
+      "description": "Alloy"
     },
     {
       "type": "derailleur",
@@ -243,16 +264,16 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano Acera | M30208 | 8s"
+      "description": "Shimano Altus M310 | 8s"
     },
     {
       "type": "ebike-battery",
-      "description": "504Wh | 36V | 14AH"
+      "description": "36V | 504WH"
     },
     {
       "type": "ebike-motor",
       "manufacturer": "SR Suntour",
-      "description": "Suntour EBHM2 | 60Nm | 250W"
+      "description": "SR Suntour 250W, 60Nm Hub Drive System"
     },
     {
       "type": "fender",
@@ -260,13 +281,13 @@
         "front",
         "rear"
       ],
-      "description": "Reinforece | SP-56C"
+      "description": "Assorted"
     },
     {
       "type": "fork",
       "type_detail": "SUSPENSION FORK",
       "manufacturer": "SR Suntour",
-      "description": "Suntour Nex-E25 HLO DS | 75mm",
+      "description": "SR Suntour NEX E25 HLO-DS | 75mm",
       "dimensions": {
         "travel": 75
       }
@@ -274,20 +295,22 @@
     {
       "type": "gripstape",
       "type_detail": "Grips",
-      "manufacturer": "Devinci",
-      "description": "Devinci Ergo Comfort"
+      "manufacturer": "Velo",
+      "description": "Velo Ergo Comfort"
     },
     {
       "type": "handlebar",
-      "description": "V2 Comp 25.4mm R:20mm",
+      "manufacturer": "Devinci",
+      "description": "Devinci | B:25.4mm | R:20mm | W:640mm",
       "dimensions": {
+        "width": 640,
         "diameter": 25.4
       }
     },
     {
       "type": "headset",
       "manufacturer": "FSA",
-      "description": "FSA Orbit C40ACB | No.42/ACB-1-A"
+      "description": "FSA Orbit | C40 | Integrated"
     },
     {
       "type": "hub",
@@ -295,7 +318,11 @@
         "front"
       ],
       "manufacturer": "Formula",
-      "description": "Formula DC20 | 6Bolts"
+      "description": "Formula Disc | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
     },
     {
       "type": "hub",
@@ -303,12 +330,30 @@
         "rear"
       ],
       "manufacturer": "SR Suntour",
-      "description": "Suntour EBHM2 | 60Nm | 250W"
+      "description": "SR Suntour hub drive 36V/250W | DC brushless type"
+    },
+    {
+      "type": "kickstand",
+      "description": "Alloy DirectMount"
+    },
+    {
+      "type": "light",
+      "position": [
+        "front"
+      ],
+      "description": "Herrmans H-Black MR4"
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "Herrmans H-Trace"
     },
     {
       "type": "pedals",
       "manufacturer": "Wellgo",
-      "description": "Wellgo C246DU"
+      "description": "Wellgo C246"
     },
     {
       "type": "rim",
@@ -316,9 +361,9 @@
         "front",
         "rear"
       ],
-      "description": "V2 Comp db | 18mm inner",
+      "description": "V2 Comp db | 21mm inner",
       "dimensions": {
-        "inner_width": 18
+        "inner_width": 21
       }
     },
     {
@@ -328,7 +373,8 @@
     },
     {
       "type": "seatpost",
-      "description": "V2 Comp 27.2mm",
+      "manufacturer": "Devinci",
+      "description": "Devinci | 27.2mm",
       "dimensions": {
         "diameter": 27.2
       }
@@ -351,14 +397,22 @@
     },
     {
       "type": "spokes",
-      "description": "Stainless Front 14G | Rear 13G"
+      "description": "Stainless 14G Frt | 13G Rear"
     },
     {
       "type": "stem",
       "manufacturer": "Devinci",
-      "description": "Devinci ajustable 0-60deg",
+      "description": "Devinci Adjustable | B:25.4mm | 0-60°",
+      "dimensions": {
+        "diameter": 25.4
+      },
       "angles": {
-        "angle": 60
+        "adjustable": {
+          "angle": {
+            "min": 0,
+            "max": 60
+          }
+        }
       }
     },
     {
@@ -373,6 +427,11 @@
         "width": 42,
         "diameter": 622
       }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed in Canada"
     }
   ]
 }

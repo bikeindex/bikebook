@@ -35,6 +35,8 @@
     }
   },
   "frame": {
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum G02",
     "mounts": [
       {
         "type": "fender",
@@ -49,12 +51,66 @@
         ]
       }
     ],
-    "cable_routing": "internal"
+    "cable_routing": "internal",
+    "seatpost_diameter": 27.2,
+    "seatpost_clamp_diameter": 31.8
   },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 35,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 35,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "3-front",
+    "7-rear"
+  ],
+  "gearing": {
+    "front": [
+      28,
+      38,
+      48
+    ],
+    "rear": [
+      14,
+      34
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Tourney",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "linear-pull",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "XS",
       "geometry": {
+        "reach": 390,
         "stack": 539,
         "top_tube_effective": 545,
         "seat_tube_ct": 375,
@@ -72,6 +128,7 @@
     {
       "name": "S",
       "geometry": {
+        "reach": 383,
         "stack": 563,
         "top_tube_effective": 555,
         "seat_tube_ct": 400,
@@ -89,6 +146,7 @@
     {
       "name": "M",
       "geometry": {
+        "reach": 391,
         "stack": 586,
         "top_tube_effective": 570,
         "seat_tube_ct": 450,
@@ -99,6 +157,7 @@
         "wheelbase": 1057,
         "standover": 726,
         "bb_height": 282,
+        "total_weight": 13.01,
         "rider_height_min": 1690,
         "rider_height_max": 1800
       }
@@ -106,6 +165,7 @@
     {
       "name": "L",
       "geometry": {
+        "reach": 399,
         "stack": 610,
         "top_tube_effective": 585,
         "seat_tube_ct": 500,
@@ -123,6 +183,7 @@
     {
       "name": "XL",
       "geometry": {
+        "reach": 406,
         "stack": 633,
         "top_tube_effective": 600,
         "seat_tube_ct": 550,
@@ -136,6 +197,191 @@
         "rider_height_min": 1850,
         "rider_height_max": 1930
       }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro 855AL"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC Z | 7s"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SunRace",
+      "description": "Sunrace | 7s | 14-34T"
+    },
+    {
+      "type": "crankset",
+      "description": "Alloy | 48/38/28T"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Altus M310 | Smart Cage | 7s"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Tourney TY710 | 3s"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "Devinci",
+      "description": "Devinci CRMO"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "manufacturer": "Devinci",
+      "description": "Devinci Ergo Comfort"
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "Devinci",
+      "description": "Devinci | B:25.4mm | R:20mm | W:640mm",
+      "dimensions": {
+        "width": 640,
+        "diameter": 25.4
+      }
+    },
+    {
+      "type": "headset",
+      "description": "Upper: FSA No.28 EC | Lower: FSA IS-3 IS"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula | QR 10x135mm",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo C246"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp | 18mm inner",
+      "dimensions": {
+        "inner_width": 18
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Devinci",
+      "description": "Devinci | 27.2mm",
+      "dimensions": {
+        "diameter": 27.2
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy | 31.8mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "shift-and-brake-lever",
+      "type_detail": "FRONT SHIFT / BRAKE LEVER",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano EF500 | 3s"
+    },
+    {
+      "type": "shift-and-brake-lever",
+      "type_detail": "REAR SHIFT / BRAKE LEVER",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano EF500 | 7s"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless 14G"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "Devinci",
+      "description": "Devinci Adjustable | B:25.4mm | 0-60°",
+      "dimensions": {
+        "diameter": 25.4
+      },
+      "angles": {
+        "adjustable": {
+          "angle": {
+            "min": 0,
+            "max": 60
+          }
+        }
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda K1170 | 700x35c",
+      "dimensions": {
+        "width": 35,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed in Canada"
     }
   ]
 }

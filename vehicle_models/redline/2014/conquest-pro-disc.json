@@ -8,10 +8,10 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "atb-cyclocross",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/redline/2014/conquest-pro-disc.jpg",
-  "description": "New Conquest Carbon with MSD (Milti Space Design), PF30 BB,Tapered headtube and internal cable routing",
+  "description": "The Conquest Pro Disc Carbon is a cyclo-cross race ready bike that delivers excellence in all course conditions. This new addition to the Conquest Series features a disc brake specific design and a new Multi-Space drop out that allows the rider to select either 130mm or 135mm rear wheels.",
   "first_year": 2014,
   "final_year": 2014,
   "years": {
@@ -28,7 +28,7 @@
           "stock_photo": "https://bikebook.bikeindex.org/redline/2014/conquest-pro-disc.jpg"
         }
       ],
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/redline/2014/conquest_pro_disc.json",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2016-26/20160628235836/http://redlinebicycles.com/bikes/2014-conquest-pro-disc/",
       "url_live": false
     }
   },
@@ -77,6 +77,108 @@
       ]
     }
   ],
+  "sizes": [
+    {
+      "name": "48",
+      "geometry": {
+        "reach": 366,
+        "stack": 538,
+        "top_tube_effective": 520,
+        "seat_tube_ct": 480,
+        "head_angle": 71,
+        "seat_angle": 74,
+        "head_tube": 107,
+        "chainstay": 425,
+        "wheelbase": 993,
+        "standover": 750,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 400,
+        "stem_length": 90,
+        "crank_length": 170
+      }
+    },
+    {
+      "name": "51",
+      "geometry": {
+        "reach": 376,
+        "stack": 538,
+        "top_tube_effective": 530,
+        "seat_tube_ct": 510,
+        "head_angle": 71,
+        "seat_angle": 74,
+        "head_tube": 107,
+        "chainstay": 425,
+        "wheelbase": 1001,
+        "standover": 768,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 420,
+        "stem_length": 100,
+        "crank_length": 172.5
+      }
+    },
+    {
+      "name": "54",
+      "geometry": {
+        "reach": 378,
+        "stack": 554,
+        "top_tube_effective": 547,
+        "seat_tube_ct": 520,
+        "head_angle": 72,
+        "seat_angle": 72,
+        "head_tube": 121,
+        "chainstay": 425,
+        "wheelbase": 1002,
+        "standover": 786,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 420,
+        "stem_length": 100,
+        "crank_length": 172.5
+      }
+    },
+    {
+      "name": "56",
+      "geometry": {
+        "reach": 390,
+        "stack": 573,
+        "top_tube_effective": 565,
+        "seat_tube_ct": 540,
+        "head_angle": 72,
+        "seat_angle": 73,
+        "head_tube": 141,
+        "chainstay": 425,
+        "wheelbase": 1020,
+        "standover": 803,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 440,
+        "stem_length": 110,
+        "crank_length": 172.5
+      }
+    },
+    {
+      "name": "58",
+      "geometry": {
+        "reach": 394,
+        "stack": 590,
+        "top_tube_effective": 585,
+        "seat_tube_ct": 550,
+        "head_angle": 73,
+        "seat_angle": 72,
+        "head_tube": 155,
+        "chainstay": 425,
+        "wheelbase": 1018,
+        "standover": 820,
+        "bb_drop": 70,
+        "fork_rake": 45,
+        "handlebar_width": 440,
+        "stem_length": 110,
+        "crank_length": 175
+      }
+    }
+  ],
   "components": [
     {
       "type": "bottom-bracket",
@@ -112,9 +214,18 @@
     },
     {
       "type": "derailleur",
+      "type_detail": "Derailleur-Rear",
       "position": [
-        "front",
         "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano 105"
+    },
+    {
+      "type": "derailleur",
+      "type_detail": "Derailleur-Front",
+      "position": [
+        "front"
       ],
       "manufacturer": "Shimano",
       "description": "Shimano 105"
@@ -124,18 +235,18 @@
       "description": "Full Carbon with 11/8\" - 1 1/2\" tapered steerer utilizing RCT construction"
     },
     {
-      "type": "gripstape",
-      "type_detail": "Bar Tape",
-      "manufacturer": "Redline",
-      "description": "Redline poly gel"
-    },
-    {
       "type": "handlebar",
       "manufacturer": "FSA",
       "description": "FSA Gossamer compact 31.8MM, 125MM drop",
       "dimensions": {
         "diameter": 31.8
       }
+    },
+    {
+      "type": "handlebar",
+      "type_detail": "Bar Wrap",
+      "manufacturer": "Redline",
+      "description": "Redline poly gel"
     },
     {
       "type": "headset",
@@ -162,6 +273,7 @@
     },
     {
       "type": "shift-and-brake-lever",
+      "type_detail": "Shifters/Brake Levers",
       "manufacturer": "Shimano",
       "description": "Shimano 105"
     },
@@ -188,6 +300,7 @@
     },
     {
       "type": "wheel",
+      "type_detail": "Wheelset",
       "description": "Novatech CXD 26 Disc specific cyclocross rim, tubeless compatible, 135mm"
     }
   ]

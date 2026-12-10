@@ -37,7 +37,19 @@
   },
   "frame": {
     "material": "aluminum",
-    "cable_routing": "internal"
+    "material_detail": "Aluminum Optimum G04",
+    "cable_routing": "internal",
+    "headset": "ZS44/28.6 | ZS56/40",
+    "seatpost_clamp_diameter": 34.9
+  },
+  "suspension": {
+    "rear": {
+      "travel": 150,
+      "shock_length": 185,
+      "shock_stroke": 55,
+      "shock_mount": "trunnion",
+      "spring": "air"
+    }
   },
   "sizes": [
     {
@@ -111,6 +123,39 @@
         "rider_height_min": 1870,
         "rider_height_max": 1980
       }
+    }
+  ],
+  "components": [
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Orbit | 1.5 | Zero Stack"
+    },
+    {
+      "type": "rear-suspension",
+      "type_detail": "REAR SHOCK",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "RockShox",
+      "description": "Rockshox Super Deluxe Select+ Debonair | 185x55 Trunnion",
+      "dimensions": {
+        "length": 185,
+        "travel": 55
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Handcrafted in Canada"
     }
   ]
 }
