@@ -8,17 +8,26 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "bmx",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/redline/2014/asset.jpg",
-  "description": "Hi-Ten with Chromo downtube, Integrated Headtube, Integrated Spc, mid bb",
+  "description": "The Asset is ready for some real riding with its chromo/steel frame, tapered fork, forged front load stem and 9” rise bars.",
   "first_year": 2014,
-  "final_year": 2014,
+  "final_year": 2015,
   "years": {
     "2014": {
       "original_msrp": 39999,
       "original_msrp_currency": "USD",
       "colorways": [
+        {
+          "name": "Gloss Orange, Matte Silver, GlossBlack",
+          "colors": [
+            "orange",
+            "silver",
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/redline/2014/asset.jpg"
+        },
         {
           "name": "Gloss Orange, Matte Silver,GlossBlack",
           "colors": [
@@ -29,7 +38,7 @@
           "stock_photo": "https://bikebook.bikeindex.org/redline/2014/asset.jpg"
         }
       ],
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/redline/2014/asset.json",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-43/20171022114052/http://redlinebicycles.com/bikes/2014-asset/",
       "url_live": false
     }
   },
@@ -75,11 +84,23 @@
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "u-brake",
       "position": [
-        "front",
         "rear"
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "top_tube_effective": 552,
+        "head_angle": 74.5,
+        "seat_angle": 71,
+        "chainstay": 394,
+        "bb_height": 330,
+        "total_weight": 11.9
+      }
     }
   ],
   "components": [
@@ -90,7 +111,6 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
       ],
       "manufacturer": "Tektro",
@@ -108,7 +128,7 @@
     },
     {
       "type": "crankset",
-      "description": "100% heat treated Chromo 3pc Cranks,"
+      "description": "100% heat treated Chromo 3pc Cranks"
     },
     {
       "type": "fork",
@@ -121,10 +141,14 @@
     },
     {
       "type": "handlebar",
-      "description": "Hi-Ten 9\" Rise/ 28.5\" Wide 12¡ Back, 1¡ Up",
+      "description": "Hi-Ten 9\" Rise/ 28.5\" Wide 12° Back, 1° Up",
       "dimensions": {
         "width": 723.9,
         "rise": 228.6
+      },
+      "angles": {
+        "backsweep": 12,
+        "upsweep": 1
       }
     },
     {
@@ -159,6 +183,7 @@
     },
     {
       "type": "saddle",
+      "type_detail": "Seat",
       "description": "Monster Padded Combo Saddle"
     },
     {

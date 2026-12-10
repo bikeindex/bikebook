@@ -16,6 +16,7 @@
   "primary_activity": "mtb-trail-all-mountain",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/devinci/2021/marshall-29-sx-12s.png",
+  "geometry_photo": "https://bikebook.bikeindex.org/devinci/2021/marshall-29-sx-12s-geometry.png",
   "description": "The Marshall is a Made in Canada, made for the people, light-up the trails dual-suspension mountain bike. At its heart, the all-new 130mm travel aluminum frame delivers Split-Pivot performance and reliability with key features like Boost spacing, size-appropriate wheel sizes, a dropper post, polyurethane frame protection and a lifetime warranty—all in a more wallet-friendly package. Paired with a 140mm fork and reliable parts, the Marshall delivers no-fuss riding for no-nonsense riders.",
   "first_year": 2021,
   "final_year": 2022,
@@ -37,31 +38,114 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum G04",
+    "bottom_bracket": {
+      "spindle": "Power Spline"
+    },
+    "headset": "ZS44/28.6 | ZS56/40",
+    "seatpost_diameter": 31.6,
+    "seatpost_clamp_diameter": 34.9
+  },
+  "suspension": {
+    "front": {
+      "travel": 140
+    },
+    "rear": {
+      "travel": 130,
+      "shock_length": 210,
+      "shock_stroke": 50,
+      "spring": "air"
+    }
   },
   "wheels": [
     {
       "bsd": 584,
       "position": [
-        "front",
+        "front"
+      ],
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 15,
+      "axle_spacing": 110,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 584,
+      "position": [
         "rear"
       ],
       "sizes": [
         "XS",
         "S"
-      ]
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 148,
+      "cassette_interface": "hg"
     },
     {
       "bsd": 622,
       "position": [
-        "front",
+        "front"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "tire_width": 64,
+      "axle": "thru_axle",
+      "axle_diameter": 15,
+      "axle_spacing": 110,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 622,
+      "position": [
         "rear"
       ],
       "sizes": [
         "M",
         "L",
         "XL"
-      ]
+      ],
+      "tire_width": 61,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 148,
+      "cassette_interface": "hg"
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "12-rear"
+  ],
+  "gearing": {
+    "front": [
+      30
+    ],
+    "rear": [
+      11,
+      50
+    ]
+  },
+  "groupset": {
+    "manufacturer": "SRAM",
+    "series": "SX",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 180
     }
   ],
   "sizes": [
@@ -80,10 +164,7 @@
         "standover": 717,
         "bb_height": 337,
         "rider_height_min": 1500,
-        "rider_height_max": 1610,
-        "extra_measurements": {
-          "wheel_size": 27.5
-        }
+        "rider_height_max": 1610
       }
     },
     {
@@ -101,10 +182,7 @@
         "standover": 744,
         "bb_height": 337,
         "rider_height_min": 1600,
-        "rider_height_max": 1700,
-        "extra_measurements": {
-          "wheel_size": 27.5
-        }
+        "rider_height_max": 1700
       }
     },
     {
@@ -122,10 +200,7 @@
         "standover": 749,
         "bb_height": 337,
         "rider_height_min": 1690,
-        "rider_height_max": 1790,
-        "extra_measurements": {
-          "wheel_size": 29
-        }
+        "rider_height_max": 1790
       }
     },
     {
@@ -143,10 +218,7 @@
         "standover": 767,
         "bb_height": 337,
         "rider_height_min": 1780,
-        "rider_height_max": 1880,
-        "extra_measurements": {
-          "wheel_size": 29
-        }
+        "rider_height_max": 1880
       }
     },
     {
@@ -164,11 +236,231 @@
         "standover": 797,
         "bb_height": 337,
         "rider_height_min": 1870,
-        "rider_height_max": 1980,
-        "extra_measurements": {
-          "wheel_size": 29
-        }
+        "rider_height_max": 1980
       }
+    },
+    {
+      "name": "XS (LO)"
+    },
+    {
+      "name": "S (LO)"
+    },
+    {
+      "name": "M (LO)"
+    },
+    {
+      "name": "L (LO)"
+    },
+    {
+      "name": "XL (LO)"
+    }
+  ],
+  "components": [
+    {
+      "type": "bottom-bracket",
+      "manufacturer": "TruVativ",
+      "description": "Truvativ Power Spline"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM Guide T"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "Sram G2 CleanSweep 180mm",
+      "dimensions": {
+        "diameter": 180
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "SRAM",
+      "description": "SRAM SX Eagle | 12s"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM PG1230 | 12s | 11-50T | HG"
+    },
+    {
+      "type": "crankset",
+      "manufacturer": "SRAM",
+      "description": "Sram SX Eagle 12s 30T Boost 148"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM SX Eagle 12s"
+    },
+    {
+      "type": "fork",
+      "type_detail": "SUSPENSION FORK",
+      "manufacturer": "RockShox",
+      "description": "Rockshox 35 Silver TK SoloAir 140 | 51 Offset",
+      "dimensions": {
+        "travel": 140
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "manufacturer": "Devinci",
+      "description": "Devinci Performance | w/lock-on"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Pro | B:35mm | R:15mm | W:780mm",
+      "dimensions": {
+        "width": 780,
+        "diameter": 35
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Orbit | 1.5 | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula DC-711 | Sealed | 6bolts | TA 15x110mm",
+      "dimensions": {
+        "axle_diameter": 15,
+        "axle_spacing": 110
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula TA 12x148 BOOST",
+      "dimensions": {
+        "axle_diameter": 12,
+        "axle_spacing": 148
+      }
+    },
+    {
+      "type": "rear-suspension",
+      "type_detail": "REAR SHOCK",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "RockShox",
+      "description": "Rockshox Deluxe Select R Debonair | 2T | 210x50",
+      "dimensions": {
+        "length": 210,
+        "travel": 50
+      }
+    },
+    {
+      "type": "remote",
+      "manufacturer": "TranzX",
+      "description": "TranzX Dropper | 31.6mm | 1x Lever"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp | 29mm inner | TR",
+      "dimensions": {
+        "inner_width": 29
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "TranzX",
+      "description": "TranzX Dropper | 31.6mm | 1x Lever",
+      "dimensions": {
+        "diameter": 31.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM SX Eagle | 12s"
+    },
+    {
+      "type": "spokes",
+      "description": "Sapim Stainless 14G w/Nylok"
+    },
+    {
+      "type": "stem",
+      "description": "V2 Pro | B:35mm | L:50mm | 0°",
+      "dimensions": {
+        "length": 50,
+        "diameter": 35
+      },
+      "angles": {
+        "angle": 0
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Minion DHF | 29x2.5wt | DualCompound Exo TR",
+      "dimensions": {
+        "width": 63.5,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Minion DHRII | 29x2.4wt | DualCompound Exo TR",
+      "dimensions": {
+        "width": 60.96,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Handcrafted in Canada"
     }
   ]
 }

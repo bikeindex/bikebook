@@ -30,18 +30,18 @@
           "stock_photo": "https://bikebook.bikeindex.org/devinci/2021/milano-altus-21s.png"
         },
         {
-          "name": "Purple Ghost",
-          "colors": [
-            "purple"
-          ],
-          "stock_photo": "https://bikebook.bikeindex.org/devinci/2021/milano-altus-21s-purple-ghost.png"
-        },
-        {
           "name": "Orange Phoenix",
           "colors": [
             "orange"
           ],
           "stock_photo": "https://bikebook.bikeindex.org/devinci/2021/milano-altus-21s-orange-phoenix.png"
+        },
+        {
+          "name": "Purple Ghost",
+          "colors": [
+            "purple"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/devinci/2021/milano-altus-21s-purple-ghost.png"
         }
       ],
       "url": "https://www.devinci.com/en/2022-bikes/city-cycle-path/milano-altus21s-black-edition/",
@@ -111,6 +111,15 @@
     "series": "Tourney",
     "electronic": false
   },
+  "brakes": [
+    {
+      "type": "linear-pull",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "XS",
@@ -159,7 +168,6 @@
         "wheelbase": 1057,
         "standover": 726,
         "bb_height": 282,
-        "total_weight": 13,
         "rider_height_min": 1690,
         "rider_height_max": 1800
       }
@@ -197,9 +205,36 @@
         "rider_height_min": 1850,
         "rider_height_max": 1930
       }
+    },
+    {
+      "name": "XS (N/D)"
+    },
+    {
+      "name": "S (N/D)"
+    },
+    {
+      "name": "M (N/D)",
+      "geometry": {
+        "total_weight": 12.9
+      }
+    },
+    {
+      "name": "L (N/D)"
+    },
+    {
+      "name": "XL (N/D)"
     }
   ],
   "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro 855AL"
+    },
     {
       "type": "chain",
       "manufacturer": "KMC",
@@ -317,6 +352,24 @@
       "dimensions": {
         "diameter": 31.8
       }
+    },
+    {
+      "type": "shift-and-brake-lever",
+      "type_detail": "FRONT SHIFT / BRAKE LEVER",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano EF500 | 3s"
+    },
+    {
+      "type": "shift-and-brake-lever",
+      "type_detail": "REAR SHIFT / BRAKE LEVER",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano EF500 | 7s"
     },
     {
       "type": "spokes",

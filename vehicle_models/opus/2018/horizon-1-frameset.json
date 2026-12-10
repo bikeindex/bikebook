@@ -4,13 +4,14 @@
   "manufacturer": "Opus",
   "model_group": "Horizon",
   "model": "Horizon 1 Frameset",
-  "model_configuration": "frame",
+  "model_configuration": "frame_fork",
   "type": "bike",
   "propulsion": [
     "foot-pedal"
   ],
   "primary_activity": "road-biking",
   "stock_photo": "https://bikebook.bikeindex.org/opus/2018/horizon-1-frameset.jpg",
+  "description": "THE HIGHEST-CAPABILITY CARBON ADVENTURE BIKE The new Horizon can handle any road surface — even when the road runs out. Its perfectly balanced Progressive Geometry, by Opus, delivers supreme comfort and speed on road rides. Yet supplies the stability and confidence you need on high-adventure rides over dirt and gravel. Accommodating everything from light road slicks to mud-friendly wide knobbies, and featuring mounts for front and rear racks, three bottles and fenders, the Horizon is truly one bike that does it all. Extra-wide 42-mm tire clearance Shimano Flat Mount disc brake ready 12mm through axles front and rear Custom silicone downtube bash guard and chain stay protector, integrated chain catcher",
   "first_year": 2018,
   "final_year": 2019,
   "years": {
@@ -39,18 +40,199 @@
       "url_live": true
     }
   },
+  "frame": {
+    "material": "composite",
+    "mounts": [
+      {
+        "type": "fender"
+      },
+      {
+        "type": "rack",
+        "position": [
+          "front"
+        ]
+      },
+      {
+        "type": "rack",
+        "position": [
+          "rear"
+        ]
+      }
+    ],
+    "cable_routing": "dropper",
+    "bottom_bracket": {
+      "shell": "BB86",
+      "width": 86.5
+    },
+    "seatpost_diameter": 27.2
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "axle": "thru_axle",
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12
+    }
+  ],
+  "drivetrain": [
+    "1-front"
+  ],
+  "brakes": [
+    {
+      "position": [
+        "front",
+        "rear"
+      ],
+      "caliper_mount": "Disc Flat Mount"
+    }
+  ],
   "sizes": [
     {
-      "name": "S"
+      "name": "XS",
+      "geometry": {
+        "reach": 368,
+        "stack": 550,
+        "top_tube_effective": 520,
+        "seat_tube_ctc": 450,
+        "head_angle": 70.5,
+        "seat_angle": 74.5,
+        "head_tube": 133,
+        "chainstay": 425,
+        "standover": 752,
+        "bb_drop": 76,
+        "handlebar_width": 400,
+        "stem_length": 90,
+        "crank_length": 170
+      }
     },
     {
-      "name": "M"
+      "name": "S",
+      "geometry": {
+        "reach": 376,
+        "stack": 570,
+        "top_tube_effective": 539,
+        "seat_tube_ctc": 480,
+        "head_angle": 71,
+        "seat_angle": 74,
+        "head_tube": 153,
+        "chainstay": 427,
+        "standover": 777,
+        "bb_drop": 75,
+        "handlebar_width": 420,
+        "stem_length": 100,
+        "crank_length": 172
+      }
     },
     {
-      "name": "L"
+      "name": "M",
+      "geometry": {
+        "reach": 384,
+        "stack": 590,
+        "top_tube_effective": 559,
+        "seat_tube_ctc": 510,
+        "head_angle": 71.5,
+        "seat_angle": 73.5,
+        "head_tube": 173,
+        "chainstay": 427,
+        "standover": 803,
+        "bb_drop": 74,
+        "handlebar_width": 420,
+        "stem_length": 100,
+        "crank_length": 172,
+        "total_weight": 1.735,
+        "frame_weight": 1.25,
+        "fork_weight": 0.485
+      }
     },
     {
-      "name": "XL"
+      "name": "L",
+      "geometry": {
+        "reach": 392,
+        "stack": 610,
+        "top_tube_effective": 578,
+        "seat_tube_ctc": 545,
+        "head_angle": 72,
+        "seat_angle": 73,
+        "head_tube": 193,
+        "chainstay": 429,
+        "standover": 832,
+        "bb_drop": 73,
+        "handlebar_width": 440,
+        "stem_length": 110,
+        "crank_length": 172
+      }
+    },
+    {
+      "name": "XL",
+      "geometry": {
+        "reach": 400,
+        "stack": 630,
+        "top_tube_effective": 599,
+        "seat_tube_ctc": 580,
+        "head_angle": 72.5,
+        "seat_angle": 72.5,
+        "head_tube": 213,
+        "chainstay": 429,
+        "standover": 860,
+        "bb_drop": 72,
+        "handlebar_width": 460,
+        "stem_length": 110,
+        "crank_length": 175
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "crankset",
+      "type_detail": "Crank",
+      "description": "1x or 2x compatible"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "front"
+      ],
+      "description": "Braze On Tab"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "description": "Di2 compatible"
+    },
+    {
+      "type": "fork",
+      "description": "Full carbon tapered 1-1/2 to 1-1/8 in, integrated 36 degree crown race"
+    },
+    {
+      "type": "hub",
+      "description": "For through axle 12mm Fr/Rr, axles and retention nuts included",
+      "dimensions": {
+        "axle_diameter": 12
+      }
+    },
+    {
+      "type": "rim",
+      "type_detail": "Wheels/Rims",
+      "description": "Designed for 700c or 650b"
+    },
+    {
+      "type": "seatpost",
+      "description": "27.2mm not included",
+      "dimensions": {
+        "diameter": 27.2
+      }
     }
   ]
 }

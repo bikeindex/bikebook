@@ -2,6 +2,7 @@
   "schema_version": "2.2.0",
   "id": "m/devinci/2021/azkhaban-24-7s",
   "manufacturer": "Devinci",
+  "model_group": "Azkhaban",
   "model": "Azkhaban 24'' 7S",
   "model_configuration": "complete",
   "markets": [
@@ -37,8 +38,60 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum G02",
+    "seatpost_diameter": 27.2,
+    "seatpost_clamp_diameter": 31.8
   },
+  "wheels": [
+    {
+      "bsd": 507,
+      "position": [
+        "front"
+      ],
+      "tire_width": 44,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 507,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 44,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "7-rear"
+  ],
+  "gearing": {
+    "front": [
+      36
+    ],
+    "rear": [
+      14,
+      34
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Altus",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "linear-pull",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
@@ -57,6 +110,182 @@
         "rider_height_min": 1240,
         "rider_height_max": 1520
       }
+    },
+    {
+      "name": "One size (N/D)",
+      "geometry": {
+        "total_weight": 10.16
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro 855AL"
+    },
+    {
+      "type": "brake-lever",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro 325A"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC Z | 7s"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SunRace",
+      "description": "Sunrace | 7s | 14-34T"
+    },
+    {
+      "type": "crankset",
+      "description": "Prowheel | 36T"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Altus M310 | Smart Cage | 7s"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "Devinci",
+      "description": "Devinci Aluminum Optimum G02"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Kraton"
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "Devinci",
+      "description": "Devinci | B:25.4mm | R:20mm | W:600mm",
+      "dimensions": {
+        "width": 600,
+        "diameter": 25.4
+      }
+    },
+    {
+      "type": "headset",
+      "description": "CH-9280 | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Disc | QR 10x135mm",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo LU-937"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp | 20mm inner",
+      "dimensions": {
+        "inner_width": 20
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Devinci",
+      "description": "Devinci | 27.2mm",
+      "dimensions": {
+        "diameter": 27.2
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy | Quick Release | 31.8mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano M315 | 7s"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless 14G"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "Devinci",
+      "description": "Devinci | B:25.4mm | 10°",
+      "dimensions": {
+        "diameter": 25.4
+      },
+      "angles": {
+        "angle": 10
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda K123 | 24x1.75",
+      "dimensions": {
+        "width": 44.45,
+        "diameter": 507
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed in Canada"
     }
   ]
 }

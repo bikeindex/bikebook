@@ -37,8 +37,63 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum G04",
+    "bottom_bracket": {
+      "shell": "BSA",
+      "width": 100,
+      "spindle": "24mm"
+    },
+    "seatpost_diameter": 31.6,
+    "seatpost_clamp_diameter": 34.9
   },
+  "wheels": [
+    {
+      "bsd": 559,
+      "position": [
+        "front"
+      ],
+      "tire_width": 122,
+      "axle": "thru_axle",
+      "axle_diameter": 15,
+      "axle_spacing": 150,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 559,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 122,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 197
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "10-rear"
+  ],
+  "gearing": {
+    "front": [
+      28
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Deore",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-mechanical",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 180
+    }
+  ],
   "sizes": [
     {
       "name": "S",
@@ -111,6 +166,215 @@
         "rider_height_min": 1870,
         "rider_height_max": 1980
       }
+    },
+    {
+      "name": "S (N/D)"
+    },
+    {
+      "name": "M (N/D)",
+      "geometry": {
+        "total_weight": 16.06
+      }
+    },
+    {
+      "name": "L (N/D)"
+    },
+    {
+      "name": "XL (N/D)"
+    }
+  ],
+  "components": [
+    {
+      "type": "bottom-bracket",
+      "description": "BSA | Ø24mm | 100mm",
+      "dimensions": {
+        "diameter": 24
+      }
+    },
+    {
+      "type": "brake",
+      "type_detail": "REAR BRAKE CALIPER",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro M280 Mechanical"
+    },
+    {
+      "type": "brake",
+      "type_detail": "FRONT BRAKE CALIPER",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro M280 Mechanical"
+    },
+    {
+      "type": "brake-lever",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro ML520-RS"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro | 180mm",
+      "dimensions": {
+        "diameter": 180
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore HG54 | 10s"
+    },
+    {
+      "type": "crankset",
+      "description": "Alloy 2pcs | NarrowWide | 28T"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M4120 | 10/11s"
+    },
+    {
+      "type": "fork",
+      "description": "Aluminum Optimum G04"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Soft MTB | Single lock"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Pro | B:35mm | R:15mm | W:780mm",
+      "dimensions": {
+        "width": 780,
+        "diameter": 35
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Orbit | 1.5E | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula DC-150 | Sealed | 6bolts | TA 15x150mm",
+      "dimensions": {
+        "axle_diameter": 15,
+        "axle_spacing": 150
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula DHT-197 | Sealed | 6bolts | TA 12x197mm | SH",
+      "dimensions": {
+        "axle_diameter": 12,
+        "axle_spacing": 197
+      }
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp | 86mm inner",
+      "dimensions": {
+        "inner_width": 86
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "description": "V2 Comp | 31.6mm",
+      "dimensions": {
+        "diameter": 31.6
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M4100 | 10s"
+    },
+    {
+      "type": "spokes",
+      "description": "Sapim Stainless 14G w/Nylok"
+    },
+    {
+      "type": "stem",
+      "description": "V2 Pro | B:35mm | L:50mm | 0°",
+      "dimensions": {
+        "length": 50,
+        "diameter": 35
+      },
+      "angles": {
+        "angle": 0
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Minion FBF | 26x4.8wt | EXO TR",
+      "dimensions": {
+        "width": 121.92,
+        "diameter": 559
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Maxxis",
+      "description": "Maxxis Minion FBR | 26x4.8wt | EXO TR",
+      "dimensions": {
+        "width": 121.92,
+        "diameter": 559
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed & Assembled in Canada"
     }
   ]
 }

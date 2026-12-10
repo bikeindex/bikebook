@@ -37,8 +37,68 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum G02",
+    "seatpost_diameter": 27.2,
+    "seatpost_clamp_diameter": 31.8
   },
+  "suspension": {
+    "front": {
+      "travel": 100,
+      "spring": "air",
+      "lockout": true
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 61,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 61,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "10-rear"
+  ],
+  "gearing": {
+    "front": [
+      28
+    ],
+    "rear": [
+      11,
+      46
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Deore",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 160
+    }
+  ],
   "sizes": [
     {
       "name": "XS",
@@ -119,6 +179,202 @@
         "rider_height_min": 1850,
         "rider_height_max": 1930
       }
+    },
+    {
+      "name": "XS (N/D)"
+    },
+    {
+      "name": "S (N/D)"
+    },
+    {
+      "name": "M (N/D)",
+      "geometry": {
+        "total_weight": 14.38
+      }
+    },
+    {
+      "name": "L (N/D)"
+    },
+    {
+      "name": "XL (N/D)"
+    }
+  ],
+  "components": [
+    {
+      "type": "bashguardchain-guide",
+      "description": "CD-04D"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano MT200 | Hydraulic"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SM-RT26 | 160mm",
+      "dimensions": {
+        "diameter": 160
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano HG54 | 10s"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SunRace",
+      "description": "Sunrace | 10s | 11-46T"
+    },
+    {
+      "type": "crankset",
+      "description": "Alloy 2pcs | 28T Narrow Wide"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M5120 | 10s"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "SR Suntour",
+      "description": "SR Suntour XCR Air LO-R-DS | w/Lock-out |100mm",
+      "dimensions": {
+        "travel": 100
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Kraton"
+    },
+    {
+      "type": "handlebar",
+      "description": "V2 Comp | B:31.8mm | R:15mm | W:720mm",
+      "dimensions": {
+        "width": 720,
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "headset",
+      "description": "CH-6201-1 | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Disc | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Disc | QR 10x135mm",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo M095"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp db | 24mm inner",
+      "dimensions": {
+        "inner_width": 24
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Devinci",
+      "description": "Devinci | 27.2mm",
+      "dimensions": {
+        "diameter": 27.2
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy | Quick Release | 31.8mm",
+      "dimensions": {
+        "diameter": 31.8
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore M4100 | 10s"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless 14G"
+    },
+    {
+      "type": "stem",
+      "description": "V2 Comp | B:31.8mm | 0°",
+      "dimensions": {
+        "diameter": 31.8
+      },
+      "angles": {
+        "angle": 0
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda Amrak | 29x2.40",
+      "dimensions": {
+        "width": 60.96,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed in Canada"
     }
   ]
 }

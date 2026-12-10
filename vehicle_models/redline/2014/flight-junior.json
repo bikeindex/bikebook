@@ -8,13 +8,13 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "bmx-race",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/redline/2014/flight-junior.jpg",
   "target_riders": [
     "kid"
   ],
-  "description": "RL R6 Formed Tubing, Machined BB, Integrated 1\" Headtube",
+  "description": "Expert level racers need and an expert level bike. The Flight Junior is ready for the main event out of the box.",
   "first_year": 2014,
   "final_year": 2014,
   "years": {
@@ -31,11 +31,12 @@
           "stock_photo": "https://bikebook.bikeindex.org/redline/2014/flight-junior.jpg"
         }
       ],
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/redline/2014/flight_junior.json",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-43/20171022115817/http://redlinebicycles.com/bikes/2014-flight-junior/",
       "url_live": false
     }
   },
   "frame": {
+    "material": "aluminum",
     "bottom_bracket": {
       "shell": "BSA"
     },
@@ -68,9 +69,22 @@
     {
       "type": "linear-pull",
       "position": [
-        "front",
         "rear"
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "top_tube_effective": 470,
+        "head_angle": 73,
+        "seat_angle": 69,
+        "chainstay": 343,
+        "standover": 546,
+        "bb_height": 274,
+        "total_weight": 6.2
+      }
     }
   ],
   "components": [
@@ -81,7 +95,6 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
       ],
       "description": "RL Spec Aluminum 80mm Linear , Directional cartridge pads"
@@ -103,7 +116,7 @@
     },
     {
       "type": "crankset",
-      "description": "RL 155mm Microline 2pc Forged 6061 Aluminum ,",
+      "description": "RL 155mm Microline 2pc Forged 6061 Aluminum",
       "dimensions": {
         "length": 155
       }
@@ -120,7 +133,11 @@
     },
     {
       "type": "handlebar",
-      "description": "RL Junior 6061 T-6 Aluminum, 24\" W x 4.5\" T, 10¡ back , 2¡ up"
+      "description": "RL Junior 6061 T-6 Aluminum, 24\" W x 4.5\" T, 10° back , 2° up",
+      "angles": {
+        "backsweep": 10,
+        "upsweep": 2
+      }
     },
     {
       "type": "headset",
@@ -153,6 +170,7 @@
     },
     {
       "type": "saddle",
+      "type_detail": "Seat",
       "description": "RL Microline Integrated Saddle post combo 22.2mm"
     },
     {

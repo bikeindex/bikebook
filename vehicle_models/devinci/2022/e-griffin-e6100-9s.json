@@ -11,7 +11,7 @@
   ],
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -35,6 +35,8 @@
     }
   },
   "frame": {
+    "material": "aluminum",
+    "material_detail": "Aluminum Optimum",
     "mounts": [
       {
         "type": "fender"
@@ -43,24 +45,314 @@
         "type": "rack"
       }
     ],
-    "cable_routing": "internal"
+    "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "Shimano E8000"
+    },
+    "headset": "ZS44/28.6 | ZS56/40",
+    "seatpost_diameter": 30.9,
+    "seatpost_clamp_diameter": 34.9
   },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "tire_width": 38,
+      "axle": "quick_release",
+      "axle_diameter": 9,
+      "axle_spacing": 100
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 38,
+      "axle": "quick_release",
+      "axle_diameter": 10,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "9-rear"
+  ],
+  "gearing": {
+    "front": [
+      38
+    ],
+    "rear": [
+      11,
+      32
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Alivio",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 160
+    }
+  ],
+  "motors": [
+    {
+      "id": "c/shimano/2018/e6100-du-e6100",
+      "drive_wheel": "rear",
+      "manufacturer": "Shimano",
+      "model": "DU-E6100",
+      "model_group": "E6100",
+      "kind": "mid-drive",
+      "spindle": "Shimano E8000",
+      "sensor_cadence": true,
+      "battery": {
+        "capacity": 418,
+        "chemistry": "li-ion"
+      },
+      "rated_power": 250,
+      "max_torque": 60,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-1",
+            "evc/ca/power-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
         "reach": 440,
         "stack": 588,
+        "top_tube_effective": 620,
         "seat_tube_ct": 440,
         "head_angle": 70,
+        "seat_angle": 73,
         "head_tube": 155,
         "chainstay": 440,
         "wheelbase": 1112,
         "standover": 395,
         "bb_height": 282,
+        "total_weight": 19.37,
         "rider_height_min": 1550,
         "rider_height_max": 1860
       }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano MT201/MT200 | 2 Pistons"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano RT30 | Centerlock | 160mm",
+      "dimensions": {
+        "diameter": 160
+      }
+    },
+    {
+      "type": "chain",
+      "manufacturer": "Shimano",
+      "description": "Shimano E6070 | 9s"
+    },
+    {
+      "type": "chainrings",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS SM-CRE61 | 38T"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano HG400 | 9s | 11-32T | SH"
+    },
+    {
+      "type": "computer",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS E6100"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "CRANKARM",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS E6100"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Alivio T4000 | 9s"
+    },
+    {
+      "type": "ebike-battery",
+      "manufacturer": "Shimano",
+      "description": "Shimano STEPS E8014 | 418Wh | Lithium-ion"
+    },
+    {
+      "type": "fender",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Sunny Wheel"
+    },
+    {
+      "type": "fork",
+      "description": "Aluminum Optimum S03"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "manufacturer": "Velo",
+      "description": "Velo Ergo Comfort"
+    },
+    {
+      "type": "handlebar",
+      "description": "Alloy City | B:25.4mm | R:30mm | W:640mm",
+      "dimensions": {
+        "width": 640,
+        "diameter": 25.4
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "FSA",
+      "description": "FSA Orbit | 1.5 | Zero Stack"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula CL-25 | Sealed | Centerlock | QR 9x100mm",
+      "dimensions": {
+        "axle_diameter": 9,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula CL-2611 | Sealed | Centerlock | QR 10x135mm | SH",
+      "dimensions": {
+        "axle_diameter": 10,
+        "axle_spacing": 135
+      }
+    },
+    {
+      "type": "kickstand",
+      "description": "Kickstand Devinci Black"
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo M085"
+    },
+    {
+      "type": "rim",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "V2 Comp | 17mm inner",
+      "dimensions": {
+        "inner_width": 17
+      }
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Devinci",
+      "description": "Devinci"
+    },
+    {
+      "type": "seatpost",
+      "description": "V2 Comp | 30.9mm",
+      "dimensions": {
+        "diameter": 30.9
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Alloy CNC | Quick Release | 34.9mm",
+      "dimensions": {
+        "diameter": 34.9
+      }
+    },
+    {
+      "type": "shifter",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Alivio M3100 | 9s"
+    },
+    {
+      "type": "spokes",
+      "description": "Sapim Stainless 14G w/Nylok"
+    },
+    {
+      "type": "stem",
+      "manufacturer": "TranzX",
+      "description": "Tranz-X Ajustable | B:25.4mm | L:110mm | 0-60°",
+      "dimensions": {
+        "length": 110,
+        "diameter": 25.4
+      },
+      "angles": {
+        "angle": 60
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Kenda",
+      "description": "Kenda Kwick Trax | 700x38c",
+      "dimensions": {
+        "width": 38,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Manufacturing",
+      "description": "Designed & Assembled in Canada"
     }
   ]
 }

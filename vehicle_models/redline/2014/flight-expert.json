@@ -8,10 +8,10 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "bmx-race",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/redline/2014/flight-expert.jpg",
-  "description": "RL R7 Formed and Butted Tubing,Integrated HT, BB-86, Convertible Dropouts",
+  "description": "New design from the ground up. Redline specific formed R7 tubing, bell shaped seat tube, press fit BB -86, and integrated seat post clamp. New Redline convertible dropouts allow the use of 15mm through axle or standard 3/8.",
   "first_year": 2014,
   "final_year": 2014,
   "years": {
@@ -28,11 +28,12 @@
           "stock_photo": "https://bikebook.bikeindex.org/redline/2014/flight-expert.jpg"
         }
       ],
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/redline/2014/flight_expert.json",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-43/20171022115845/http://redlinebicycles.com/bikes/2014-flight-expert/",
       "url_live": false
     }
   },
   "frame": {
+    "material": "aluminum",
     "bottom_bracket": {
       "shell": "BB86",
       "width": 86.5
@@ -73,9 +74,22 @@
     {
       "type": "linear-pull",
       "position": [
-        "front",
         "rear"
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "top_tube_effective": 495,
+        "head_angle": 73,
+        "seat_angle": 69,
+        "chainstay": 353,
+        "standover": 564,
+        "bb_height": 279,
+        "total_weight": 7.5
+      }
     }
   ],
   "components": [
@@ -86,7 +100,6 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
       ],
       "description": "RL Spec Aluminum 85mm Linear , Directional cartridge pads"
@@ -126,7 +139,11 @@
     },
     {
       "type": "handlebar",
-      "description": "RL Expert 6061 T-6 Aluminum,26\" W x 5.5\" T, 10¡ back , 2¡ up"
+      "description": "RL Expert 6061 T-6 Aluminum, 26\" W x 5.5\" T, 10° back , 2° up",
+      "angles": {
+        "backsweep": 10,
+        "upsweep": 2
+      }
     },
     {
       "type": "headset",
@@ -158,6 +175,7 @@
     },
     {
       "type": "saddle",
+      "type_detail": "Seat",
       "manufacturer": "Tioga",
       "description": "Tioga D-Spyder S-Spec Pivota"
     },

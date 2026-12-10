@@ -8,10 +8,10 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "commuting",
+  "primary_activity": "bmx-race",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/redline/2014/flight-pro.jpg",
-  "description": "RL R7 Formed and Butted Tubing,Integrated HT, BB-86, Convertible Dropouts",
+  "description": "Redline specific formed R7 tubing, bell shaped seat tube, press fit BB -86, and integrated seat post clamp. New Redline convertible dropouts allow the use of 15mm through axle or standard 3/8. The new Flight Pro is a game changer.\n\nAlso available as a frame only.",
   "first_year": 2014,
   "final_year": 2014,
   "years": {
@@ -28,11 +28,12 @@
           "stock_photo": "https://bikebook.bikeindex.org/redline/2014/flight-pro.jpg"
         }
       ],
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/redline/2014/flight_pro.json",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-43/20171022115928/http://redlinebicycles.com/bikes/2014-flight-pro/",
       "url_live": false
     }
   },
   "frame": {
+    "material": "aluminum",
     "bottom_bracket": {
       "shell": "BB86",
       "width": 86.5,
@@ -74,9 +75,22 @@
     {
       "type": "linear-pull",
       "position": [
-        "front",
         "rear"
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "top_tube_effective": 521,
+        "head_angle": 74,
+        "seat_angle": 70,
+        "chainstay": 366,
+        "standover": 569,
+        "bb_height": 287,
+        "total_weight": 8.7
+      }
     }
   ],
   "components": [
@@ -87,7 +101,6 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
       ],
       "description": "RL Spec Aluminum 85mm Linear , Directional cartridge pads"
@@ -127,7 +140,11 @@
     },
     {
       "type": "handlebar",
-      "description": "RL Pro Cromo, 28.5\" W x 7.5\" T, 12¡ Back, 1¡ up ,"
+      "description": "RL Pro Cromo, 28.5\" W x 7.5\" T, 12° Back, 1° up",
+      "angles": {
+        "backsweep": 12,
+        "upsweep": 1
+      }
     },
     {
       "type": "headset",
@@ -159,6 +176,7 @@
     },
     {
       "type": "saddle",
+      "type_detail": "Seat",
       "manufacturer": "Tioga",
       "description": "Tioga D-Spyder S-Spec Pivota"
     },
