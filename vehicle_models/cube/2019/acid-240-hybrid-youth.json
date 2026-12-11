@@ -31,6 +31,9 @@
     "material": "aluminum",
     "material_detail": "Aluminum Superlite",
     "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "BNI"
+    },
     "headset": "ZS44/28.6 | ZS44/30",
     "seatpost_diameter": 30.9,
     "seatpost_clamp_diameter": 34.9
@@ -88,15 +91,22 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/active-line-bdu310",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Active Generation 3",
+      "model": "BDU310",
+      "model_group": "Active Line",
       "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 400,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
+      "peak_power": 290,
       "max_torque": 40,
       "operating_modes": [
         {

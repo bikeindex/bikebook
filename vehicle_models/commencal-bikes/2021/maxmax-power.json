@@ -11,6 +11,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/commencal-bikes/2021/maxmax-power.jpg",
+  "description": "MAXMAX POWER: A do everything bike!This bike is like one of our mascots.Its clean lines and minimalistic design make it a perfect choice for the classic commuter. No luggage rack, no panniers. It favours functionality AND style.The 150mm fork, wide tyres (2.8) and 200mm disc brakes provide comfort and safety, whatever the playing field.Equipped with a SHIMANO E7000 engine which is renowned for sound function and reliability, it will take you wherever you want.The triple-mode assistance allows you to manage your efforts according to your mood.Another very city friendly advantage, the 418Wh battery, is easy to remove for charging and can be locked with a key.The MAXMAX POWER is designed to roll anywhere and everywhere.Efficient trips to town, going to work during the week, family outings on Saturdays. And of course, enduro trails with friends on Sunday!Whether there's a staircase or a trail in your way you need ask no further questions, if you're willing to drop in, the bike is too!",
   "first_year": 2021,
   "final_year": 2026,
   "years": {
@@ -29,7 +30,45 @@
       "url": "https://www.commencal.com/us/en/21MXMXPWSD.html",
       "url_live": true
     },
-    "2021": {}
+    "2021": {
+      "original_msrp": 289900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Heritage Green",
+          "colors": [
+            "green"
+          ],
+          "variants": [
+            {
+              "sku": "21MXMXPWXL",
+              "size": "One Size"
+            },
+            {
+              "sku": "21MXMXPWL"
+            }
+          ]
+        },
+        {
+          "name": "Sand",
+          "colors": [
+            "brown"
+          ],
+          "variants": [
+            {
+              "sku": "21MXMXPWSDXL",
+              "size": "One Size"
+            },
+            {
+              "sku": "21MXMXPWSDL",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2020-45/20201031072655/https://www.commencalusa.com/maxmax-power-c2x30728267",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -46,7 +85,9 @@
       "spindle": "Shimano E8000"
     },
     "headset": "ZS44/28.6 | ZS56/40",
-    "seatpost_diameter": 31.6
+    "seatpost_diameter": 31.6,
+    "seatpost_clamp_diameter": 34.9,
+    "chainguide_mount": "Shimano STEPS chain guide mount"
   },
   "suspension": {
     "front": {
@@ -62,7 +103,8 @@
       ],
       "tire_width": 71,
       "axle_diameter": 15,
-      "axle_spacing": 110
+      "axle_spacing": 110,
+      "tire_width_max": 71
     },
     {
       "bsd": 584,
@@ -70,8 +112,10 @@
         "rear"
       ],
       "tire_width": 71,
+      "axle": "thru_axle",
       "axle_diameter": 12,
-      "axle_spacing": 148
+      "axle_spacing": 148,
+      "tire_width_max": 71
     }
   ],
   "drivetrain": [
@@ -96,10 +140,18 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "rotor_diameter": 200
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "rear"
+      ],
+      "rotor_diameter": 200,
+      "rotor_diameter_max": 200,
+      "caliper_mount": "Disc IS"
     }
   ],
   "motors": [
@@ -135,7 +187,11 @@
       "name": "One Size",
       "geometry": {
         "fork_rake": 44,
-        "total_weight": 20.6
+        "fork_length_a2c": 551,
+        "total_weight": 20.6,
+        "extra_measurements": {
+          "fork_length_a2c_max": 561
+        }
       }
     }
   ],
