@@ -30,6 +30,10 @@
             {
               "sku": "502390001",
               "size": "13"
+            },
+            {
+              "sku": "502390",
+              "size": "13"
             }
           ]
         }
@@ -39,11 +43,178 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "AL6 Aluminum",
+    "bottom_bracket": {
+      "shell": "BSA"
+    },
+    "seatpost_diameter": 30.9
   },
+  "suspension": {
+    "front": {
+      "travel": 100
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 559,
+      "position": [
+        "front"
+      ],
+      "tire_width": 57,
+      "axle": "thru_axle",
+      "axle_diameter": 15,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 559,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 57,
+      "axle_spacing": 135
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "1-rear"
+  ],
+  "gearing": {
+    "front": [
+      32
+    ],
+    "rear": [
+      16
+    ]
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "sizes": [
     {
-      "name": "13"
+      "name": "13",
+      "geometry": {
+        "reach": 416.7,
+        "stack": 564.27,
+        "top_tube_effective": 600,
+        "head_angle": 70,
+        "seat_angle": 72,
+        "seat_angle_actual": 72,
+        "head_tube": 120,
+        "chainstay": 385,
+        "wheelbase": 1047.2,
+        "standover": 651.9,
+        "bb_drop": 12,
+        "bb_height": 327,
+        "total_weight": 12.8,
+        "extra_measurements": {
+          "chainstay_max": 397.7,
+          "wheelbase_max": 1059.9
+        }
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "bottom-bracket",
+      "description": "SAMOX INTEGRATED BB BSA"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO 365, HYDRAULIC DISC BRAKE"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC HL-710"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "description": "COG 16T"
+    },
+    {
+      "type": "crankset",
+      "description": "SAMOX TAF15-D32A 32T, 170MM",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "fork",
+      "manufacturer": "X-Fusion",
+      "description": "X-FUSION SLANT, 100MM, TA 15MM, TAPPERED",
+      "dimensions": {
+        "travel": 100,
+        "axle_diameter": 15
+      }
+    },
+    {
+      "type": "handlebar",
+      "description": "ALLOY, 750MM",
+      "dimensions": {
+        "width": 750
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "Polygon",
+      "description": "POLYGON INTERNAL SEALED BEARING ID:44/56MM"
+    },
+    {
+      "type": "pedals",
+      "description": "FLAT PEDAL NYLON COMPOSITE"
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Polygon",
+      "description": "POLYGON PIVOTAL SADDLE"
+    },
+    {
+      "type": "seatpost",
+      "description": "ALLOY, PIVOTAL, 30.9X200MM",
+      "dimensions": {
+        "length": 200,
+        "diameter": 30.9
+      }
+    },
+    {
+      "type": "stem",
+      "description": "ALLOY, 40MM",
+      "dimensions": {
+        "length": 40
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "SCHWALBE TABLE TOP CLASSIC SKIN, 26”X2.25”",
+      "dimensions": {
+        "width": 57.15,
+        "diameter": 559
+      }
+    },
+    {
+      "type": "wheel",
+      "type_detail": "Wheel Set",
+      "description": "JALCO HD570 RIMS WITH ALLOY HUB"
     }
   ],
   "market_variants": {
@@ -55,6 +226,16 @@
       "years": {
         "2019": {
           "original_msrp_currency": "CAD",
+          "colorways": {
+            "Blue": {
+              "variants": [
+                {
+                  "sku": "502390001",
+                  "size": "13"
+                }
+              ]
+            }
+          },
           "url": "https://www.polygonbikes.com/ca/trid-2/"
         }
       }
