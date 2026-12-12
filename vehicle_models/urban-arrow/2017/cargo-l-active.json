@@ -37,7 +37,10 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "bottom_bracket": {
+      "spindle": "BNI"
+    }
   },
   "wheels": [
     {
@@ -73,15 +76,22 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/active-line-bdu310",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Active",
+      "model": "BDU310",
+      "model_group": "Active Line",
       "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 400
       },
       "rated_power": 250,
-      "max_torque": 45,
+      "peak_power": 290,
+      "max_torque": 40,
       "operating_modes": [
         {
           "mode": "assist",
@@ -138,11 +148,6 @@
     {
       "type": "ebike-charger",
       "description": "85W, +/- 3.5 hours"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Active 45Nm"
     },
     {
       "type": "hub",

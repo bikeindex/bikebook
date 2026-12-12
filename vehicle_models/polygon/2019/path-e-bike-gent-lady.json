@@ -25,7 +25,7 @@
           "colors": [
             "black"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/polygon/2019/path-e-bike-gent-lady-black.png",
+          "stock_photo": "https://bikebook.bikeindex.org/polygon/2019/path-e-bike-gent-lady.png",
           "variants": [
             {
               "sku": "502395001",
@@ -57,7 +57,88 @@
       "url": "https://www.polygonbikes.com/id/path-e-bike-gent-lady-2019/",
       "url_live": true
     },
-    "2019": {}
+    "2021": {
+      "original_msrp": 249900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/polygon/2019/path-e-bike-gent-lady-2021-black.png",
+          "variants": [
+            {
+              "sku": "502396001",
+              "size": "XS"
+            },
+            {
+              "sku": "502395001",
+              "size": "S"
+            },
+            {
+              "sku": "502395002",
+              "size": "M"
+            },
+            {
+              "sku": "502395003",
+              "size": "L"
+            },
+            {
+              "sku": "502395004",
+              "size": "XL"
+            },
+            {
+              "sku": "502395005",
+              "size": "XXL"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-04/20210127094903/https://www.polygonbikes.com/product/urban/path-e-2/",
+      "url_live": false
+    },
+    "2019": {
+      "original_msrp": 249900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/polygon/2019/path-e-bike-gent-lady-2019-black.png",
+          "variants": [
+            {
+              "sku": "502396001",
+              "size": "46"
+            },
+            {
+              "sku": "502395001",
+              "size": "43"
+            },
+            {
+              "sku": "502395002",
+              "size": "47"
+            },
+            {
+              "sku": "502395003",
+              "size": "50"
+            },
+            {
+              "sku": "502395004",
+              "size": "53"
+            },
+            {
+              "sku": "502395005",
+              "size": "56"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-39/20190923110724/https://www.polygonbikes.com/shop/bikes/urban/bike-urban/path-e-2/",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -101,10 +182,21 @@
     "series": "Deore",
     "electronic": false
   },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "motors": [
     {
+      "drive_wheel": "rear",
       "manufacturer": "Shimano",
       "model": "DU-E6002",
+      "kind": "mid-drive",
       "operating_modes": [
         {
           "mode": "assist",
@@ -114,9 +206,6 @@
     }
   ],
   "sizes": [
-    {
-      "name": "XS"
-    },
     {
       "name": "S"
     },
@@ -134,6 +223,43 @@
     },
     {
       "name": "XXL"
+    },
+    {
+      "name": "XS"
+    },
+    {
+      "name": "43"
+    },
+    {
+      "name": "46",
+      "geometry": {
+        "crank_length": 170
+      }
+    },
+    {
+      "name": "47",
+      "geometry": {
+        "stem_length": 80
+      }
+    },
+    {
+      "name": "50",
+      "geometry": {
+        "stem_length": 100,
+        "crank_length": 175
+      }
+    },
+    {
+      "name": "53",
+      "geometry": {
+        "stem_length": 100
+      }
+    },
+    {
+      "name": "56",
+      "geometry": {
+        "stem_length": 100
+      }
     }
   ],
   "components": [
@@ -243,15 +369,9 @@
       "final_year": 2019,
       "years": {
         "2019": {
-          "original_msrp": 249900,
           "original_msrp_currency": "CAD",
-          "colorways": [
-            {
-              "name": "Black",
-              "colors": [
-                "black"
-              ],
-              "stock_photo": "https://bikebook.bikeindex.org/polygon/2019/path-e-bike-gent-lady-ca-black.png",
+          "colorways": {
+            "Black": {
               "variants": [
                 {
                   "sku": "502395001",
@@ -279,11 +399,12 @@
                 }
               ]
             }
-          ],
+          },
           "url": "https://www.polygonbikes.com/ca/path-e-bike-gent-lady-2019/",
           "url_live": true
         },
-        "2026": false
+        "2026": false,
+        "2021": false
       },
       "motors": {
         "0": {
@@ -293,9 +414,34 @@
                 "evc/ca/power-assisted-bicycle"
               ]
             }
-          }
+          },
+          "drive_wheel": null,
+          "kind": null
         }
-      }
+      },
+      "sizes": [
+        {
+          "name": "XS"
+        },
+        {
+          "name": "S"
+        },
+        {
+          "name": "M",
+          "geometry": {
+            "total_weight": 18.6
+          }
+        },
+        {
+          "name": "L"
+        },
+        {
+          "name": "XL"
+        },
+        {
+          "name": "XXL"
+        }
+      ]
     }
   }
 }
