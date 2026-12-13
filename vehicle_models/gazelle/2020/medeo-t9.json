@@ -17,15 +17,51 @@
   "stock_photo": "https://bikebook.bikeindex.org/gazelle/2020/medeo-t9-us.png",
   "description": "The Medeo T9 HMB electric bike is the ideal companion to feel the wind in your face and forget about the past while falling in love with bikes all over again. Experience the freedom of a country road and let the powerful motor conquer your worries along w",
   "first_year": 2020,
-  "final_year": 2020,
+  "final_year": 2025,
   "years": {
+    "2025": {
+      "original_msrp": 279900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Iced Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/gazelle/2020/medeo-t9-us.png",
+          "variants": [
+            {
+              "sku": "G2370-998403400",
+              "gtin": "8717231352489",
+              "size": "Low-Step 45"
+            }
+          ]
+        },
+        {
+          "name": "Champion Red",
+          "colors": [
+            "red"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/gazelle/2020/medeo-t9-us-champion-red.png",
+          "variants": [
+            {
+              "sku": "G2375-998403400",
+              "gtin": "8717231352519",
+              "size": "Low-Step 45"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-18/20250419214423/https://www.gazellebikes.com/en-us/ebikes/gazelle-medeo-t9-hmb-v2",
+      "url_live": false
+    },
     "2020": {
       "original_msrp": 249900,
       "original_msrp_currency": "USD",
       "colorways": [
         {
           "name": "Dust",
-          "stock_photo": "https://bikebook.bikeindex.org/gazelle/2020/medeo-t9-us.png"
+          "stock_photo": "https://bikebook.bikeindex.org/gazelle/2020/medeo-t9-us-dust.png"
         },
         {
           "name": "Champion Red",
@@ -73,7 +109,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 47
     }
   ],
   "drivetrain": [
@@ -83,6 +120,10 @@
   "gearing": {
     "front": [
       38
+    ],
+    "rear": [
+      11,
+      36
     ]
   },
   "groupset": {
@@ -95,9 +136,16 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
     }
   ],
   "motors": [
@@ -114,6 +162,7 @@
       ],
       "battery": {
         "capacity": 400,
+        "voltage": 36,
         "chemistry": "li-ion",
         "charging_time": 210
       },
@@ -131,6 +180,12 @@
           ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "cargo",
+      "weight": 24.95
     }
   ],
   "sizes": [
@@ -162,7 +217,10 @@
       "name": "Low-Step 45",
       "geometry": {
         "head_angle": 70.5,
-        "seat_angle": 73
+        "seat_angle": 73,
+        "extra_measurements": {
+          "total_weight_without_battery_kg": 21.8
+        }
       }
     },
     {
@@ -210,12 +268,32 @@
       "description": "Disc brake with hydraulic control"
     },
     {
+      "type": "brake-lever",
+      "position": [
+        "rear"
+      ],
+      "description": "BLMT200"
+    },
+    {
       "type": "chainrings",
       "type_detail": "Front chainwheel",
       "position": [
         "front"
       ],
       "description": "38"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "type_detail": "Cassette Range",
+      "position": [
+        "rear"
+      ],
+      "description": "11-36"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crankset description",
+      "description": "Aluminum"
     },
     {
       "type": "derailleur",
@@ -228,6 +306,15 @@
     {
       "type": "ebike-battery",
       "description": "400 Wh; Type: Li-ion; Position: integrated into carrier; Removable: Yes; Bosch; Capacity: 11.1 Ah"
+    },
+    {
+      "type": "ebike-charger",
+      "manufacturer": "Bosch",
+      "description": "Bosch"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "4 Ah"
     },
     {
       "type": "ebike-displayremote",
@@ -259,6 +346,14 @@
       "type": "handlebar",
       "type_detail": "Handlebar description",
       "description": "Aluminium, slightly curved model"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano"
     },
     {
       "type": "kickstand",
@@ -316,8 +411,13 @@
       "description": "rotation sensor, speed sensor, pedal force sensor"
     },
     {
+      "type": "shifter",
+      "manufacturer": "Shimano",
+      "description": "Shimano"
+    },
+    {
       "type": "stem",
-      "description": "Stem Adjustable"
+      "description": "Stem adjustable"
     },
     {
       "type": "tire",
@@ -341,6 +441,31 @@
       "type": "unknown",
       "type_detail": "Frame Description",
       "description": "Stable lightweight aluminium sloping frame with 70.5° headset angle and 73° saddle tube angle for a sporty posture and precise handling. Cables beautifully integrated into the frame."
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Sitting Position",
+      "description": "Active"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Warranty",
+      "description": "Frame: 10 year's warranty; Fork: 5 year's warranty; Paint: 5 year's warranty; Other parts: 2 year's warranty; Battery: 2 year's warranty; Motor: 2 year's warranty; Display: 2 year's warranty"
+    },
+    {
+      "type": "unknown",
+      "description": "Steering Lock"
+    },
+    {
+      "type": "wheel",
+      "type_detail": "WheelSize Front",
+      "position": [
+        "front"
+      ],
+      "description": "28\"",
+      "dimensions": {
+        "diameter": 622
+      }
     }
   ]
 }

@@ -6,7 +6,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
@@ -24,17 +25,18 @@
           "colors": [
             "silver"
           ],
+          "stock_photo": "https://bikebook.bikeindex.org/engwe/2022/x26.jpg",
           "variants": [
             {
               "sku": "TZ-X26GY286",
               "gtin": "748998960974",
-              "size": "One Size",
+              "size": "4.0 inches",
               "original_msrp": 219900
             },
             {
               "sku": "TZ-X26GY-Si",
               "gtin": "748998960981",
-              "size": "One Size"
+              "size": "4.0 inches"
             }
           ]
         },
@@ -43,27 +45,29 @@
           "colors": [
             "black"
           ],
+          "stock_photo": "https://bikebook.bikeindex.org/engwe/2022/x26-black.jpg",
           "variants": [
             {
               "sku": "TZ-X26BK-Du",
               "gtin": "748998960967",
-              "size": "One Size",
+              "size": "4.0 inches",
               "original_msrp": 219900
             },
             {
               "sku": "TZ-X26BK-Si",
               "gtin": "748998692806",
-              "size": "One Size"
+              "size": "4.0 inches"
             }
           ]
         },
         {
           "name": "Ymir",
+          "stock_photo": "https://bikebook.bikeindex.org/engwe/2022/x26-ymir.jpg",
           "variants": [
             {
               "sku": "ZCTDKX26",
               "gtin": "748998961063",
-              "size": "One Size",
+              "size": "4.0 inches",
               "original_msrp": 219900
             }
           ]
@@ -72,7 +76,24 @@
       "url": "https://engwe-bikes.com/products/x26",
       "url_live": true
     },
-    "2022": {}
+    "2022": {
+      "original_msrp": 269999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/engwe/2022/x26-.jpg",
+          "variants": [
+            {
+              "sku": "TZ-X26GY286",
+              "gtin": "748998692806",
+              "size": "4.0 inches"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20221208071745/https://engwe-bikes.com/products/x26",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -112,6 +133,8 @@
       "water_rating": "IP65",
       "battery": {
         "capacity": 480,
+        "voltage": 48,
+        "chemistry": "li-ion",
         "charging_time": 480
       },
       "peak_power": 1200,
@@ -123,6 +146,13 @@
           "max_speed": 64,
           "range_claimed": 150,
           "max_slope": 30,
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "app_update",
           "e_vehicle_classifications": [
             "evc/off-highway-motorcycle"
           ]
@@ -138,7 +168,7 @@
   ],
   "sizes": [
     {
-      "name": "One Size",
+      "name": "4.0 inches",
       "geometry": {
         "wheelbase": 1221,
         "standover": 761,
@@ -148,6 +178,14 @@
           "length": 1961,
           "height": 1147
         },
+        "dimensions_folded": {
+          "length": 1100,
+          "width": 720,
+          "height": 1200
+        },
+        "total_weight": 41,
+        "rider_height_min": 1700,
+        "rider_height_max": 2100,
         "extra_measurements": {
           "handlebar_reach": 411
         }

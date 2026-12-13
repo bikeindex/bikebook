@@ -6,7 +6,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
@@ -61,7 +62,52 @@
       "url": "https://engwe-bikes.com/products/engwe-x20",
       "url_live": true
     },
-    "2023": {}
+    "2023": {
+      "original_msrp": 159999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "ZCX20BK-Du",
+              "gtin": "748998961018",
+              "size": "One Size",
+              "original_msrp": 169999
+            },
+            {
+              "sku": "ZCX20BK-Si",
+              "gtin": "748998960561",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Gray",
+          "colors": [
+            "silver"
+          ],
+          "variants": [
+            {
+              "sku": "ZCX20GY-Du",
+              "gtin": "748998961025",
+              "size": "One Size",
+              "original_msrp": 169999
+            },
+            {
+              "sku": "ZCX20GY-Si",
+              "gtin": "748998960578",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20231107012826/https://engwe-bikes.com/products/engwe-x20",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -97,6 +143,7 @@
   ],
   "motors": [
     {
+      "kind": "hub-drive",
       "water_rating": "IP65",
       "battery": {
         "capacity": 691,
@@ -111,7 +158,15 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 50,
+          "range_claimed": 76,
           "max_slope": 30,
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "app_update",
           "e_vehicle_classifications": [
             "evc/off-highway-motorcycle"
           ]
@@ -129,6 +184,7 @@
     {
       "name": "One Size",
       "geometry": {
+        "reach": 437,
         "wheelbase": 1125,
         "standover": 633,
         "seat_height_min": 845,
