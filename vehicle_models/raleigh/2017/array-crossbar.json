@@ -9,7 +9,8 @@
   ],
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -124,6 +125,14 @@
           "max_speed": 25,
           "range_claimed": 108,
           "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/gb/electrically-assisted-pedal-cycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 6,
           "e_vehicle_classifications": [
             "evc/gb/electrically-assisted-pedal-cycle"
           ]
@@ -304,13 +313,6 @@
     },
     {
       "type": "shifter",
-      "position": [
-        "front"
-      ],
-      "description": "E-Motion Throttle"
-    },
-    {
-      "type": "shifter",
       "type_detail": "Shift Levers",
       "manufacturer": "Shimano",
       "description": "Shimano Revoshift 7 Speed"
@@ -318,6 +320,10 @@
     {
       "type": "stem",
       "description": "Alloy quill stem"
+    },
+    {
+      "type": "throttle",
+      "description": "E-Motion Throttle"
     },
     {
       "type": "tire",

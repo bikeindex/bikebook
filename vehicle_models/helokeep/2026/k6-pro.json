@@ -8,7 +8,8 @@
   "type": "bike",
   "type_detail": "bench-seat",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -36,6 +37,15 @@
       "tire_width": 102
     }
   ],
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "motors": [
     {
       "water_rating": "IP65",
@@ -54,6 +64,10 @@
           "e_vehicle_classifications": [
             "evc/us/class-3"
           ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock"
         }
       ]
     }

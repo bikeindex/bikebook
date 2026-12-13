@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -95,7 +96,7 @@
     {
       "drive_wheel": "front",
       "battery": {
-        "capacity": 1008,
+        "capacity": 1930,
         "voltage": 48
       },
       "rated_power": 1000,
@@ -108,13 +109,21 @@
           "e_vehicle_classifications": [
             "evc/off-highway-motorcycle"
           ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "range_claimed": 100,
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
         }
       ]
     },
     {
       "drive_wheel": "rear",
       "battery": {
-        "capacity": 1008,
+        "capacity": 1930,
         "voltage": 48
       },
       "rated_power": 1000,
@@ -123,6 +132,14 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 55,
+          "range_claimed": 100,
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
           "range_claimed": 100,
           "e_vehicle_classifications": [
             "evc/off-highway-motorcycle"
@@ -147,7 +164,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "48V 21Ah"
+      "description": "48V 21Ah + 48V 19.2Ah"
     },
     {
       "type": "ebike-displayremote",
