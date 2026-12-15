@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/xtracycle/2024/hopper",
   "manufacturer": "Xtracycle",
   "model": "Hopper",
@@ -38,10 +38,31 @@
       "url": "https://xtracycle.com/products/hopper-compact-cargo",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 299900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Vista Blue (Glossy)",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2024/hopper.jpg",
+          "variants": [
+            {
+              "sku": "1530109",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-33/20240808074840/https://xtracycle.com/products/xtracycle-mini-cargo",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
+    "material_detail": "4130 Chromoly Steel",
     "cable_routing": "internal",
     "bottom_bracket": {
       "spindle": "square taper"
@@ -70,7 +91,20 @@
       ],
       "tire_width": 57,
       "tire_system": "tubeless_ready",
+      "axle": "bolt_on",
+      "axle_spacing": 135,
       "tire_width_max": 64
+    },
+    {
+      "bsd": 559,
+      "position": [
+        "front"
+      ],
+      "tire_width": 61,
+      "tire_system": "tubeless_ready",
+      "axle": "thru_axle",
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 61
     }
   ],
   "drivetrain": [
@@ -105,6 +139,7 @@
     {
       "drive_wheel": "rear",
       "manufacturer": "Xtracycle",
+      "model": "STEPS EP8",
       "kind": "hub-drive",
       "sensor_torque": "hub",
       "certifications": [
@@ -124,6 +159,7 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 45,
+          "range_claimed": 97,
           "e_vehicle_classifications": [
             "evc/us/class-3"
           ]
@@ -159,6 +195,7 @@
         "seat_angle": 71,
         "chainstay": 618,
         "wheelbase": 1225,
+        "crank_length": 170,
         "total_weight": 38.6,
         "extra_measurements": {
           "actual_length": 1845,
@@ -264,6 +301,13 @@
       ],
       "manufacturer": "Xtracycle",
       "description": "Xtracycle 13G x 36H x 100mm with M15 thru axle"
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "description": "KT QL-XC2R, 10mm, 135mm bolt-on"
     },
     {
       "type": "kickstand",

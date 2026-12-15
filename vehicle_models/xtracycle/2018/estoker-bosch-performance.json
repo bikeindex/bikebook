@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/xtracycle/2018/estoker-bosch-performance",
   "manufacturer": "Xtracycle",
   "model_group": "Stoker",
@@ -14,8 +14,57 @@
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2018/estoker-bosch-performance.jpg",
   "first_year": 2018,
-  "final_year": 2018,
+  "final_year": 2020,
   "years": {
+    "2020": {
+      "original_msrp": 449700,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "variants": [
+            {
+              "sku": "3ST9500SP4"
+            },
+            {
+              "sku": "3ST9500MP4"
+            },
+            {
+              "sku": "3ST9500LP4"
+            },
+            {
+              "sku": "3ST9500SP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3ST9500MP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3ST9500LP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3ST9500SP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3ST9500MP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3ST9500LP1",
+              "original_msrp": 594700
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2020-16/20200401181838/https://www.xtracycle.com/stoker/",
+      "url_live": false
+    },
+    "2019": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-43/20191023235501/https://www.xtracycle.com/the-stoker/",
+      "url_live": false
+    },
     "2018": {
       "colorways": [
         {
@@ -87,20 +136,27 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/performance-line-bdu250p",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance",
+      "model": "BDU250P",
       "model_group": "Performance Line",
       "kind": "mid-drive",
       "certifications": [
         "UL 2849"
       ],
+      "water_rating": "IP54",
       "battery": {
         "capacity": 400,
+        "capacity_options": [
+          500,
+          800,
+          1000
+        ],
         "chemistry": "li-ion"
       },
       "rated_power": 250,
-      "peak_power": 600,
+      "max_torque": 63,
       "operating_modes": [
         {
           "mode": "assist",
@@ -208,7 +264,7 @@
     {
       "type": "ebike-battery",
       "manufacturer": "Bosch",
-      "description": "Bosch 400wH (single), 500wH (single), 800wH (dual 400wH), 1000wH (dual 500wH)"
+      "description": "Bosch 400wH (single) or 500wH (single) or 800wH (dual 400wH) or 1000wH (dual 500wH)"
     },
     {
       "type": "ebike-charger",
@@ -219,11 +275,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Bosch",
       "description": "Bosch Purion or Kiox"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance (Class 1 – 20mph max)"
     },
     {
       "type": "fork",

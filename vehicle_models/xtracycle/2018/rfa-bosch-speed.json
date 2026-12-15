@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/xtracycle/2018/rfa-bosch-speed",
   "manufacturer": "Xtracycle",
   "model_group": "RFA",
@@ -13,9 +13,146 @@
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2018/rfa-bosch-speed.jpg",
+  "description": "This awesome compact, electric-assist cargo bike has a top speed of 28 mph — cover more ground faster! With room for one child and two panniers, it might just make your car obsolete for most city trips. Comes with SnackBars and MagicCarpet seat cushion.",
   "first_year": 2018,
-  "final_year": 2018,
+  "final_year": 2020,
   "years": {
+    "2020": {
+      "original_msrp": 469700,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Vista Blue (Glossy)",
+          "colors": [
+            "blue"
+          ],
+          "variants": [
+            {
+              "sku": "3rf9604SS1",
+              "original_msrp": 614700
+            },
+            {
+              "sku": "3RF9604SS4"
+            },
+            {
+              "sku": "3RF9604SS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9604MS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9604MS4"
+            },
+            {
+              "sku": "3RF9604MS1",
+              "original_msrp": 614700
+            },
+            {
+              "sku": "3RF9604LS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9604LS4"
+            },
+            {
+              "sku": "3RF9604LS1",
+              "original_msrp": 614700
+            }
+          ]
+        },
+        {
+          "name": "Sunrise Yellow (Glossy)",
+          "colors": [
+            "yellow"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2018/rfa-bosch-speed.jpg",
+          "variants": [
+            {
+              "sku": "3RF9603SS1",
+              "original_msrp": 614700
+            },
+            {
+              "sku": "3RF9603LS1",
+              "original_msrp": 614700
+            },
+            {
+              "sku": "3RF9603MS1",
+              "original_msrp": 614700
+            },
+            {
+              "sku": "3RF9603LS4"
+            },
+            {
+              "sku": "3RF9603MS4"
+            },
+            {
+              "sku": "3RF9603SS4"
+            },
+            {
+              "sku": "3RF9603LS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9603MS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9603SS5",
+              "original_msrp": 504700
+            }
+          ]
+        },
+        {
+          "name": "Midnight Black (Glossy)",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "3RF9600LS4"
+            },
+            {
+              "sku": "3RF9600MS4"
+            },
+            {
+              "sku": "3RF9600SS4"
+            },
+            {
+              "sku": "3RF9600LS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9600MS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9600SS5",
+              "original_msrp": 504700
+            },
+            {
+              "sku": "3RF9600LS1",
+              "original_msrp": 614700
+            },
+            {
+              "sku": "3RF9600MS1",
+              "original_msrp": 614700
+            },
+            {
+              "sku": "3RF9600SS1",
+              "original_msrp": 614700
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2020-16/20200406051913/https://www.xtracycle.com/product/rfa/",
+      "url_live": false
+    },
+    "2019": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-43/20191023235731/https://www.xtracycle.com/rfa-sport/",
+      "url_live": false
+    },
     "2018": {
       "colorways": [
         {
@@ -59,7 +196,7 @@
         "rear"
       ],
       "tire_width": 64,
-      "axle": "bolt_on",
+      "axle": "quick_release",
       "axle_diameter": 10,
       "axle_spacing": 168
     }
@@ -99,6 +236,11 @@
       "kind": "mid-drive",
       "battery": {
         "capacity": 400,
+        "capacity_options": [
+          500,
+          800,
+          1000
+        ],
         "chemistry": "li-ion"
       },
       "operating_modes": [
@@ -111,6 +253,12 @@
           ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 181
     }
   ],
   "sizes": [
@@ -126,6 +274,7 @@
         "chainstay": 648,
         "wheelbase": 1257,
         "fork_length_a2c": 422,
+        "crank_length": 170,
         "total_weight": 29,
         "extra_measurements": {
           "actual_length": 1930,
@@ -204,7 +353,7 @@
     {
       "type": "ebike-battery",
       "manufacturer": "Bosch",
-      "description": "Bosch 400wH (single), 500wH (single), 800wH (dual 400wH), 1000wH (dual 500wH)"
+      "description": "Bosch 400wH (single) or 500wH (single) or 800wH (dual 400wH) or 1000wH (dual 500wH)"
     },
     {
       "type": "ebike-charger",
