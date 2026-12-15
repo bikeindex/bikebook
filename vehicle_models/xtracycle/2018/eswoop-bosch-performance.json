@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/xtracycle/2018/eswoop-bosch-performance",
   "manufacturer": "Xtracycle",
   "model_group": "Swoop",
@@ -13,9 +13,33 @@
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2018/eswoop-bosch-performance.png",
+  "description": "All the utility of the ubiquitous minivan. And better. Better for you, better for the planet. The Bosch Performance motor lets you zip from work to school to soccer practice without breaking a sweat. The X1 comes fully ready to carry kids and lots of cargo, right out of the box.",
   "first_year": 2018,
-  "final_year": 2018,
+  "final_year": 2020,
   "years": {
+    "2020": {
+      "colorways": [
+        {
+          "name": "Zone Blue (Glossy)",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2018/eswoop-bosch-performance.png"
+        },
+        {
+          "name": "Black Out (Matte)",
+          "colors": [
+            "black"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2020-40/20200928160957/https://www.xtracycle.com/product/swoop-x1/",
+      "url_live": false
+    },
+    "2019": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-43/20191024002610/https://www.xtracycle.com/the-swoop/",
+      "url_live": false
+    },
     "2018": {
       "colorways": [
         {
@@ -90,20 +114,27 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/performance-line-bdu250p",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance",
+      "model": "BDU250P",
       "model_group": "Performance Line",
       "kind": "mid-drive",
       "certifications": [
         "UL 2849"
       ],
+      "water_rating": "IP54",
       "battery": {
         "capacity": 400,
+        "capacity_options": [
+          500,
+          800,
+          1000
+        ],
         "chemistry": "li-ion"
       },
       "rated_power": 250,
-      "peak_power": 600,
+      "max_torque": 63,
       "operating_modes": [
         {
           "mode": "assist",
@@ -114,6 +145,12 @@
           ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 181
     }
   ],
   "sizes": [
@@ -130,6 +167,7 @@
         "wheelbase": 1430,
         "fork_rake": 64,
         "fork_length_a2c": 414,
+        "crank_length": 170,
         "total_weight": 27,
         "extra_measurements": {
           "actual_length": 2121,
@@ -212,7 +250,7 @@
     {
       "type": "ebike-battery",
       "manufacturer": "Bosch",
-      "description": "Bosch 400wH (single), 500wH (single), 800wH (dual 400wH), 1000wH (dual 500wH)"
+      "description": "Bosch 400wH (single) or 500wH (single) or 800wH (dual 400wH) or 1000wH (dual 500wH)"
     },
     {
       "type": "ebike-charger",
@@ -223,11 +261,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Bosch",
       "description": "Bosch Purion or Kiox"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance (Class 1 – 20mph max)"
     },
     {
       "type": "fork",

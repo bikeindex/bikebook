@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/xtracycle/2016/edgerunner-9e",
   "manufacturer": "Xtracycle",
   "model_group": "EdgeRunner",
@@ -13,9 +13,26 @@
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2016/edgerunner-9e.png",
+  "description": "Out of Xtracycle’s formative years in the rugged foothills of the Sierra Nevada, came the desire to build a longtail bike that was equally comfortable off-road and on. Hauling hundreds of pounds of construction materials on narrow dirt trails to build an off-the-grid dwelling was hard work and a great adventure.\nThe Limited Edition EdgeRunner 9E in inspired by these early years. The knobby tires and long wheelbase allow you to carry virtually anything like firewood, cast iron pans, and fresh food for an impromptu camping trip with your family and friends.\nThe ultimate cargo bike, the white and blue EdgeRunner 9E features a 9-speed Shimano drivetrain mated with a Bosch Performance line motor that aids your pedaling up to speeds of 20 miles per hour. Deore hydraulic brakes, a heavy duty e-bike chain, a burly FSA DH Pro Headset, Ergon grips, and Maxxis Holy Roller knobby tires round out the package.\nThe Bosch electric bike drive system is the European market leader working with 50 leading European bike brands. With the Bosch's longtime reputation for quality and service, it's no wonder they own 25% of market share in Europe. In 2014, Bosch entered the US market and partnered with a few select US brands and Xtracycle is one of them. The Bosch-powered Xtracycle Edgerunner 9E will take you to new heights.\nThe maintenance-free Bosch electric direct drive motor puts out 60Nm of torque and gives you 50% - 275% more power when you need it. Simply turn it on, adjust the level of support, and ride. You’ll feel like you’re riding a bike, only with superhuman strength. The mid-drive motor is incredibly efficient and powerful, so you’ll use much less energy under the same conditions than with any other type of motor. And the Bosch lithium ion battery gives you a range of 20-60 miles. It charges on and off your Xtracycle in 3 ½ hours and to 50% in 1 ½ hours. The Bosch Intuvia console allows you to select the level of electric assist and shows your remaining range, speed, and distance traveled.\nThe 9E is designed to be safe, durable, and grow with you for a lifetime. The bike’s small 20” rear wheel makes loading children or cargo easy, and the low center of gravity helps make the bike stable, even riding with your kids. Longer than most other bikes, the ride feels steady, no matter what you’re carrying. And it handles like a bike. Simply hop on and ride. Every EdgeRunner is made out of chromoly steel, which is reliable, strong, and lightweight. It absorbs shock and can be repaired by your local bicycle frame builder if it’s ever damaged.\nExcellent Xtracycle accessories come with the bike as well. The bike comes with reflective tone on tone silver all-weather CarryAll bags, which features a CargoBay—great for loose items, the ability to strap on virtually anything with the FreeLoader straps, and a removable lid perfect for an impromptu picnic on wet grass. The PorterRack, an exceptionally useful front tray that attaches into the bike’s frame for great stability even when loaded. In addition to the PorterRack it comes standard with the PorterPack, a bag for the PorterRack, that holds as much as two panniers. It’s great for holding your water bottles, a camera, or anything else you’d like to have handy. A heavy-duty double-legged kickstand, the KickBack, is included too.\nA full range of Xtracycle LongTail 2 accessories will allow you to adapt the bike as your needs change. Have a child under the age of four? Yepp Easy Fit Maxi kids seats with Xtracycle LT2 Yepp Adapters are the solution. Have a child over the age of four? Add a family pack to your bike, which provides hand and footrests for your passengers. MagicCarpets pad the deck so that your passengers sit comfortably. Order two to cover your deck. Add custom Xtracycle fenders, that will keep you from getting sprayed when riding through puddles. Want to carry lots and lots of cargo? Consider getting a SideCar, which folds down, so that you can carry even more.\nWhat’s in the name, 9E?\nThis bike has 9 speeds which gives you a full range of gears that allow you to climb steep hills, ride on flat terrain, and pedal while descending.\nE refers to the electric motor, which gives you extra power pedaling up to 20 miles per hour. It will likely help you bike farther, faster, and with bigger loads.\nSizing",
   "first_year": 2016,
-  "final_year": 2016,
+  "final_year": 2017,
   "years": {
+    "2017": {
+      "original_msrp": 599900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2016/edgerunner-9e-.jpg",
+          "variants": [
+            {
+              "sku": "3ER5750"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-47/20171122144434/http://www.xtracycle.com/limited-edition-bosch-electric-edgerunner-9e/",
+      "url_live": false
+    },
     "2016": {
       "colorways": [
         {
@@ -38,6 +55,11 @@
   "frame": {
     "material": "steel",
     "material_detail": "4130 Chromoly Steel",
+    "mounts": [
+      {
+        "type": "fender"
+      }
+    ],
     "cable_routing": "external",
     "seatpost_diameter": 31.6,
     "seatpost_clamp_diameter": 34.9
@@ -103,15 +125,17 @@
       ],
       "battery": {
         "capacity": 400,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "charging_time": 210
       },
       "rated_power": 250,
-      "peak_power": 600,
+      "max_torque": 63,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 32,
+          "range_claimed": 97,
           "e_vehicle_classifications": [
             "evc/us/class-1"
           ]
@@ -119,9 +143,15 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 181
+    }
+  ],
   "sizes": [
     {
-      "name": "Small / Medium",
+      "name": "S/M",
       "geometry": {
         "top_tube_effective": 599.5,
         "seat_tube_ctc": 420,
@@ -133,11 +163,13 @@
         "fork_rake": 60,
         "fork_length_a2c": 422,
         "stem_length": 70,
-        "seatpost_length": 350
+        "seatpost_length": 350,
+        "rider_height_min": 1524,
+        "rider_height_max": 1651
       }
     },
     {
-      "name": "Medium / Large",
+      "name": "M/L",
       "geometry": {
         "top_tube_effective": 616,
         "seat_tube_ctc": 482.6,
@@ -149,7 +181,13 @@
         "fork_rake": 60,
         "fork_length_a2c": 422,
         "stem_length": 120,
-        "seatpost_length": 400
+        "seatpost_length": 400,
+        "dimensions": {
+          "length": 2159
+        },
+        "total_weight": 27.2,
+        "rider_height_min": 1651,
+        "rider_height_max": 1905
       }
     }
   ],

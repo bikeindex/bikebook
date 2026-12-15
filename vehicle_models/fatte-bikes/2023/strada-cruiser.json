@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/fatte-bikes/2023/strada-cruiser",
   "manufacturer": "FattE-Bikes",
   "model": "Strada Cruiser",
@@ -174,17 +174,18 @@
       "rated_power": 750,
       "operating_modes": [
         {
+          "mode": "assist",
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/us/class-3"
+          ]
+        },
+        {
           "mode": "throttle",
           "availability": "stock",
           "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/us/class-2"
-          ]
-        },
-        {
-          "mode": "assist",
-          "e_vehicle_classifications": [
-            "evc/us/class-3"
           ]
         }
       ]

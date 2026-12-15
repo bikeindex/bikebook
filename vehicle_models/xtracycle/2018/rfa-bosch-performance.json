@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/xtracycle/2018/rfa-bosch-performance",
   "manufacturer": "Xtracycle",
   "model_group": "RFA",
@@ -14,8 +14,143 @@
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2018/rfa-bosch-performance.jpg",
   "first_year": 2018,
-  "final_year": 2018,
+  "final_year": 2020,
   "years": {
+    "2020": {
+      "original_msrp": 449700,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Vista Blue (Glossy)",
+          "colors": [
+            "blue"
+          ],
+          "variants": [
+            {
+              "sku": "3RF9604SP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9604SP4"
+            },
+            {
+              "sku": "3RF9604SP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3RF9604MP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9604MP4"
+            },
+            {
+              "sku": "3RF9604MP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3RF9604LP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9604LP4"
+            },
+            {
+              "sku": "3RF9604LP1",
+              "original_msrp": 594700
+            }
+          ]
+        },
+        {
+          "name": "Midnight Black (Glossy)",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "3RF9600LP4"
+            },
+            {
+              "sku": "3RF9600MP4"
+            },
+            {
+              "sku": "3RF9600SP4"
+            },
+            {
+              "sku": "3RF9600LP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9600MP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9600SP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9600LP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3RF9600MP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3RF9600SP1",
+              "original_msrp": 594700
+            }
+          ]
+        },
+        {
+          "name": "Sunrise Yellow (Glossy)",
+          "colors": [
+            "yellow"
+          ],
+          "variants": [
+            {
+              "sku": "3RF9603LP4"
+            },
+            {
+              "sku": "3RF9603MP4"
+            },
+            {
+              "sku": "3RF9603SP4"
+            },
+            {
+              "sku": "3RF9603LP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9603MP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9603SP5",
+              "original_msrp": 484700
+            },
+            {
+              "sku": "3RF9603LP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3RF9603MP1",
+              "original_msrp": 594700
+            },
+            {
+              "sku": "3RF9603SP1",
+              "original_msrp": 594700
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2020-16/20200406051913/https://www.xtracycle.com/product/rfa/",
+      "url_live": false
+    },
+    "2019": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-43/20191023235731/https://www.xtracycle.com/rfa-sport/",
+      "url_live": false
+    },
     "2018": {
       "colorways": [
         {
@@ -59,7 +194,7 @@
         "rear"
       ],
       "tire_width": 64,
-      "axle": "bolt_on",
+      "axle": "quick_release",
       "axle_diameter": 10,
       "axle_spacing": 168
     }
@@ -93,20 +228,27 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/performance-line-bdu250p",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance",
+      "model": "BDU250P",
       "model_group": "Performance Line",
       "kind": "mid-drive",
       "certifications": [
         "UL 2849"
       ],
+      "water_rating": "IP54",
       "battery": {
         "capacity": 400,
+        "capacity_options": [
+          500,
+          800,
+          1000
+        ],
         "chemistry": "li-ion"
       },
       "rated_power": 250,
-      "peak_power": 600,
+      "max_torque": 63,
       "operating_modes": [
         {
           "mode": "assist",
@@ -214,7 +356,7 @@
     {
       "type": "ebike-battery",
       "manufacturer": "Bosch",
-      "description": "Bosch 400wH (single), 500wH (single), 800wH (dual 400wH), 1000wH (dual 500wH)"
+      "description": "Bosch 400wH (single) or 500wH (single) or 800wH (dual 400wH) or 1000wH (dual 500wH)"
     },
     {
       "type": "ebike-charger",
@@ -225,11 +367,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Bosch",
       "description": "Bosch Purion or Kiox"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance (Class 1 – 20mph max)"
     },
     {
       "type": "fork",

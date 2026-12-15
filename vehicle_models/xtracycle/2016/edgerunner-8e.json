@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/xtracycle/2016/edgerunner-8e",
   "manufacturer": "Xtracycle",
   "model_group": "EdgeRunner",
@@ -13,9 +13,30 @@
   "primary_activity": "cargo",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/xtracycle/2016/edgerunner-8e.png",
+  "description": "SPACE IS THE NEW FRONTIER\nNot outer space, silly. Cargo space on your bike. You will be amazed how far a bike can take you. Together we can take care of this blue-green planet we call home. Our future can be bright like the sun. Ditch the pump and charge up hills solar-powered.\nThe 8e is designed to be safe, durable, and grow with you for a lifetime. The bike’s small 20” rear wheel makes loading children or cargo easy, and the low center of gravity helps make the bike stable, even riding with your kids. Longer than most other bikes, the ride feels steady, no matter what you’re carrying. Every EdgeRunner is made out of chromoly steel, which is reliable, strong, and lightweight. The comfortable 8e features a low step-over height and an upright riding position. The 8-speed Shimano drivetrain coupled with the potent Bosch Performance Line mid-drive motor will help you quickly and efficiently ride up any hill. Disc brakes stop you in any weather on the way down, and wide tires absorb road shock. EdgeRunner WheelSkirts and a heavy-duty double-legged KickBack kickstand come standard as well. This comes with mounts for the versatile, strong and useful PorterRack, a front tray that attaches to the frame and offer front cargo carrying capacity without sacrificing stability. Add the custom Xtracycle PorterPack and you've increased your front rack carrying capacity by ~29 liters. The integrated Supernova E3 V6S headlight and E3 rear light will ensure you're never caught on a late night ride without lights again (sold separately).\nPOWERED BY THE ULTIMATE MID DRIVE MOTOR\nThe Bosch electric bike drive system is the European market leader working with 50 leading European bike brands. With the Bosch's longtime reputation for quality and service, it's no wonder they own 25% of market share in Europe. The Bosch-powered Xtracycle Edgerunner 8E will take you to new heights.\nThe maintenance-free 250 watt Bosch electric direct drive motor puts out 63Nm of torque and gives you 50% - 275% more power when you need it most. This means that you’ll be able to bike up hills much faster than an elite racer, even carrying heavy loads. The mid-drive motor is incredibly efficient and powerful, so you’ll use much less energy under the same conditions than with any other type of motor. And the Bosch lithium ion battery gives you a range of 20-60 miles. It charges on and off your Xtracycle in 3 ½ hours and to 50% in 1 ½ hours. The Bosch Intuvia console allows you to select the level of electric assist and shows your remaining range, speed, and distance traveled.\nEQUIPPED WITH ALL NEW LT2 ACCESSORIES\nA full range of Xtracycle LongTail 2 accessories will allow you to adapt the bike as your needs change. Have a child under the age of four? Yepp Easy Fit Maxi kids seats with Xtracycle LT2 Yepp Adapters are the solution. Have a child over the age of four? Add a family pack to your bike, which provides hand and footrests for your passengers. MagicCarpets pad the deck so that your passengers sit comfortably. Order two to cover your deck. Add custom Xtracycle fenders, that will keep you from getting sprayed when riding through puddles. Want to carry lots and lots of cargo? Consider getting a SideCar, which folds down, so that you can carry even more. The optional PorterRack, an exceptionally useful front tray that attaches into the bike’s frame for great stability even when loaded. PorterPack is the ideal way to capitalize on your new PorterRack real estate.\nSIZING",
   "first_year": 2016,
-  "final_year": 2016,
+  "final_year": 2017,
   "years": {
+    "2017": {
+      "original_msrp": 499900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ]
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-34/20170818142456/http://www.xtracycle.com/bosch-electric-edgerunner-8e/",
+      "url_live": false
+    },
     "2016": {
       "colorways": [
         {
@@ -39,6 +60,14 @@
   "frame": {
     "material": "steel",
     "material_detail": "4130 Chromoly Steel",
+    "mounts": [
+      {
+        "type": "fender"
+      },
+      {
+        "type": "rack"
+      }
+    ],
     "cable_routing": "external",
     "seatpost_diameter": 31.6,
     "seatpost_clamp_diameter": 34.9
@@ -104,15 +133,17 @@
       ],
       "battery": {
         "capacity": 400,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "charging_time": 210
       },
       "rated_power": 250,
-      "peak_power": 600,
+      "max_torque": 63,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 32,
+          "range_claimed": 97,
           "e_vehicle_classifications": [
             "evc/us/class-1"
           ]
@@ -120,9 +151,15 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 181
+    }
+  ],
   "sizes": [
     {
-      "name": "Small / Medium",
+      "name": "S/M",
       "geometry": {
         "top_tube_effective": 599.5,
         "seat_tube_ctc": 420,
@@ -134,11 +171,14 @@
         "fork_rake": 60,
         "fork_length_a2c": 422,
         "stem_length": 60,
-        "seatpost_length": 350
+        "seatpost_length": 350,
+        "total_weight": 27.7,
+        "rider_height_min": 1524,
+        "rider_height_max": 1651
       }
     },
     {
-      "name": "Medium / Large",
+      "name": "M/L",
       "geometry": {
         "top_tube_effective": 616,
         "seat_tube_ctc": 482.6,
@@ -150,7 +190,10 @@
         "fork_rake": 60,
         "fork_length_a2c": 422,
         "stem_length": 90,
-        "seatpost_length": 400
+        "seatpost_length": 400,
+        "total_weight": 27.8,
+        "rider_height_min": 1651,
+        "rider_height_max": 1905
       }
     }
   ],
