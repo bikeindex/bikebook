@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/otso/2025/hoot-ti-md-sram-gx-transmission-demo",
   "manufacturer": "Otso",
   "model_group": "Hoot",
@@ -19,9 +19,11 @@
       "original_msrp_currency": "USD",
       "colorways": [
         {
+          "stock_photo": "https://bikebook.bikeindex.org/otso/2025/hoot-ti-md-sram-gx-transmission-demo.jpg",
           "variants": [
             {
-              "sku": "HTIMD/M-2402-011"
+              "sku": "HTIMD/M-2402-011",
+              "size": "MD"
             }
           ]
         }
@@ -32,10 +34,144 @@
     "2025": {}
   },
   "frame": {
-    "material": "titanium"
+    "material": "titanium",
+    "seatpost_diameter": 31.6
   },
+  "suspension": {
+    "front": {
+      "travel": 140
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front",
+        "rear"
+      ],
+      "tire_width": 61,
+      "tire_system": "tubeless_ready"
+    }
+  ],
   "drivetrain": [
     "1-front",
     "12-rear"
+  ],
+  "gearing": {
+    "front": [
+      32
+    ]
+  },
+  "groupset": {
+    "manufacturer": "SRAM",
+    "series": "GX",
+    "description": "SRAM GX Transmission 170mm cranks 32T chainring",
+    "electronic": true
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "MD",
+      "geometry": {
+        "fork_rake": 44
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore 6120 4 piston brakes"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "Fox",
+      "description": "Fox Performance Elite 36 grip x2 140mm 44mm offset",
+      "dimensions": {
+        "travel": 140,
+        "offset": 44
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Echo lock-on"
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "ENVE",
+      "description": "Enve M7 Bar 35mm x 800mm, 25mm Rise",
+      "dimensions": {
+        "width": 800,
+        "diameter": 35,
+        "rise": 25
+      }
+    },
+    {
+      "type": "headset",
+      "manufacturer": "Wolf Tooth Components",
+      "description": "Wolf Tooth performance"
+    },
+    {
+      "type": "remote",
+      "type_detail": "Dropper remote",
+      "description": "remote pro lever"
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "WTB",
+      "description": "WTB Silverado 285 Medium Steel Black"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Wolf Tooth Components",
+      "description": "Wolf Tooth Resolve Dropper Post 31.6, 160mm",
+      "dimensions": {
+        "diameter": 31.6
+      }
+    },
+    {
+      "type": "stem",
+      "description": "40mm Race Face Turbine R, 35mm clamp",
+      "dimensions": {
+        "length": 40,
+        "diameter": 35
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Wicked Will Super Ground / 29x2.4",
+      "dimensions": {
+        "width": 60.96,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "tube",
+      "type_detail": "Tubes or Tubeless",
+      "description": "Tubeless Gold Valves"
+    },
+    {
+      "type": "wheel",
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss M1900 alloy 6 bolt"
+    }
   ]
 }
