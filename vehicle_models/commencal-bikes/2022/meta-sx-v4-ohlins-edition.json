@@ -72,7 +72,8 @@
       "tire_width": 61,
       "tire_system": "tubeless_ready",
       "axle_diameter": 15,
-      "axle_spacing": 110
+      "axle_spacing": 110,
+      "tire_width_max": 65
     },
     {
       "bsd": 584,
@@ -96,7 +97,6 @@
         "front"
       ],
       "configured": false,
-      "tire_width": 61,
       "tire_system": "tubeless_ready",
       "axle_diameter": 15,
       "axle_spacing": 110,
@@ -771,35 +771,9 @@
           "spring": "coil"
         }
       },
-      "wheels": [
-        {
-          "bsd": 584,
-          "position": [
-            "front"
-          ],
-          "tire_width": 61,
-          "tire_system": "tubeless_ready",
-          "axle_diameter": 15,
-          "axle_spacing": 110,
-          "tire_width_max": 68
-        },
-        {
-          "bsd": 584,
-          "position": [
-            "rear"
-          ],
-          "tire_width": 61,
-          "tire_system": "tubeless_ready",
-          "axle": "thru_axle",
-          "axle_diameter": 12,
-          "axle_spacing": 148,
-          "axle_length": 180,
-          "axle_thread_pitch": 1.75,
-          "axle_standard": "Maxle",
-          "cassette_interface": "micro_spline",
-          "tire_width_max": 68
-        }
-      ],
+      "wheels": {
+        "front 584": false
+      },
       "sizes": {
         "S": {
           "name": "S",

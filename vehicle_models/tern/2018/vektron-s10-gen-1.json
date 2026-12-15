@@ -55,7 +55,10 @@
         "type": "accessory",
         "description": "Luggage Socket"
       }
-    ]
+    ],
+    "bottom_bracket": {
+      "spindle": "BNI"
+    }
   },
   "wheels": [
     {
@@ -93,16 +96,24 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/active-line-bdu310",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Active",
+      "model": "BDU310",
+      "model_group": "Active Line",
       "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 400,
         "voltage": 36,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
+      "peak_power": 290,
+      "max_torque": 40,
       "operating_modes": [
         {
           "mode": "assist",

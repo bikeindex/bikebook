@@ -27,7 +27,10 @@
     }
   },
   "frame": {
-    "material": "steel"
+    "material": "steel",
+    "bottom_bracket": {
+      "spindle": "Shimano E8000"
+    }
   },
   "suspension": {
     "front": {
@@ -65,16 +68,21 @@
   ],
   "motors": [
     {
+      "id": "c/shimano/2016/e8000-du-e8000",
       "drive_wheel": "rear",
       "manufacturer": "Shimano",
-      "model": "Steps E8000 series",
+      "model": "DU-E8000",
+      "model_group": "E8000",
       "kind": "mid-drive",
+      "spindle": "Shimano E8000",
+      "sensor_cadence": true,
       "battery": {
         "capacity": 504,
         "voltage": 36,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
+      "max_torque": 70,
       "operating_modes": [
         {
           "mode": "assist",

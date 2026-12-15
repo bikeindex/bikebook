@@ -97,6 +97,15 @@
     "1-front",
     "7-rear"
   ],
+  "gearing": {
+    "front": [
+      52
+    ],
+    "rear": [
+      11,
+      32
+    ]
+  },
   "groupset": {
     "manufacturer": "Shimano",
     "description": "Shimano 7-speed",
@@ -196,16 +205,24 @@
       "description": "4-piston hydraulic, 203mm (front + rear), motor-cutoff levers"
     },
     {
+      "type": "chainrings",
+      "description": "52T chainring"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano 7-speed 11-32T"
+    },
+    {
       "type": "ebike-battery",
       "description": "52V 35Ah dual (1,820Wh)"
     },
     {
       "type": "ebike-charger",
       "description": "Two 52V 3A"
-    },
-    {
-      "type": "ebike-displayremote",
-      "description": "CANBUS controller, removable twist throttle"
     },
     {
       "type": "ebike-displayremote",
@@ -275,6 +292,10 @@
       "description": "Torque or cadence selectable"
     },
     {
+      "type": "throttle",
+      "description": "CANBUS controller, removable twist throttle"
+    },
+    {
       "type": "tire",
       "position": [
         "front",
@@ -290,12 +311,6 @@
       "type": "unknown",
       "type_detail": "Modes",
       "description": "Eco / Trail / Boost, walk mode"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Drivetrain",
-      "manufacturer": "Shimano",
-      "description": "Shimano 7-speed (11-32T, 52T chainring)"
     },
     {
       "type": "unknown",
