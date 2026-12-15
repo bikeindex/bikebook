@@ -24,6 +24,9 @@
     "material": "aluminum",
     "material_detail": "6061-T6 Aluminum",
     "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "BNI"
+    },
     "seatpost_diameter": 27.2
   },
   "wheels": [
@@ -61,14 +64,22 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/active-line-bdu310",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Active System",
+      "model": "BDU310",
+      "model_group": "Active Line",
       "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 400
       },
       "rated_power": 250,
+      "peak_power": 290,
+      "max_torque": 40,
       "operating_modes": [
         {
           "mode": "assist",

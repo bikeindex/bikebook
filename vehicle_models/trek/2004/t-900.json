@@ -4,7 +4,7 @@
   "manufacturer": "Trek",
   "model": "T 900",
   "model_configuration": "complete",
-  "type": "bike",
+  "type": "tandem",
   "propulsion": [
     "foot-pedal"
   ],
@@ -130,7 +130,23 @@
     },
     {
       "type": "handlebar",
-      "description": "50mm rise front, 80mm rise rear"
+      "position": [
+        "captain"
+      ],
+      "description": "50mm rise",
+      "dimensions": {
+        "rise": 50
+      }
+    },
+    {
+      "type": "handlebar",
+      "position": [
+        "stoker"
+      ],
+      "description": "80mm rise",
+      "dimensions": {
+        "rise": 80
+      }
     },
     {
       "type": "headset",
@@ -148,8 +164,18 @@
     },
     {
       "type": "seatpost",
+      "position": [
+        "captain"
+      ],
       "manufacturer": "Bontrager",
-      "description": "Bontrager Sport front, suspension rear"
+      "description": "Bontrager Sport"
+    },
+    {
+      "type": "seatpost",
+      "position": [
+        "stoker"
+      ],
+      "description": "suspension"
     },
     {
       "type": "shifter",

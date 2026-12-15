@@ -51,6 +51,9 @@
         "location": "downtube"
       }
     ],
+    "bottom_bracket": {
+      "spindle": "Shimano E8000"
+    },
     "seatpost_diameter": 31.6,
     "derailleur_hanger": "EZ1954"
   },
@@ -105,13 +108,19 @@
   ],
   "motors": [
     {
+      "id": "c/shimano/2016/e8000-du-e8000",
       "drive_wheel": "rear",
       "manufacturer": "Shimano",
-      "model": "Steps 8000",
+      "model": "DU-E8000",
+      "model_group": "E8000",
       "kind": "mid-drive",
+      "spindle": "Shimano E8000",
+      "sensor_cadence": true,
       "battery": {
         "capacity": 500
       },
+      "rated_power": 250,
+      "max_torque": 70,
       "operating_modes": [
         {
           "mode": "assist",
@@ -258,11 +267,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Shimano",
       "description": "Shimano Steps 6000"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Shimano",
-      "description": "Shimano Steps 8000"
     },
     {
       "type": "fork",
