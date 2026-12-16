@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/momentum/2022/pakyak-e-plus",
   "manufacturer": "Momentum",
   "model_group": "Pakyak",
@@ -53,7 +53,38 @@
       "url": "https://www.momentum-biking.com/us/pakyak-eplus-2022",
       "url_live": true
     },
-    "2022": {}
+    "2022": {
+      "original_msrp": 560000,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Traffic Yellow",
+          "colors": [
+            "yellow"
+          ],
+          "variants": [
+            {
+              "sku": "2203200150",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Patina Green",
+          "colors": [
+            "green"
+          ],
+          "variants": [
+            {
+              "sku": "2203200250",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-49/20221128183153/https://www.momentum-biking.com/us/pakyak-eplus",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -168,7 +199,23 @@
         "fork_rake": 35,
         "handlebar_width": 720,
         "stem_length": 45,
-        "crank_length": 170
+        "crank_length": 170,
+        "extra_measurements": {
+          "angle_du_tube_de_direction_degrees": 70,
+          "angle_du_tube_de_selle_degrees": 70,
+          "empattement": 1284,
+          "hauteur_du_boitier_de_p_dalier": 30,
+          "hauteur_du_cadre": 574,
+          "largeur_du_guidon": 720,
+          "longueur_de_la_potence": 45,
+          "longueur_des_bases": 638,
+          "longueur_des_manivelles": 170,
+          "longueur_du_tube_de_direction_head_tube": 205,
+          "longueur_du_tube_de_selle": 420,
+          "longueur_du_tube_sup_rieur_top_tube": 620,
+          "port_e_horizontale_reach": 390,
+          "port_e_verticale_stack": 633
+        }
       }
     }
   ],
@@ -218,10 +265,6 @@
     {
       "type": "ebike-displayremote",
       "description": "RideControl Dash, full color LCD screen, 5 power level plus auto mode"
-    },
-    {
-      "type": "ebike-displayremote",
-      "description": "RideControl Dash, full color LCD screen"
     },
     {
       "type": "ebike-motor",
@@ -329,5 +372,98 @@
         "diameter": 507
       }
     }
-  ]
+  ],
+  "market_variants": {
+    "CA": {
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "description": "Faites les courses, déposez les enfants à l’école, planifiez votre prochaine aventure et apportez tout ce dont vous avez besoin. PakYak E+ est un vélo cargo électrique qui combine une assistance électrique puissante et ...",
+      "final_year": 2023,
+      "years": {
+        "2023": {
+          "original_msrp": 629900,
+          "original_msrp_currency": "CAD",
+          "colorways": [
+            {
+              "name": "Traffic Yellow",
+              "colors": [
+                "yellow"
+              ]
+            },
+            {
+              "name": "Patina Green",
+              "colors": [
+                "green"
+              ]
+            }
+          ],
+          "url": "https://index.commoncrawl.org/CC-MAIN-2023-40/20230922134610/https://www.momentum-biking.com/fr-ca/pakyak-eplus",
+          "url_live": false
+        },
+        "2022": {
+          "original_msrp": 629900,
+          "original_msrp_currency": "CAD",
+          "colorways": {
+            "Traffic Yellow": {
+              "variants": [
+                {
+                  "sku": "2203201150",
+                  "gtin": "4712878695733",
+                  "size": "One Size"
+                }
+              ]
+            },
+            "Patina Green": {
+              "variants": [
+                {
+                  "sku": "2203201250",
+                  "gtin": "4712878695757",
+                  "size": "One Size"
+                }
+              ]
+            }
+          },
+          "url": "https://index.commoncrawl.org/CC-MAIN-2025-18/20250422215357/https://www.momentum-biking.com/fr-ca/pakyak-eplus-2022"
+        },
+        "2026": false
+      },
+      "gearing": {
+        "front": [
+          42
+        ],
+        "rear": [
+          30
+        ]
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "mode": "assist",
+              "availability": "stock",
+              "range_claimed": 97,
+              "e_vehicle_classifications": [
+                "evc/ca/power-assisted-bicycle"
+              ]
+            },
+            "assist stock US": false,
+            "assist stock CA": false
+          }
+        }
+      },
+      "components": {
+        "cogcassettefreewheel rear": {
+          "description": "30T"
+        },
+        "crankset": {
+          "description": "Forged Alloy minimal Q-factor, 42T"
+        },
+        "ebike-motor": {
+          "description": "80Nm torque, 250W Mid Drive Motor, power by YAMAHA, SyncDrive Pro motor"
+        }
+      }
+    }
+  }
 }

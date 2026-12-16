@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/besv/2017/cf1-lena",
   "manufacturer": "BESV",
   "model_group": "CF",
@@ -95,7 +95,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "levels": 3
+          "levels": 3,
+          "e_vehicle_classifications": [
+            "evc/tw/electric-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -228,7 +231,10 @@
           },
           "operating_modes": {
             "assist stock": {
-              "range_claimed": 70
+              "range_claimed": 70,
+              "e_vehicle_classifications": [
+                "evc/jp/electrically-assisted-bicycle"
+              ]
             }
           },
           "drive_wheel": null,
@@ -310,6 +316,17 @@
             }
           },
           "url": "https://besv.com/kr/products/cf1-lena"
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "e_vehicle_classifications": [
+                "evc/kr/electric-bicycle"
+              ]
+            }
+          }
         }
       },
       "components": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/polygon/2021/gili-velo",
   "manufacturer": "Polygon",
   "model_group": "Gili",
@@ -341,7 +341,10 @@
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/id/electric-bicycle"
+          ]
         }
       ]
     }
@@ -840,6 +843,15 @@
       },
       "groupset": {
         "series": "Altus"
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "e_vehicle_classifications": null
+            }
+          }
+        }
       },
       "components": [
         {

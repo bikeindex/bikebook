@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/cannondale/2026/moterra-4-plus",
   "manufacturer": "Cannondale",
   "model_group": "Moterra Neo",
@@ -81,6 +81,20 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "SmartForm C1 Aluminum",
+    "mounts": [
+      {
+        "type": "fender",
+        "position": [
+          "rear"
+        ]
+      },
+      {
+        "type": "rack",
+        "position": [
+          "rear"
+        ]
+      }
+    ],
     "cable_routing": "stealth",
     "bottom_bracket": {
       "spindle": "ISIS"
@@ -456,29 +470,15 @@
           "original_msrp_currency": null
         }
       },
-      "frame": {
-        "mounts": [
-          {
-            "type": "fender",
-            "position": [
-              "rear"
-            ]
-          },
-          {
-            "type": "rack",
-            "position": [
-              "rear"
-            ]
-          }
-        ]
-      },
       "motors": {
         "0": {
           "operating_modes": {
             "assist stock": {
               "max_speed": 25,
               "e_vehicle_classifications": [
-                "evc/eu/epac"
+                "evc/eu/epac",
+                "evc/ch/light-motor-bicycle",
+                "evc/no/bicycle-with-electric-auxiliary-motor"
               ]
             }
           }

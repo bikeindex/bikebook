@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/besv/2018/trs1",
   "manufacturer": "BESV",
   "model_group": "TRS",
@@ -95,7 +95,11 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "levels": 3
+          "max_speed": 25,
+          "levels": 3,
+          "e_vehicle_classifications": [
+            "evc/tw/electric-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -192,7 +196,11 @@
           },
           "operating_modes": {
             "assist stock": {
-              "range_claimed": 140
+              "range_claimed": 140,
+              "e_vehicle_classifications": [
+                "evc/jp/electrically-assisted-bicycle"
+              ],
+              "max_speed": null
             }
           },
           "id": null,

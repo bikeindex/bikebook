@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/scott/2021/roxter-eride-24",
   "manufacturer": "SCOTT",
   "model_group": "Roxter",
@@ -64,6 +64,9 @@
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
     "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "BNI"
+    },
     "headset": "ZS44/28.6 | ZS44/30"
   },
   "suspension": {
@@ -124,23 +127,43 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/active-line-bdu310",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Active",
+      "model": "BDU310",
+      "model_group": "Active Line",
       "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 400
       },
+      "rated_power": 250,
+      "peak_power": 290,
+      "max_torque": 40,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 20,
           "e_vehicle_classifications": [
+            "evc/nz/power-assisted-cycle",
+            "evc/co/electric-bicycle",
+            "evc/br/electric-bicycle",
             "evc/ca/power-assisted-bicycle",
             "evc/gb/electrically-assisted-pedal-cycle",
+            "evc/ar/pedal-assisted-bicycle",
             "evc/au/pedalec",
-            "evc/eu/epac"
+            "evc/cl/electric-cycle",
+            "evc/cn/electric-bicycle",
+            "evc/eu/epac",
+            "evc/in/pedal-assisted-bicycle",
+            "evc/kr/electric-bicycle",
+            "evc/mx/motor-assisted-non-motorized-vehicle",
+            "evc/ru/bicycle",
+            "evc/jp/electrically-assisted-bicycle"
           ]
         }
       ]
@@ -231,11 +254,6 @@
     {
       "type": "ebike-displayremote",
       "description": "Purion Display"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Active 400Wh, 20Km/h"
     },
     {
       "type": "fork",

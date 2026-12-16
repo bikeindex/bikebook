@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/cannondale/2021/trail-neo-1",
   "manufacturer": "Cannondale",
   "model_group": "Trail Neo",
@@ -99,12 +99,16 @@
       }
     ],
     "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "ISIS"
+    },
     "headset": "IS42/28.6 | IS52/40",
     "seatpost_diameter": 31.6
   },
   "suspension": {
     "front": {
-      "travel": 100
+      "travel": 100,
+      "spring": "coil"
     }
   },
   "wheels": [
@@ -529,15 +533,7 @@
               "rear"
             ]
           }
-        ],
-        "bottom_bracket": {
-          "spindle": "ISIS"
-        }
-      },
-      "suspension": {
-        "front": {
-          "spring": "coil"
-        }
+        ]
       },
       "wheels": {
         "front 622": {
@@ -582,7 +578,9 @@
               "max_speed": 25,
               "e_vehicle_classifications": [
                 "evc/eu/epac",
-                "evc/gb/electrically-assisted-pedal-cycle"
+                "evc/ch/light-motor-bicycle",
+                "evc/gb/electrically-assisted-pedal-cycle",
+                "evc/no/bicycle-with-electric-auxiliary-motor"
               ]
             }
           }

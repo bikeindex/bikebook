@@ -1,9 +1,9 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/rivendell-bicycle-works/2025/a-homer-hilsen-frame",
   "manufacturer": "Rivendell Bicycle Works",
   "model": "A. Homer Hilsen Frame",
-  "model_configuration": "frame",
+  "model_configuration": "frame_fork",
   "type": "bike",
   "propulsion": [
     "foot-pedal"
@@ -26,23 +26,23 @@
           "variants": [
             {
               "sku": "f-25hh-475-b",
-              "size": "47.5"
+              "size": "47.5cm"
             },
             {
               "sku": "f-25hh-51-b",
-              "size": "51"
+              "size": "51cm"
             },
             {
               "sku": "f-25hh-545-b",
-              "size": "54.5"
+              "size": "54.5cm"
             },
             {
               "sku": "f-25hh-58-b",
-              "size": "58"
+              "size": "58cm"
             },
             {
               "sku": "f-25hh-615-b",
-              "size": "61.5"
+              "size": "61.5cm"
             }
           ]
         },
@@ -55,19 +55,19 @@
           "variants": [
             {
               "sku": "f-25hh-475-g",
-              "size": "47.5"
+              "size": "47.5cm"
             },
             {
               "sku": "f-25hh-51-g",
-              "size": "51"
+              "size": "51cm"
             },
             {
               "sku": "f-25hh-545-g",
-              "size": "54.5"
+              "size": "54.5cm"
             },
             {
               "sku": "f-25hh-58-g",
-              "size": "58"
+              "size": "58cm"
             }
           ]
         }
@@ -75,7 +75,68 @@
       "url": "https://www.rivbike.com/products/homer",
       "url_live": true
     },
-    "2025": {}
+    "2025": {
+      "original_msrp": 175000,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rivendell-bicycle-works/2025/a-homer-hilsen-frame-blue.jpg",
+          "variants": [
+            {
+              "sku": "f-25hh-475-b",
+              "size": "47.5cm"
+            },
+            {
+              "sku": "f-25hh-51-b",
+              "size": "51cm"
+            },
+            {
+              "sku": "f-25hh-545-b",
+              "size": "54.5cm"
+            },
+            {
+              "sku": "f-25hh-58-b",
+              "size": "58cm"
+            },
+            {
+              "sku": "f-25hh-615-b",
+              "size": "61.5cm"
+            }
+          ]
+        },
+        {
+          "name": "Green",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rivendell-bicycle-works/2025/a-homer-hilsen-frame-green.jpg",
+          "variants": [
+            {
+              "sku": "f-25hh-475-g",
+              "size": "47.5cm"
+            },
+            {
+              "sku": "f-25hh-51-g",
+              "size": "51cm"
+            },
+            {
+              "sku": "f-25hh-545-g",
+              "size": "54.5cm"
+            },
+            {
+              "sku": "f-25hh-58-g",
+              "size": "58cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20250808175417/https://www.rivbike.com/products/homer",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel",
@@ -96,8 +157,8 @@
         "front"
       ],
       "sizes": [
-        "47.5",
-        "51"
+        "47.5cm",
+        "51cm"
       ],
       "tire_width_max": 48
     },
@@ -107,8 +168,8 @@
         "rear"
       ],
       "sizes": [
-        "47.5",
-        "51"
+        "47.5cm",
+        "51cm"
       ],
       "axle_spacing": 135,
       "tire_width_max": 48
@@ -119,9 +180,9 @@
         "front"
       ],
       "sizes": [
-        "54.5",
-        "58",
-        "61.5"
+        "54.5cm",
+        "58cm",
+        "61.5cm"
       ],
       "tire_width_max": 48
     },
@@ -131,9 +192,9 @@
         "rear"
       ],
       "sizes": [
-        "54.5",
-        "58",
-        "61.5"
+        "54.5cm",
+        "58cm",
+        "61.5cm"
       ],
       "axle_spacing": 135,
       "tire_width_max": 48
@@ -156,7 +217,7 @@
   ],
   "sizes": [
     {
-      "name": "47.5",
+      "name": "47.5cm",
       "geometry": {
         "reach": 361,
         "stack": 541,
@@ -174,7 +235,7 @@
       }
     },
     {
-      "name": "51",
+      "name": "51cm",
       "geometry": {
         "reach": 361,
         "stack": 575,
@@ -192,7 +253,7 @@
       }
     },
     {
-      "name": "54.5",
+      "name": "54.5cm",
       "geometry": {
         "reach": 362,
         "stack": 619,
@@ -210,7 +271,7 @@
       }
     },
     {
-      "name": "58",
+      "name": "58cm",
       "geometry": {
         "reach": 383,
         "stack": 661,
@@ -228,7 +289,7 @@
       }
     },
     {
-      "name": "61.5",
+      "name": "61.5cm",
       "geometry": {
         "reach": 405,
         "stack": 671,
@@ -244,6 +305,24 @@
           "top_tube_angle_degrees": 6
         }
       }
+    }
+  ],
+  "components": [
+    {
+      "type": "bottom-bracket",
+      "description": "bottom bracket"
+    },
+    {
+      "type": "fork",
+      "description": "fork"
+    },
+    {
+      "type": "headset",
+      "description": "headset"
+    },
+    {
+      "type": "seatpost",
+      "description": "seat post"
     }
   ]
 }

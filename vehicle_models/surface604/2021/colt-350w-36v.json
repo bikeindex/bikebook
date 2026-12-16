@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/surface604/2021/colt-350w-36v",
   "manufacturer": "Surface604",
   "model_group": "Colt",
@@ -7,25 +7,60 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "description": "The 2021 Colt 350W 36V model. Discontinued — find compatible replacement parts below.",
   "first_year": 2021,
-  "final_year": 2021,
+  "final_year": 2022,
   "years": {
+    "2022": {
+      "original_msrp": 120000,
+      "original_msrp_currency": "USD",
+      "url": "https://web.archive.org/web/20220520113250/https://surface604bikes.com/products/2021-colt-3613",
+      "url_live": false
+    },
     "2021": {
+      "original_msrp": 120000,
+      "original_msrp_currency": "USD",
       "url": "https://www.surface604bikes.com/electric-bikes/colt-36v",
       "url_live": true
     }
   },
+  "frame": {
+    "material": "steel"
+  },
+  "motors": [
+    {
+      "battery": {
+        "voltage": 36
+      },
+      "rated_power": 350,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock"
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "S/M"
     },
     {
       "name": "M/L"
+    }
+  ],
+  "components": [
+    {
+      "type": "ebike-battery",
+      "description": "36V"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "350W"
     }
   ]
 }

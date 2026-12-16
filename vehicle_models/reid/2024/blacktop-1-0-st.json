@@ -5,50 +5,92 @@
   "model_group": "Blacktop",
   "model": "Blacktop 1.0 ST",
   "model_configuration": "complete",
-  "markets": [
-    "US"
-  ],
   "type": "bike",
   "propulsion": [
-    "pedal-assist",
-    "throttle"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
-  "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st-us.png",
-  "description": "The ultimate urban commuter? We know so.\nWant to get to work in effortless style? The Blacktop is for you. The Blacktop 1.0 accommodates your style and transforms your commuting options.\nFor the first time, we are offering a ‘USA Edition’ Blacktop 1.0 and Blacktop 1.0 ST with an upgraded 500W, 48V motor, throttle and a larger 13.4Ah battery.\nWe have packed the Blacktop 1.0 with everything as standard. Mudguards, rack, heavy duty rear stand, ergo grips, and LCD display. You are ready to go as soon as you leave the showroom.\nDesigned for safety as well as function, the Blacktop’s brakes are also Tektro with brake cut off feature to keep you in control at all times.\nDitch the car, ditch the pollution, ditch sitting in traffic, ditch the parking problems…… Choose shorter commutes, choose door to door travel, choose fitness, choose a Blacktop.\nPlease make sure to familiarise yourself with eBike and eScooter safety information before charging or using your new Reid. You can view and download user manuals and safety instructions here.",
+  "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st.png",
+  "description": "The ultimate urban commuter?\nWe know so. Want to get to work in effortless style? The Blacktop is for you.\nThe Blacktop 1.0 step through accommodates your style and transforms your commuting options. With a Bafang hub motor giving assistance and Alivio 9 speed gearing, you’ll arrive on time and ready to do your thing.\nWe have packed the Blacktop 1.0 with everything as standard. Mudguards, rack, heavy duty rear stand, ergo grips, and LCD display. You are ready to go as soon as you leave the showroom.\nDesigned for safety as well as function the Blacktop 1.0 is fitted with hydraulic disc brakes and wide 2.2” semi slick tyres to keep you on the road and under control in all weathers.\nDitch the car, ditch the pollution, ditch sitting in traffic, ditch the parking problems…… Choose shorter commutes, choose door to door travel, choose fitness, choose a Blacktop.\nPlease make sure to familiarise yourself with eBike and eScooter safety information before charging or using your new Reid. You can view and download user manuals and safety instructions here.",
   "first_year": 2024,
   "years": {
     "2026": {
+      "colorways": [
+        {
+          "name": "Iced Mint",
+          "colors": [
+            "teal"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st.png",
+          "variants": [
+            {
+              "sku": "124074942",
+              "gtin": "5060779757975",
+              "size": "S - 42cm"
+            },
+            {
+              "sku": "124074947",
+              "gtin": "5060779757982",
+              "size": "M - 47cm"
+            }
+          ]
+        },
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st-grey.png",
+          "variants": [
+            {
+              "sku": "124072042",
+              "gtin": "5060988621500",
+              "size": "S - 42cm"
+            },
+            {
+              "sku": "124072047",
+              "gtin": "5060988621517",
+              "size": "M - 47cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://reidbikes.com/products/blacktop-1-0-step-through-ebike-iced-mint-copy",
+      "url_live": true
+    },
+    "2024": {
+      "original_msrp": 189999,
+      "original_msrp_currency": "AUD",
       "colorways": [
         {
           "name": "Charcoal",
           "colors": [
             "silver"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st-us.png",
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st-charcoal.jpg",
           "variants": [
             {
-              "sku": "1248272142",
-              "gtin": "5061021794922",
+              "sku": "12407-CHA-S",
+              "gtin": "5060988621500",
               "size": "S - 42cm"
             },
             {
-              "sku": "1248272147",
-              "gtin": "5061021794939",
+              "sku": "12407-CHA-M",
+              "gtin": "5060988621517",
               "size": "M - 47cm"
             }
           ]
         }
       ],
-      "url": "https://reidbikes.com/products/blacktop-10-st-charcoal",
-      "url_live": true
-    },
-    "2024": {}
+      "url": "https://web.archive.org/web/20231128130903/https://www.reidcycles.com.au/products/blacktop-1-step-through-ebike-my24-charcoal",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
+    "top_tube": "step_through",
     "mounts": [
       {
         "type": "fender"
@@ -58,7 +100,7 @@
       }
     ],
     "cable_routing": "internal",
-    "seatpost_diameter": 30.9
+    "seatpost_diameter": 30.4
   },
   "wheels": [
     {
@@ -107,25 +149,21 @@
   ],
   "motors": [
     {
-      "drive_wheel": "front",
+      "drive_wheel": "rear",
+      "manufacturer": "Bafang",
       "kind": "hub-drive",
       "battery": {
-        "capacity": 643,
-        "voltage": 48
+        "capacity": 418
       },
-      "rated_power": 500,
-      "peak_power": 760,
+      "rated_power": 250,
+      "max_torque": 45,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
-        },
-        {
-          "mode": "throttle",
           "availability": "stock",
-          "throttle_type": "Thumb",
+          "range_claimed": 80,
           "e_vehicle_classifications": [
-            "evc/us/class-2"
+            "evc/au/pedalec"
           ]
         }
       ]
@@ -141,9 +179,12 @@
         "seat_angle": 73,
         "head_tube": 160,
         "chainstay": 470,
-        "wheelbase": 1054.1,
+        "wheelbase": 1123,
         "bb_drop": 45,
-        "fork_rake": 45
+        "fork_rake": 45,
+        "fork_length_a2c": 415,
+        "rider_height_min": 1600,
+        "rider_height_max": 1720
       }
     },
     {
@@ -153,11 +194,14 @@
         "seat_tube_ct": 470,
         "head_angle": 70,
         "seat_angle": 73,
-        "head_tube": 160,
+        "head_tube": 195,
         "chainstay": 470,
-        "wheelbase": 1054.1,
+        "wheelbase": 1133,
         "bb_drop": 45,
-        "fork_rake": 45
+        "fork_rake": 45,
+        "fork_length_a2c": 415,
+        "rider_height_min": 1720,
+        "rider_height_max": 1820
       }
     }
   ],
@@ -172,18 +216,16 @@
         "front",
         "rear"
       ],
-      "manufacturer": "Tektro",
-      "description": "Tektro HD-E350 180mm rotors"
+      "description": "Nutt hydro disc"
     },
     {
       "type": "brake-lever",
-      "manufacturer": "Tektro",
-      "description": "Tektro HD-E350 with brake cut off"
+      "description": "Nutt hydro disc"
     },
     {
       "type": "chain",
       "manufacturer": "KMC",
-      "description": "KMC Z9.1"
+      "description": "KMC X9"
     },
     {
       "type": "cogcassettefreewheel",
@@ -191,15 +233,12 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano Cues LG300 9 speed 11-36T"
+      "description": "Shimano 9 Speed Cues"
     },
     {
       "type": "crankset",
       "type_detail": "Chainset",
-      "description": "Prowheel Alloy 170mm 40T",
-      "dimensions": {
-        "length": 170
-      }
+      "description": "Prowheel alloy chainset 40T"
     },
     {
       "type": "derailleur",
@@ -207,41 +246,38 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano Cues RD-U3020 9 speed"
+      "description": "Shimano Cues"
     },
     {
       "type": "ebike-battery",
-      "description": "Integrated 48v 13.4ah 643wh"
+      "description": "11.6Ah cells, with DIB technology and integrated battery management system"
     },
     {
       "type": "ebike-displayremote",
-      "description": "Key Display KD21c LCD handlebar-mounted display"
+      "description": "LCD handlebar-mounted display"
     },
     {
       "type": "ebike-motor",
-      "description": "Jiabo 48V 500W (760W peak power) hub motor"
+      "manufacturer": "Bafang",
+      "description": "Bafang 250W rear hub drive, 45NM torque"
     },
     {
       "type": "fork",
       "manufacturer": "Reid",
-      "description": "Reid alloy/steel"
+      "description": "Reid alloy commuter"
     },
     {
       "type": "gripstape",
       "type_detail": "Grips",
       "manufacturer": "Reid",
-      "description": "Reid lockon ergo"
+      "description": "Reid ergo rubber"
     },
     {
       "type": "handlebar",
       "manufacturer": "Reid",
-      "description": "Reid alloy oversized 700mm 25mm rise 18deg back sweep",
+      "description": "Reid alloy riser bars 680mm",
       "dimensions": {
-        "width": 700,
-        "rise": 25
-      },
-      "angles": {
-        "backsweep": 18
+        "width": 680
       }
     },
     {
@@ -249,45 +285,38 @@
       "position": [
         "front"
       ],
-      "description": "Alloy QR front/ Hub motor rear"
+      "manufacturer": "Reid",
+      "description": "Reid alloy QR/Bafang hub motor"
     },
     {
       "type": "pedals",
-      "manufacturer": "Reid",
-      "description": "Reid alloy platform"
+      "description": "Alloy platform, 9/16″ steel axle"
     },
     {
       "type": "saddle",
       "manufacturer": "Selle Royal",
-      "description": "Selle Royal 4531DEN"
+      "description": "Selle Royal comfort saddle"
     },
     {
       "type": "seatpost",
       "manufacturer": "Reid",
-      "description": "Reid alloy 30.9mm micro adjust",
+      "description": "Reid alloy 30.4mm micro adjust",
       "dimensions": {
-        "diameter": 30.9
+        "diameter": 30.4
       }
     },
     {
       "type": "shifter",
       "manufacturer": "Shimano",
-      "description": "Shimano Cues SL-U4000 9 speed"
+      "description": "Shimano 9 Speed Cues"
     },
     {
       "type": "stem",
       "manufacturer": "Reid",
-      "description": "Reid alloy ahead 70mm 17deg rise",
+      "description": "Reid A head 80mm",
       "dimensions": {
-        "length": 70
-      },
-      "angles": {
-        "angle": 17
+        "length": 80
       }
-    },
-    {
-      "type": "throttle",
-      "description": "Thumb lever 32kph"
     },
     {
       "type": "tire",
@@ -296,7 +325,7 @@
         "rear"
       ],
       "manufacturer": "Kenda",
-      "description": "Kenda K1052 27.5x2.2\"",
+      "description": "Kenda 27.5x2.2\"",
       "dimensions": {
         "width": 55.88,
         "diameter": 584
@@ -308,5 +337,243 @@
       "manufacturer": "Reid",
       "description": "Reid double wall alloy"
     }
-  ]
+  ],
+  "market_variants": {
+    "US": {
+      "markets": [
+        "US"
+      ],
+      "propulsion": [
+        "pedal-assist",
+        "throttle"
+      ],
+      "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st-us.png",
+      "description": "The ultimate urban commuter? We know so.\nWant to get to work in effortless style? The Blacktop is for you. The Blacktop 1.0 accommodates your style and transforms your commuting options.\nFor the first time, we are offering a ‘USA Edition’ Blacktop 1.0 and Blacktop 1.0 ST with an upgraded 500W, 48V motor, throttle and a larger 13.4Ah battery.\nWe have packed the Blacktop 1.0 with everything as standard. Mudguards, rack, heavy duty rear stand, ergo grips, and LCD display. You are ready to go as soon as you leave the showroom.\nDesigned for safety as well as function, the Blacktop’s brakes are also Tektro with brake cut off feature to keep you in control at all times.\nDitch the car, ditch the pollution, ditch sitting in traffic, ditch the parking problems…… Choose shorter commutes, choose door to door travel, choose fitness, choose a Blacktop.\nPlease make sure to familiarise yourself with eBike and eScooter safety information before charging or using your new Reid. You can view and download user manuals and safety instructions here.",
+      "years": {
+        "2026": {
+          "colorways": {
+            "Charcoal": {
+              "name": "Charcoal",
+              "colors": [
+                "silver"
+              ],
+              "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-st-us.png",
+              "variants": [
+                {
+                  "sku": "1248272142",
+                  "gtin": "5061021794922",
+                  "size": "S - 42cm"
+                },
+                {
+                  "sku": "1248272147",
+                  "gtin": "5061021794939",
+                  "size": "M - 47cm"
+                }
+              ]
+            },
+            "Iced Mint": false,
+            "Grey": false
+          },
+          "url": "https://reidbikes.com/products/blacktop-10-st-charcoal"
+        },
+        "2024": {
+          "original_msrp": null,
+          "original_msrp_currency": null,
+          "colorways": null,
+          "url": null,
+          "url_live": null
+        }
+      },
+      "frame": {
+        "seatpost_diameter": 30.9
+      },
+      "motors": {
+        "0": {
+          "drive_wheel": "front",
+          "battery": {
+            "capacity": 643,
+            "voltage": 48
+          },
+          "rated_power": 500,
+          "peak_power": 760,
+          "operating_modes": {
+            "assist stock": {
+              "range_claimed": null,
+              "e_vehicle_classifications": null
+            },
+            "throttle stock": {
+              "mode": "throttle",
+              "availability": "stock",
+              "throttle_type": "Thumb",
+              "e_vehicle_classifications": [
+                "evc/us/class-2"
+              ]
+            }
+          },
+          "manufacturer": null
+        }
+      },
+      "sizes": {
+        "S - 42cm": {
+          "geometry": {
+            "wheelbase": 1054.1
+          }
+        },
+        "M - 47cm": {
+          "geometry": {
+            "head_tube": 160,
+            "wheelbase": 1054.1
+          }
+        }
+      },
+      "components": [
+        {
+          "type": "bottom-bracket",
+          "description": "Sealed bearing"
+        },
+        {
+          "type": "brake",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "manufacturer": "Tektro",
+          "description": "Tektro HD-E350 180mm rotors"
+        },
+        {
+          "type": "brake-lever",
+          "manufacturer": "Tektro",
+          "description": "Tektro HD-E350 with brake cut off"
+        },
+        {
+          "type": "chain",
+          "manufacturer": "KMC",
+          "description": "KMC Z9.1"
+        },
+        {
+          "type": "cogcassettefreewheel",
+          "position": [
+            "rear"
+          ],
+          "manufacturer": "Shimano",
+          "description": "Shimano Cues LG300 9 speed 11-36T"
+        },
+        {
+          "type": "crankset",
+          "type_detail": "Chainset",
+          "description": "Prowheel Alloy 170mm 40T",
+          "dimensions": {
+            "length": 170
+          }
+        },
+        {
+          "type": "derailleur",
+          "position": [
+            "rear"
+          ],
+          "manufacturer": "Shimano",
+          "description": "Shimano Cues RD-U3020 9 speed"
+        },
+        {
+          "type": "ebike-battery",
+          "description": "Integrated 48v 13.4ah 643wh"
+        },
+        {
+          "type": "ebike-displayremote",
+          "description": "Key Display KD21c LCD handlebar-mounted display"
+        },
+        {
+          "type": "ebike-motor",
+          "description": "Jiabo 48V 500W (760W peak power) hub motor"
+        },
+        {
+          "type": "fork",
+          "manufacturer": "Reid",
+          "description": "Reid alloy/steel"
+        },
+        {
+          "type": "gripstape",
+          "type_detail": "Grips",
+          "manufacturer": "Reid",
+          "description": "Reid lockon ergo"
+        },
+        {
+          "type": "handlebar",
+          "manufacturer": "Reid",
+          "description": "Reid alloy oversized 700mm 25mm rise 18deg back sweep",
+          "dimensions": {
+            "width": 700,
+            "rise": 25
+          },
+          "angles": {
+            "backsweep": 18
+          }
+        },
+        {
+          "type": "hub",
+          "position": [
+            "front"
+          ],
+          "description": "Alloy QR front/ Hub motor rear"
+        },
+        {
+          "type": "pedals",
+          "manufacturer": "Reid",
+          "description": "Reid alloy platform"
+        },
+        {
+          "type": "saddle",
+          "manufacturer": "Selle Royal",
+          "description": "Selle Royal 4531DEN"
+        },
+        {
+          "type": "seatpost",
+          "manufacturer": "Reid",
+          "description": "Reid alloy 30.9mm micro adjust",
+          "dimensions": {
+            "diameter": 30.9
+          }
+        },
+        {
+          "type": "shifter",
+          "manufacturer": "Shimano",
+          "description": "Shimano Cues SL-U4000 9 speed"
+        },
+        {
+          "type": "stem",
+          "manufacturer": "Reid",
+          "description": "Reid alloy ahead 70mm 17deg rise",
+          "dimensions": {
+            "length": 70
+          },
+          "angles": {
+            "angle": 17
+          }
+        },
+        {
+          "type": "throttle",
+          "description": "Thumb lever 32kph"
+        },
+        {
+          "type": "tire",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "manufacturer": "Kenda",
+          "description": "Kenda K1052 27.5x2.2\"",
+          "dimensions": {
+            "width": 55.88,
+            "diameter": 584
+          }
+        },
+        {
+          "type": "wheel",
+          "type_detail": "Wheelset",
+          "manufacturer": "Reid",
+          "description": "Reid double wall alloy"
+        }
+      ]
+    }
+  }
 }

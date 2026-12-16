@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/miyata/2026/cruise-i-urban-5080",
   "manufacturer": "Miyata",
   "model_group": "Cruise",
@@ -95,7 +95,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 105
+          "range_claimed": 105,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -257,10 +260,6 @@
       "description": "linked to the headlight"
     },
     {
-      "type": "light",
-      "description": "reflector"
-    },
-    {
       "type": "lock",
       "description": "ring lock, key: shared with battery lock"
     },
@@ -327,6 +326,10 @@
     {
       "type": "tube",
       "description": "Presta valve"
+    },
+    {
+      "type": "unknown",
+      "description": "reflector"
     }
   ]
 }

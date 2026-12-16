@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/scott/2021/sub-active-eride-men",
   "manufacturer": "SCOTT",
   "model_group": "Sub Active",
@@ -67,6 +67,9 @@
         "interface": "racktime_snapit"
       }
     ],
+    "bottom_bracket": {
+      "spindle": "BNI"
+    },
     "headset": "ZS44/28.6 | ZS56/40",
     "seatpost_diameter": 31.6
   },
@@ -115,18 +118,30 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2017/active-line-bdu310",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Active",
+      "model": "BDU310",
+      "model_group": "Active Line",
       "kind": "mid-drive",
+      "spindle": "BNI",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 400
       },
+      "rated_power": 250,
+      "peak_power": 290,
+      "max_torque": 40,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 25
+          "max_speed": 25,
+          "e_vehicle_classifications": [
+            "evc/ch/light-motor-bicycle"
+          ]
         }
       ]
     }

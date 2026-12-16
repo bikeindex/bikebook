@@ -1,12 +1,13 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/momentum/2021/vida",
   "manufacturer": "Momentum",
   "model_group": "Vida",
   "model": "Vida",
   "model_configuration": "complete",
   "markets": [
-    "EU"
+    "US",
+    "RU"
   ],
   "type": "bike",
   "propulsion": [
@@ -14,11 +15,14 @@
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
-  "stock_photo": "https://bikebook.bikeindex.org/momentum/2021/vida-eu.jpg",
-  "description": "Everything you need to tap into the pure and simple joy of riding a bike. With its comfortable rider position, 8-speed gearing and wide, smooth-rolling tires, Vida will get you spinning with a smile on your face. It has disc brakes for smooth stopping power, plus a comfortable saddle and grips.",
+  "stock_photo": "https://bikebook.bikeindex.org/momentum/2021/vida-us.jpg",
+  "description": "Vida Mid-Step Bike is the comfort bike for cities. The urban bike provides a comfortable riding position and smooth braking power for enjoyable rides.",
   "first_year": 2021,
+  "final_year": 2022,
   "years": {
-    "2026": {
+    "2022": {
+      "original_msrp": 71000,
+      "original_msrp_currency": "USD",
       "colorways": [
         {
           "name": "Charcoal",
@@ -33,10 +37,29 @@
           ]
         }
       ],
-      "url": "https://www.momentum-biking.com/hu/vida-2021",
-      "url_live": true
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-05/20220123205400/https://www.momentum-biking.com/us/vida?partnumber=2105011124",
+      "url_live": false
     },
-    "2021": {}
+    "2021": {
+      "original_msrp": 76000,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Charcoal",
+          "colors": [
+            "silver"
+          ]
+        },
+        {
+          "name": "Copper",
+          "colors": [
+            "orange"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-14/20230321011953/https://www.momentum-biking.com/us/vida-2021",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -50,7 +73,8 @@
         "front",
         "rear"
       ],
-      "tire_width": 61
+      "tire_width": 61,
+      "axle": "quick_release"
     }
   ],
   "drivetrain": [
@@ -77,7 +101,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
     }
   ],
   "sizes": [
@@ -97,7 +122,23 @@
         "bb_drop": 65,
         "fork_rake": 50,
         "handlebar_width": 720,
-        "stem_length": 40
+        "stem_length": 40,
+        "extra_measurements": {
+          "angle_du_tube_de_direction_degrees": 69,
+          "angle_du_tube_de_selle_degrees": 67,
+          "diam_tre_des_roues": 708,
+          "empattement": 1083,
+          "hauteur_du_boitier_de_p_dalier": 65,
+          "hauteur_du_cadre": 638,
+          "largeur_du_guidon": 720,
+          "longueur_de_la_potence": 40,
+          "longueur_des_bases": 475,
+          "longueur_du_tube_de_direction_head_tube": 165,
+          "longueur_du_tube_de_selle": 400,
+          "longueur_du_tube_sup_rieur_top_tube": 610,
+          "port_e_horizontale_reach": 338,
+          "port_e_verticale_stack": 640
+        }
       }
     },
     {
@@ -116,8 +157,27 @@
         "bb_drop": 65,
         "fork_rake": 50,
         "handlebar_width": 720,
-        "stem_length": 40
+        "stem_length": 40,
+        "extra_measurements": {
+          "angle_du_tube_de_direction_degrees": 69,
+          "angle_du_tube_de_selle_degrees": 67,
+          "diam_tre_des_roues": 708,
+          "empattement": 1102,
+          "hauteur_du_boitier_de_p_dalier": 65,
+          "hauteur_du_cadre": 722,
+          "largeur_du_guidon": 720,
+          "longueur_de_la_potence": 40,
+          "longueur_des_bases": 475,
+          "longueur_du_tube_de_direction_head_tube": 185,
+          "longueur_du_tube_de_selle": 470,
+          "longueur_du_tube_sup_rieur_top_tube": 630,
+          "port_e_horizontale_reach": 351,
+          "port_e_verticale_stack": 659
+        }
       }
+    },
+    {
+      "name": "Regular"
     },
     {
       "name": "L",
@@ -135,14 +195,30 @@
         "bb_drop": 65,
         "fork_rake": 50,
         "handlebar_width": 720,
-        "stem_length": 60
+        "stem_length": 60,
+        "extra_measurements": {
+          "angle_du_tube_de_direction_degrees": 69,
+          "angle_du_tube_de_selle_degrees": 67,
+          "diam_tre_des_roues": 708,
+          "empattement": 1131,
+          "hauteur_du_boitier_de_p_dalier": 65,
+          "hauteur_du_cadre": 739,
+          "largeur_du_guidon": 720,
+          "longueur_de_la_potence": 60,
+          "longueur_des_bases": 475,
+          "longueur_du_tube_de_direction_head_tube": 210,
+          "longueur_du_tube_de_selle": 550,
+          "longueur_du_tube_sup_rieur_top_tube": 660,
+          "port_e_horizontale_reach": 371,
+          "port_e_verticale_stack": 682
+        }
       }
     }
   ],
   "components": [
     {
       "type": "bottom-bracket",
-      "description": "Sealed Cartridge"
+      "description": "Cartridge"
     },
     {
       "type": "brake",
@@ -150,7 +226,8 @@
         "front",
         "rear"
       ],
-      "description": "Mechanical disc brakeF[160 rotor] R[160 rotor]"
+      "manufacturer": "Tektro",
+      "description": "Tektro mechanical disc, 160mm"
     },
     {
       "type": "brake-lever",
@@ -159,7 +236,7 @@
     {
       "type": "chain",
       "manufacturer": "KMC",
-      "description": "KMC Z83"
+      "description": "KMC Z8.3"
     },
     {
       "type": "cogcassettefreewheel",
@@ -167,11 +244,11 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano CS-HG31 11x34"
+      "description": "Shimano HG31, 8-speed, 11x34"
     },
     {
       "type": "crankset",
-      "description": "Forged alloy, 40 w/chainguard"
+      "description": "Forged alloy, 40t with chainguard"
     },
     {
       "type": "derailleur",
@@ -179,19 +256,23 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano RD-M310"
+      "description": "Shimano Altus"
     },
     {
       "type": "fork",
-      "description": "ALUXX-Grade fork"
+      "description": "ALUXX-Grade Aluminum, disc"
     },
     {
       "type": "handlebar",
-      "description": "Alloy Mid-high raise ergo handlebar"
+      "description": "Alloy, high rise, 31.8"
     },
     {
       "type": "hub",
-      "description": "Alloy 32H"
+      "description": "Alloy, QR, 32h"
+    },
+    {
+      "type": "kickstand",
+      "description": "Kickstand"
     },
     {
       "type": "pedals",
@@ -199,8 +280,7 @@
     },
     {
       "type": "rim",
-      "manufacturer": "Giant",
-      "description": "Giant Double Wall, 6061 Aluminum"
+      "description": "Double-wall aluminum"
     },
     {
       "type": "saddle",
@@ -220,11 +300,11 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano SL-M315"
+      "description": "Shimano M315"
     },
     {
       "type": "spokes",
-      "description": "Stainless 14G"
+      "description": "Stainless"
     },
     {
       "type": "stem",
@@ -239,11 +319,269 @@
         "front",
         "rear"
       ],
-      "description": "27.5x2.4 60 TPI W/O logoAnti-Puncture",
+      "manufacturer": "Kenda",
+      "description": "Kenda, 27.5x2.4, puncture protect",
       "dimensions": {
         "width": 60.96,
         "diameter": 584
       }
     }
-  ]
+  ],
+  "market_variants": {
+    "CA": {
+      "markets": [
+        "CA",
+        "AU",
+        "RU",
+        "US"
+      ],
+      "description": "Vous ce dont vous avez besoin pour plonger dans le plaisir de rouler, tout simplement. Avec son positionnement, sa transmission à 8-vitesses et ses pneus confortables, Vida vous mettra un sourire aux lèvres. Il est équi...",
+      "final_year": 2021,
+      "years": {
+        "2021": {
+          "original_msrp": 79900,
+          "original_msrp_currency": "CAD",
+          "colorways": {
+            "Charcoal": {
+              "variants": [
+                {
+                  "sku": "2105011124",
+                  "size": "S"
+                },
+                {
+                  "sku": "2105011125",
+                  "size": "M"
+                },
+                {
+                  "sku": "2105011126",
+                  "size": "L"
+                }
+              ]
+            },
+            "Copper": {
+              "variants": [
+                {
+                  "sku": "2105011224",
+                  "size": "S"
+                },
+                {
+                  "sku": "2105011225",
+                  "size": "M"
+                },
+                {
+                  "sku": "2105011226",
+                  "size": "L"
+                }
+              ]
+            }
+          },
+          "url": "https://index.commoncrawl.org/CC-MAIN-2021-49/20211202150211/https://www.momentum-biking.com/ca/vida?partnumber=2105011124"
+        },
+        "2022": false
+      },
+      "drivetrain": [
+        "1-front"
+      ],
+      "sizes": {
+        "Regular": false
+      },
+      "components": {
+        "bottom-bracket": {
+          "description": "Sealed Cartridge"
+        },
+        "brake front+rear": {
+          "description": "Mechanical disc brakeF[160 rotor] R[160 rotor]",
+          "manufacturer": null
+        },
+        "chain": {
+          "description": "KMC Z83"
+        },
+        "cogcassettefreewheel rear": {
+          "description": "Shimano CS-HG31 11x34"
+        },
+        "crankset": {
+          "description": "Forged alloy, 40 w/chainguard"
+        },
+        "derailleur rear": {
+          "description": "Shimano RD-M310"
+        },
+        "fork": {
+          "description": "ALUXX-Grade fork"
+        },
+        "handlebar": {
+          "description": "Alloy Mid-high raise ergo handlebar"
+        },
+        "hub": {
+          "description": "Alloy 32H"
+        },
+        "rim": {
+          "manufacturer": "Giant",
+          "description": "Giant Double Wall, 6061 Aluminum"
+        },
+        "shifter rear": {
+          "description": "Shimano SL-M315"
+        },
+        "spokes": {
+          "description": "Stainless 14G"
+        },
+        "tire front+rear": {
+          "description": "27.5x2.4 60 TPI W/O logoAnti-Puncture",
+          "manufacturer": null
+        },
+        "kickstand": false
+      }
+    },
+    "EU": {
+      "markets": [
+        "EU"
+      ],
+      "description": "Everything you need to tap into the pure and simple joy of riding a bike. With its comfortable rider position, 8-speed gearing and wide, smooth-rolling tires, Vida will get you spinning with a smile on your face. It has disc brakes for smooth stopping power, plus a comfortable saddle and grips.",
+      "years": {
+        "2026": {
+          "colorways": [
+            {
+              "name": "Charcoal",
+              "colors": [
+                "silver"
+              ]
+            },
+            {
+              "name": "Copper",
+              "colors": [
+                "orange"
+              ]
+            }
+          ],
+          "url": "https://www.momentum-biking.com/hu/vida-2021",
+          "url_live": true
+        },
+        "2021": {
+          "original_msrp": null,
+          "original_msrp_currency": null,
+          "colorways": null,
+          "url": null,
+          "url_live": null
+        },
+        "2022": false
+      },
+      "sizes": {
+        "Regular": false
+      },
+      "components": {
+        "bottom-bracket": {
+          "description": "Sealed Cartridge"
+        },
+        "brake front+rear": {
+          "description": "Mechanical disc brakeF[160 rotor] R[160 rotor]",
+          "manufacturer": null
+        },
+        "chain": {
+          "description": "KMC Z83"
+        },
+        "cogcassettefreewheel rear": {
+          "description": "Shimano CS-HG31 11x34"
+        },
+        "crankset": {
+          "description": "Forged alloy, 40 w/chainguard"
+        },
+        "derailleur rear": {
+          "description": "Shimano RD-M310"
+        },
+        "fork": {
+          "description": "ALUXX-Grade fork"
+        },
+        "handlebar": {
+          "description": "Alloy Mid-high raise ergo handlebar"
+        },
+        "hub": {
+          "description": "Alloy 32H"
+        },
+        "rim": {
+          "manufacturer": "Giant",
+          "description": "Giant Double Wall, 6061 Aluminum"
+        },
+        "shifter rear": {
+          "description": "Shimano SL-M315"
+        },
+        "spokes": {
+          "description": "Stainless 14G"
+        },
+        "tire front+rear": {
+          "description": "27.5x2.4 60 TPI W/O logoAnti-Puncture",
+          "manufacturer": null
+        },
+        "kickstand": false
+      },
+      "final_year": null
+    },
+    "RU": {
+      "markets": [
+        "RU",
+        "AU",
+        "CA",
+        "US"
+      ],
+      "description": "Городской велосипед Vida на официальном сайте. Доступны модели размера M и L. Купить велосипед Vida",
+      "final_year": 2021,
+      "years": {
+        "2021": {
+          "url": "https://index.commoncrawl.org/CC-MAIN-2022-33/20220813211355/https://www.momentum-biking.com/ru/vida-2021",
+          "original_msrp": null,
+          "original_msrp_currency": null
+        },
+        "2022": false
+      },
+      "drivetrain": [
+        "1-front"
+      ],
+      "sizes": {
+        "Regular": false
+      },
+      "components": {
+        "bottom-bracket": {
+          "description": "Sealed Cartridge"
+        },
+        "brake front+rear": {
+          "description": "Mechanical disc brakeF[160 rotor] R[160 rotor]",
+          "manufacturer": null
+        },
+        "chain": {
+          "description": "KMC Z83"
+        },
+        "cogcassettefreewheel rear": {
+          "description": "Shimano CS-HG31 11x34"
+        },
+        "crankset": {
+          "description": "Forged alloy, 40 w/chainguard"
+        },
+        "derailleur rear": {
+          "description": "Shimano RD-M310"
+        },
+        "fork": {
+          "description": "ALUXX-Grade fork"
+        },
+        "handlebar": {
+          "description": "Alloy Mid-high raise ergo handlebar"
+        },
+        "hub": {
+          "description": "Alloy 32H"
+        },
+        "rim": {
+          "manufacturer": "Giant",
+          "description": "Giant Double Wall, 6061 Aluminum"
+        },
+        "shifter rear": {
+          "description": "Shimano SL-M315"
+        },
+        "spokes": {
+          "description": "Stainless 14G"
+        },
+        "tire front+rear": {
+          "description": "27.5x2.4 60 TPI W/O logoAnti-Puncture",
+          "manufacturer": null
+        },
+        "kickstand": false
+      }
+    }
+  }
 }

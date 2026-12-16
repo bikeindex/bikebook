@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/panasonic/2026/hurryer",
   "manufacturer": "Panasonic",
   "model": "Hurryer",
@@ -105,7 +105,10 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 24,
-          "range_claimed": 45
+          "range_claimed": 45,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -173,11 +176,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Reflectors",
-      "description": "seat stay, battery light, front and rear wheels, pedals"
-    },
-    {
-      "type": "light",
       "type_detail": "Headlight",
       "position": [
         "front"
@@ -206,6 +204,11 @@
         "width": 48.26,
         "diameter": 559
       }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Reflectors",
+      "description": "seat stay, battery light, front and rear wheels, pedals"
     }
   ]
 }

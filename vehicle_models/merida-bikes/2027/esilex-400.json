@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/merida-bikes/2027/esilex-400",
   "manufacturer": "Merida Bikes",
   "model_group": "eSILEX",
@@ -50,7 +50,7 @@
       "tire_system": "tubeless_ready",
       "axle_diameter": 12,
       "axle_spacing": 100,
-      "tire_width_max": 45
+      "tire_width_max": 47
     },
     {
       "bsd": 622,
@@ -94,6 +94,7 @@
   "motors": [
     {
       "id": "c/mahle/2024/x30",
+      "drive_wheel": "rear",
       "manufacturer": "Mahle",
       "model": "X30",
       "kind": "hub-drive",
@@ -107,7 +108,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 25
+          "max_speed": 25,
+          "e_vehicle_classifications": [
+            "evc/tw/electric-assisted-bicycle"
+          ]
         }
       ]
     }

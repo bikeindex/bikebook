@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/tern/2022/quick-haul-d8-gen-1",
   "manufacturer": "Tern",
   "model_group": "Quick Haul",
@@ -163,14 +163,30 @@
           "availability": "stock",
           "max_speed": 25,
           "e_vehicle_classifications": [
+            "evc/ch/light-motor-bicycle",
             "evc/eu/epac",
-            "evc/gb/electrically-assisted-pedal-cycle"
+            "evc/gb/electrically-assisted-pedal-cycle",
+            "evc/no/bicycle-with-electric-auxiliary-motor",
+            "evc/tw/electric-assisted-bicycle"
           ],
           "markets": [
             "CH",
             "EU",
             "GB",
-            "NO"
+            "NO",
+            "TW"
+          ]
+        },
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 24,
+          "range_claimed": 105,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ],
+          "markets": [
+            "JP"
           ]
         }
       ]

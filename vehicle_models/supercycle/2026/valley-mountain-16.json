@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/supercycle/2026/valley-mountain-16",
   "manufacturer": "Supercycle",
   "model_group": "Valley",
@@ -40,7 +40,8 @@
   },
   "frame": {
     "material": "steel",
-    "material_detail": "Hi-Tensile Steel"
+    "material_detail": "Hi-Tensile Steel",
+    "top_tube": "sloping"
   },
   "suspension": {
     "front": {}
@@ -59,6 +60,13 @@
     "1-rear"
   ],
   "brakes": [
+    {
+      "type": "linear-pull",
+      "position": [
+        "front"
+      ],
+      "caliper_mount": "Brake Bosses"
+    },
     {
       "type": "coaster-brake",
       "position": [
@@ -99,10 +107,6 @@
       "description": "Front suspension fork to tackle uneven terrain"
     },
     {
-      "type": "light",
-      "description": "Reflectors"
-    },
-    {
       "type": "tire",
       "position": [
         "front",
@@ -112,7 +116,7 @@
     },
     {
       "type": "unknown",
-      "description": "Easy-mount sloping frame, makes it easy to get on and off"
+      "description": "Reflectors"
     },
     {
       "type": "unknown",

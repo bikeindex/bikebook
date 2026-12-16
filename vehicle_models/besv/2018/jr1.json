@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/besv/2018/jr1",
   "manufacturer": "BESV",
   "model_group": "JR",
@@ -82,7 +82,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "levels": 3
+          "levels": 3,
+          "e_vehicle_classifications": [
+            "evc/tw/electric-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -215,7 +218,10 @@
           "operating_modes": {
             "assist stock": {
               "range_claimed": 115,
-              "levels": 2
+              "levels": 2,
+              "e_vehicle_classifications": [
+                "evc/jp/electrically-assisted-bicycle"
+              ]
             }
           },
           "drive_wheel": null,
@@ -292,6 +298,15 @@
       "years": {
         "2026": {
           "url": "https://besv.com/ph/products/jr1"
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "e_vehicle_classifications": null
+            }
+          }
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/eg-bikes/2015/zurich-350ix",
   "manufacturer": "EG Bikes",
   "model_group": "Zurich",
@@ -15,9 +15,37 @@
   "stock_photo": "https://bikebook.bikeindex.org/eg-bikes/2015/zurich-350ix.png",
   "description": "700C Hybrid Electric Bicycle",
   "first_year": 2015,
-  "final_year": 2015,
+  "final_year": 2019,
   "years": {
-    "2015": {
+    "2019": {
+      "original_msrp": 149900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Matte Super Black",
+          "colors": [
+            "black"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20190219032318/http://www.egbike.com:80/EGUSA/index_files/Page313.htm",
+      "url_live": false
+    },
+    "2018": {
+      "original_msrp": 149900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Matte Super Black",
+          "colors": [
+            "black"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20180625130612/http://egbike.com:80/EGUSA/index_files/Page313.htm",
+      "url_live": false
+    },
+    "2017": {
       "original_msrp": 169900,
       "original_msrp_currency": "USD",
       "colorways": [
@@ -25,8 +53,49 @@
           "name": "Matte Super Black",
           "colors": [
             "black"
+          ]
+        },
+        {
+          "name": "Polished Aluminum Silver",
+          "colors": [
+            "silver"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20170621180440/http://www.egbike.com:80/EGUSA/index_files/Page313.htm",
+      "url_live": false
+    },
+    "2016": {
+      "original_msrp": 169900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Polished Aluminum Silver",
+          "colors": [
+            "silver"
+          ]
+        },
+        {
+          "name": "Matte Super Black",
+          "colors": [
+            "black"
           ],
           "stock_photo": "https://bikebook.bikeindex.org/eg-bikes/2015/zurich-350ix.png"
+        }
+      ],
+      "url": "http://www.egbike.com/EGUSA/PDF/EGBikeEBikeCatalogBrochures_091115.pdf",
+      "url_live": true
+    },
+    "2015": {
+      "original_msrp": 179900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Matte Super Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/eg-bikes/2015/zurich-350ix-2015-matte-super-black.png"
         },
         {
           "name": "Polished Aluminum Silver",
@@ -83,7 +152,11 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 80
+          "max_speed": 32,
+          "range_claimed": 80,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
         },
         {
           "mode": "throttle",
@@ -107,116 +180,20 @@
   "components": [
     {
       "type": "bashguardchain-guide",
-      "description": "ABS Chainguard that fully encloses the drive train"
-    },
-    {
-      "type": "brake",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "AL Alloy Front and Rear Promax V-Brakes"
-    },
-    {
-      "type": "brake-lever",
-      "manufacturer": "Tektro",
-      "description": "Tektro AL Alloy Electric Bike Brake Levers"
-    },
-    {
-      "type": "chain",
-      "description": "SS KMC Chains"
+      "description": "Total Encased Drive-train Chainguard"
     },
     {
       "type": "ebike-battery",
-      "description": "Lockable and Removable 36V 12AH Li-Ion Battery"
+      "description": "36V 12AH Li-Ion Battery"
     },
     {
       "type": "ebike-motor",
-      "description": "36V 350W Brushless Electric Motor with gears"
-    },
-    {
-      "type": "ebike-motor",
-      "position": [
-        "front"
-      ],
-      "description": "AL Alloy Front Motor Hub"
-    },
-    {
-      "type": "fender",
-      "description": "ABS Fenders"
-    },
-    {
-      "type": "fork",
-      "position": [
-        "front"
-      ],
-      "description": "Hi-ten Steel front EBike Fork"
-    },
-    {
-      "type": "handlebar",
-      "description": "AL Alloy Hybrid Bike Handle Bar"
+      "description": "36V 350W Brushless Geared Electric Motor"
     },
     {
       "type": "hub",
-      "position": [
-        "rear"
-      ],
       "manufacturer": "Shimano",
-      "description": "7 Speed Shimano Nexus Rear Hub with internal shifting Derailleur"
-    },
-    {
-      "type": "kickstand",
-      "description": "AL Alloy Mid Kick Stand"
-    },
-    {
-      "type": "light",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "High Performance Front and Rear LED Lamps"
-    },
-    {
-      "type": "pedals",
-      "description": "AL Alloy Pedals"
-    },
-    {
-      "type": "rack",
-      "position": [
-        "rear"
-      ],
-      "description": "Lightweight and Sturdy AL alloy Rear Rack"
-    },
-    {
-      "type": "rim",
-      "description": "AL Alloy double walled Rims"
-    },
-    {
-      "type": "saddle",
-      "manufacturer": "Velo",
-      "description": "Premium Velo low profile Hybrid Bike Saddle"
-    },
-    {
-      "type": "seatpost",
-      "description": "AL Alloy Seat Post"
-    },
-    {
-      "type": "shift-cable",
-      "manufacturer": "Shimano",
-      "description": "Shimano Derailleur cables"
-    },
-    {
-      "type": "shifter",
-      "manufacturer": "MicroShift",
-      "description": "Microshift Index Shifters"
-    },
-    {
-      "type": "spokes",
-      "description": "SS Spokes"
-    },
-    {
-      "type": "throttle",
-      "description": "Thumb Lever Throttle for Ultimate Speed Control and Comfort"
+      "description": "7 Speed Shimano Nexus internal hub Derailleur"
     },
     {
       "type": "tire",
@@ -225,7 +202,7 @@
         "rear"
       ],
       "manufacturer": "CST",
-      "description": "CST 700x38c All Season Front and Rear Kevlar Tires with reflector trim",
+      "description": "CST 700 x 38c All Season Kevlar Tires with reflector trim",
       "dimensions": {
         "width": 38,
         "diameter": 622

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/miyata/2022/ex-cross-e22",
   "manufacturer": "Miyata",
   "model_group": "EX-Cross e",
@@ -135,7 +135,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 72
+          "range_claimed": 72,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -288,10 +291,6 @@
       "description": "linked to the headlight"
     },
     {
-      "type": "light",
-      "description": "reflector"
-    },
-    {
       "type": "lock",
       "description": "ring lock, key: shared with battery lock"
     },
@@ -358,6 +357,10 @@
     {
       "type": "tube",
       "description": "Dunlop valve"
+    },
+    {
+      "type": "unknown",
+      "description": "reflector"
     }
   ]
 }

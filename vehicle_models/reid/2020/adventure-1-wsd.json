@@ -1,7 +1,8 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/reid/2020/adventure-1-wsd",
   "manufacturer": "Reid",
+  "model_group": "Adventure",
   "model": "Adventure 1 WSD",
   "model_configuration": "complete",
   "type": "bike",
@@ -124,6 +125,7 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 25,
+          "range_claimed": 125,
           "e_vehicle_classifications": [
             "evc/au/pedalec"
           ]
@@ -164,11 +166,6 @@
     }
   ],
   "components": [
-    {
-      "type": "bottom-bracket",
-      "manufacturer": "Shimano",
-      "description": "Shimano E5000 drivesystem"
-    },
     {
       "type": "brake",
       "position": [
@@ -218,6 +215,11 @@
       "type": "ebike-charger",
       "manufacturer": "Shimano",
       "description": "Shimano E6000 charger"
+    },
+    {
+      "type": "ebike-motor",
+      "manufacturer": "Shimano",
+      "description": "Shimano E5000 drivesystem"
     },
     {
       "type": "ebike-motor",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/panasonic/2026/xealt-sjf",
   "manufacturer": "Panasonic",
   "model_group": "XEALT",
@@ -128,7 +128,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 45
+          "range_claimed": 45,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -303,10 +306,6 @@
       "description": "sport LED beam lamp (with front reflector)"
     },
     {
-      "type": "light",
-      "description": "reflector"
-    },
-    {
       "type": "lock",
       "description": "1 key 2-lock cable lock (dimple key)"
     },
@@ -370,6 +369,10 @@
         "width": 48.26,
         "diameter": 507
       }
+    },
+    {
+      "type": "unknown",
+      "description": "reflector"
     }
   ]
 }

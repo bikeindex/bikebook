@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/panasonic/2026/gyutto-annys-dx",
   "manufacturer": "Panasonic",
   "model_group": "Gyutto",
@@ -118,7 +118,10 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 24,
-          "range_claimed": 50
+          "range_claimed": 50,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -207,11 +210,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Reflectors",
-      "description": "battery light / rear fender / front and rear wheels / pedals"
-    },
-    {
-      "type": "light",
       "type_detail": "Headlight",
       "position": [
         "front"
@@ -240,6 +238,11 @@
         "width": 53.98,
         "diameter": 406
       }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Reflectors",
+      "description": "battery light / rear fender / front and rear wheels / pedals"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/hotebike/2019/a6ah26-500w",
   "manufacturer": "Hotebike",
   "model_group": "A6AH26",
@@ -91,11 +91,17 @@
           "availability": "stock",
           "max_speed": 35,
           "range_claimed": 89,
-          "levels": 5
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/cn/electric-light-motorcycle"
+          ]
         },
         {
           "mode": "throttle",
-          "availability": "stock"
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/cn/electric-light-motorcycle"
+          ]
         }
       ]
     }
@@ -496,7 +502,15 @@
           "operating_modes": {
             "assist stock": {
               "range_claimed": 100,
-              "levels": 6
+              "levels": 6,
+              "e_vehicle_classifications": [
+                "evc/ru/moped"
+              ]
+            },
+            "throttle stock": {
+              "e_vehicle_classifications": [
+                "evc/ru/moped"
+              ]
             }
           }
         }

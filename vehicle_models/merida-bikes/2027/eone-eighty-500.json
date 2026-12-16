@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/merida-bikes/2027/eone-eighty-500",
   "manufacturer": "Merida Bikes",
   "model_group": "eONE-EIGHTY",
@@ -56,7 +56,8 @@
       "tire_width": 64,
       "tire_system": "tubeless_ready",
       "axle_diameter": 15,
-      "axle_spacing": 100
+      "axle_spacing": 100,
+      "tire_width_max": 66
     },
     {
       "bsd": 584,
@@ -67,17 +68,6 @@
       "tire_system": "tubeless_ready",
       "axle_diameter": 12,
       "axle_spacing": 148,
-      "tire_width_max": 66
-    },
-    {
-      "bsd": 584,
-      "position": [
-        "front"
-      ],
-      "configured": false,
-      "tire_system": "tubeless_ready",
-      "axle_diameter": 15,
-      "axle_spacing": 100,
       "tire_width_max": 66
     }
   ],
@@ -132,7 +122,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 25
+          "max_speed": 25,
+          "e_vehicle_classifications": [
+            "evc/tw/electric-assisted-bicycle"
+          ]
         }
       ]
     }
