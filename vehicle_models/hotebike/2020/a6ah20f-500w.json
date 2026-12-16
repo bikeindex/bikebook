@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/hotebike/2020/a6ah20f-500w",
   "manufacturer": "Hotebike",
   "model_group": "A6AH20F",
@@ -88,13 +88,16 @@
           "max_speed": 35,
           "range_claimed": 80,
           "e_vehicle_classifications": [
-            "evc/us/class-3"
+            "evc/off-highway-motorcycle"
           ]
         },
         {
           "mode": "throttle",
           "availability": "stock",
-          "throttle_type": "Thumb"
+          "throttle_type": "Thumb",
+          "e_vehicle_classifications": [
+            "evc/off-highway-motorcycle"
+          ]
         }
       ]
     }
@@ -431,7 +434,14 @@
         "0": {
           "operating_modes": {
             "assist stock": {
-              "e_vehicle_classifications": null
+              "e_vehicle_classifications": [
+                "evc/ru/moped"
+              ]
+            },
+            "throttle stock": {
+              "e_vehicle_classifications": [
+                "evc/ru/moped"
+              ]
             }
           }
         }

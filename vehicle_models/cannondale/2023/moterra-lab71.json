@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/cannondale/2023/moterra-lab71",
   "manufacturer": "Cannondale",
   "model_group": "Moterra Neo",
@@ -51,6 +51,9 @@
   "frame": {
     "material": "composite",
     "cable_routing": "internal",
+    "bottom_bracket": {
+      "spindle": "ISIS"
+    },
     "seatpost_diameter": 31.6,
     "derailleur_hanger": "SRAM UDH"
   },
@@ -126,14 +129,23 @@
   ],
   "motors": [
     {
+      "id": "c/bosch/2022/performance-line-cx-race-limited-edition-bdu376y",
       "drive_wheel": "rear",
       "manufacturer": "Bosch",
-      "model": "Performance Line CX Race",
+      "model": "BDU376Y",
+      "model_group": "Performance Line CX Race Limited Edition",
       "kind": "mid-drive",
+      "spindle": "ISIS",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 750,
         "chemistry": "li-ion"
       },
+      "rated_power": 250,
+      "peak_power": 600,
+      "max_torque": 85,
       "operating_modes": [
         {
           "mode": "assist",
@@ -236,11 +248,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Bosch",
       "description": "Bosch Kiox 300 w/ LED remote"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Performance Line CX Race"
     },
     {
       "type": "fork",

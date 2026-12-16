@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/cannondale/2025/moterra-sl-2",
   "manufacturer": "Cannondale",
   "model_group": "Moterra SL",
@@ -201,6 +201,21 @@
           "e_vehicle_classifications": [
             "evc/us/class-1",
             "evc/ca/power-assisted-bicycle"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 25,
+          "e_vehicle_classifications": [
+            "evc/mx/motor-assisted-non-motorized-vehicle"
+          ],
+          "markets": [
+            "MX"
           ]
         }
       ]
@@ -565,12 +580,18 @@
         "0": {
           "operating_modes": {
             "assist stock": {
+              "mode": "assist",
+              "availability": "stock",
               "max_speed": 25,
               "e_vehicle_classifications": [
                 "evc/eu/epac",
-                "evc/au/pedalec"
+                "evc/au/pedalec",
+                "evc/ch/light-motor-bicycle",
+                "evc/no/bicycle-with-electric-auxiliary-motor"
               ]
-            }
+            },
+            "assist stock US+CA": false,
+            "assist stock MX": false
           }
         }
       }

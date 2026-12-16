@@ -69,7 +69,57 @@
       "url": "https://reidbikes.com/products/blacktop-10-grey",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 189999,
+      "original_msrp_currency": "AUD",
+      "colorways": [
+        {
+          "name": "Iced Mint",
+          "colors": [
+            "teal"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-iced-mint.png",
+          "variants": [
+            {
+              "sku": "124064942",
+              "gtin": "5060779757951",
+              "size": "S - 42cm"
+            },
+            {
+              "sku": "124064947",
+              "gtin": "5060779757944",
+              "size": "M"
+            }
+          ]
+        },
+        {
+          "name": "Charcoal",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-charcoal.jpg",
+          "variants": [
+            {
+              "sku": "124063-CHA-S",
+              "gtin": "5060988621470",
+              "size": "S - 42cm"
+            },
+            {
+              "sku": "124063-CHA-M",
+              "gtin": "5060988621487",
+              "size": "M"
+            },
+            {
+              "sku": "124063-CHA-L",
+              "gtin": "5060988621494",
+              "size": "L - 52cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20240417123231/https://www.reidcycles.com.au/products/blacktop-1-0-my24-slate-blue",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -135,12 +185,16 @@
       "drive_wheel": "rear",
       "manufacturer": "Bafang",
       "kind": "hub-drive",
+      "battery": {
+        "capacity": 418
+      },
       "rated_power": 250,
       "max_torque": 45,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 80,
           "e_vehicle_classifications": [
             "evc/au/pedalec"
           ]
@@ -160,7 +214,8 @@
         "chainstay": 470,
         "wheelbase": 1054.1,
         "bb_drop": 45,
-        "fork_rake": 45
+        "fork_rake": 45,
+        "fork_length_a2c": 415
       }
     },
     {
@@ -174,7 +229,8 @@
         "chainstay": 470,
         "wheelbase": 1054.1,
         "bb_drop": 45,
-        "fork_rake": 45
+        "fork_rake": 45,
+        "fork_length_a2c": 415
       }
     },
     {
@@ -202,8 +258,12 @@
         "chainstay": 470,
         "wheelbase": 1054.1,
         "bb_drop": 45,
-        "fork_rake": 45
+        "fork_rake": 45,
+        "fork_length_a2c": 415
       }
+    },
+    {
+      "name": "M"
     }
   ],
   "components": [
@@ -381,6 +441,34 @@
             "Slate Blue": false
           },
           "url": "https://reidbikes.com/products/blacktop-10-charcoal"
+        },
+        "2024": {
+          "colorways": {
+            "Charcoal": {
+              "stock_photo": "https://bikebook.bikeindex.org/reid/2024/blacktop-1-0-us.png",
+              "variants": [
+                {
+                  "sku": "1248262142",
+                  "gtin": "5061021794892",
+                  "size": "S - 42cm"
+                },
+                {
+                  "sku": "1248262146",
+                  "gtin": "5061021794908",
+                  "size": "M - 46cm"
+                },
+                {
+                  "sku": "1248262152",
+                  "gtin": "5061021794915",
+                  "size": "L - 52cm"
+                }
+              ]
+            },
+            "Iced Mint": false
+          },
+          "url": "https://web.archive.org/web/20240519041324/https://reidbikes.com/products/blacktop-10-charcoal",
+          "original_msrp": null,
+          "original_msrp_currency": null
         }
       },
       "frame": {
@@ -397,6 +485,7 @@
           "peak_power": 760,
           "operating_modes": {
             "assist stock": {
+              "range_claimed": null,
               "e_vehicle_classifications": null
             },
             "throttle stock": {
@@ -408,12 +497,12 @@
               ]
             }
           },
-          "manufacturer": null,
-          "max_torque": null
+          "manufacturer": null
         }
       },
       "sizes": {
-        "M - 47cm": false
+        "M - 47cm": false,
+        "M": false
       },
       "components": [
         {

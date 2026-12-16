@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/hotebike/2019/a6ah26-750w-13ah",
   "manufacturer": "Hotebike",
   "model_group": "A6AH26",
@@ -89,12 +89,18 @@
           "availability": "stock",
           "max_speed": 45,
           "range_claimed": 60,
-          "levels": 5
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/cn/electric-light-motorcycle"
+          ]
         },
         {
           "mode": "throttle",
           "availability": "stock",
-          "throttle_type": "Thumb"
+          "throttle_type": "Thumb",
+          "e_vehicle_classifications": [
+            "evc/cn/electric-light-motorcycle"
+          ]
         }
       ]
     }
@@ -413,7 +419,15 @@
         "0": {
           "operating_modes": {
             "assist stock": {
-              "range_claimed": 100
+              "range_claimed": 100,
+              "e_vehicle_classifications": [
+                "evc/ru/moped"
+              ]
+            },
+            "throttle stock": {
+              "e_vehicle_classifications": [
+                "evc/ru/moped"
+              ]
             }
           }
         }
@@ -531,10 +545,13 @@
               "max_speed": 40,
               "range_claimed": 89,
               "e_vehicle_classifications": [
-                "evc/us/class-3"
+                "evc/off-highway-motorcycle"
               ]
             },
             "throttle stock": {
+              "e_vehicle_classifications": [
+                "evc/off-highway-motorcycle"
+              ],
               "throttle_type": null
             }
           }

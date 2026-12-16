@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/momentum/2027/vida-e-plus-ex",
   "manufacturer": "Momentum",
   "model_group": "VIDA",
@@ -10,7 +10,8 @@
   ],
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -174,6 +175,14 @@
           "e_vehicle_classifications": [
             "evc/us/class-3"
           ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "upgrade",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
         }
       ]
     }
@@ -207,7 +216,23 @@
         "trail": 98.8,
         "handlebar_width": 720,
         "stem_length": 60,
-        "crank_length": 165
+        "crank_length": 165,
+        "extra_measurements": {
+          "angle_du_tube_de_direction_degrees": 66,
+          "angle_du_tube_de_selle_degrees": 67,
+          "empattement": 1141,
+          "hauteur_du_boitier_de_p_dalier": 45,
+          "hauteur_du_cadre": 420,
+          "largeur_du_guidon": 720,
+          "longueur_de_la_potence": 60,
+          "longueur_des_bases": 480,
+          "longueur_des_manivelles": 165,
+          "longueur_du_tube_de_direction_head_tube": 195,
+          "longueur_du_tube_de_selle": 380,
+          "longueur_du_tube_sup_rieur_top_tube": 625,
+          "port_e_horizontale_reach": 348,
+          "port_e_verticale_stack": 649
+        }
       }
     },
     {
@@ -228,7 +253,23 @@
         "trail": 95.4,
         "handlebar_width": 720,
         "stem_length": 80,
-        "crank_length": 165
+        "crank_length": 165,
+        "extra_measurements": {
+          "angle_du_tube_de_direction_degrees": 67,
+          "angle_du_tube_de_selle_degrees": 67,
+          "empattement": 1149,
+          "hauteur_du_boitier_de_p_dalier": 45,
+          "hauteur_du_cadre": 420,
+          "largeur_du_guidon": 720,
+          "longueur_de_la_potence": 80,
+          "longueur_des_bases": 480,
+          "longueur_des_manivelles": 165,
+          "longueur_du_tube_de_direction_head_tube": 210,
+          "longueur_du_tube_de_selle": 450,
+          "longueur_du_tube_sup_rieur_top_tube": 640,
+          "port_e_horizontale_reach": 356,
+          "port_e_verticale_stack": 666
+        }
       }
     }
   ],
@@ -413,10 +454,6 @@
       "markets": [
         "CA"
       ],
-      "propulsion": [
-        "pedal-assist",
-        "throttle"
-      ],
       "stock_photo": "https://bikebook.bikeindex.org/momentum/2027/vida-e-plus-ex-ca.png",
       "years": {
         "2027": {
@@ -494,7 +531,8 @@
               "e_vehicle_classifications": [
                 "evc/ca/power-assisted-bicycle"
               ]
-            }
+            },
+            "throttle upgrade": false
           }
         }
       },

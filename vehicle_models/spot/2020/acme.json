@@ -1,7 +1,8 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/spot/2020/acme",
   "manufacturer": "Spot",
+  "model_group": "Acme",
   "model": "Acme",
   "model_configuration": "complete",
   "type": "bike",
@@ -88,7 +89,82 @@
       "url": "https://spotbikes.com/products/acme-bike",
       "url_live": true
     },
-    "2020": {}
+    "2020": {
+      "original_msrp": 199900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Shelby Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/spot/2020/acme.png",
+          "variants": [
+            {
+              "sku": "AC2050SB",
+              "gtin": "00817782014336",
+              "size": "50cm"
+            },
+            {
+              "sku": "AC2052SB",
+              "gtin": "00817782014329",
+              "size": "52cm"
+            },
+            {
+              "sku": "AC2055SB",
+              "gtin": "00817782014312",
+              "size": "55cm"
+            },
+            {
+              "sku": "AC2057SB",
+              "gtin": "00817782014305",
+              "size": "57cm"
+            },
+            {
+              "sku": "AC2060SB",
+              "gtin": "00817782014299",
+              "size": "60cm"
+            }
+          ]
+        },
+        {
+          "name": "Helicopter Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/spot/2020/acme-helicopter-black.png",
+          "variants": [
+            {
+              "sku": "AC2050BK",
+              "gtin": "00817782014398",
+              "size": "50cm"
+            },
+            {
+              "sku": "AC2052BK",
+              "gtin": "00817782014381",
+              "size": "52cm"
+            },
+            {
+              "sku": "AC2055BK",
+              "gtin": "00817782014374",
+              "size": "55cm"
+            },
+            {
+              "sku": "AC2057BK",
+              "gtin": "00817782014367",
+              "size": "57cm"
+            },
+            {
+              "sku": "AC2060BK",
+              "gtin": "00817782014350",
+              "size": "60cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20200720213346/https://spotbikes.com/products/acme-bike",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -111,6 +187,7 @@
   "groupset": {
     "manufacturer": "Shimano",
     "series": "Alfine",
+    "description": "Shimano Alfine",
     "electronic": false
   },
   "brakes": [
@@ -139,7 +216,9 @@
         "standover": 727,
         "bb_drop": 68,
         "bb_height": 275,
-        "crank_length": 170
+        "crank_length": 170,
+        "rider_height_min": 1626,
+        "rider_height_max": 1727
       }
     },
     {
@@ -158,7 +237,9 @@
         "standover": 751,
         "bb_drop": 68,
         "bb_height": 275,
-        "crank_length": 170
+        "crank_length": 170,
+        "rider_height_min": 1702,
+        "rider_height_max": 1778
       }
     },
     {
@@ -177,7 +258,9 @@
         "standover": 790,
         "bb_drop": 68,
         "bb_height": 275,
-        "crank_length": 170
+        "crank_length": 170,
+        "rider_height_min": 1753,
+        "rider_height_max": 1829
       }
     },
     {
@@ -196,7 +279,9 @@
         "standover": 811,
         "bb_drop": 68,
         "bb_height": 275,
-        "crank_length": 175
+        "crank_length": 175,
+        "rider_height_min": 1803,
+        "rider_height_max": 1880
       }
     },
     {
@@ -215,7 +300,9 @@
         "standover": 838,
         "bb_drop": 68,
         "bb_height": 275,
-        "crank_length": 175
+        "crank_length": 175,
+        "rider_height_min": 1854,
+        "rider_height_max": 1956
       }
     },
     {
@@ -268,6 +355,12 @@
       "type": "fork",
       "manufacturer": "Spot",
       "description": "Spot carbon disc tapered carbon steerer 1 1/8–1 1/2in"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "manufacturer": "Spot",
+      "description": "Spot performance fit dual-density rubber black"
     },
     {
       "type": "handlebar",
@@ -327,22 +420,11 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Drivetrain",
-      "manufacturer": "Shimano",
-      "description": "Shimano Alfine"
-    },
-    {
-      "type": "unknown",
       "description": "409% range"
     },
     {
       "type": "unknown",
       "description": "Centerlock"
-    },
-    {
-      "type": "unknown",
-      "manufacturer": "Spot",
-      "description": "Spot performance fit dual-density rubber black"
     },
     {
       "type": "wheel",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/surface604/2018/shred",
   "manufacturer": "Surface604",
   "model_group": "Shred",
@@ -7,17 +7,320 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
+  "stock_photo": "https://bikebook.bikeindex.org/surface604/2018/shred.png",
   "description": "The 2018–2019 Shred. Discontinued — find compatible replacement parts below.",
   "first_year": 2018,
-  "final_year": 2018,
+  "final_year": 2019,
   "years": {
+    "2019": {
+      "original_msrp": 189900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20190518201538/https://surface604bikes.com/products/shred-electric-bike",
+      "url_live": false
+    },
     "2018": {
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/surface604/2018/shred.png"
+        }
+      ],
       "url": "https://www.surface604bikes.com/electric-bikes/shred-2018-2019",
       "url_live": true
     }
-  }
+  },
+  "frame": {
+    "material": "aluminum",
+    "material_detail": "6061 Aluminum",
+    "cable_routing": "internal",
+    "bottom_bracket": {
+      "width": 73
+    },
+    "seatpost_diameter": 27.2
+  },
+  "suspension": {
+    "front": {
+      "travel": 120
+    }
+  },
+  "wheels": [
+    {
+      "bsd": 584,
+      "position": [
+        "front"
+      ],
+      "tire_width": 71,
+      "axle": "quick_release",
+      "axle_diameter": 9
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 71,
+      "axle": "quick_release"
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "9-rear"
+  ],
+  "gearing": {
+    "front": [
+      38
+    ],
+    "rear": [
+      11,
+      36
+    ]
+  },
+  "groupset": {
+    "manufacturer": "SRAM",
+    "series": "X5",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "rear"
+      ],
+      "rotor_diameter": 180,
+      "caliper_mount": "Disc Post Mount"
+    }
+  ],
+  "motors": [
+    {
+      "manufacturer": "Bafang",
+      "kind": "hub-drive",
+      "sensor_torque": "bottom_bracket_spindle",
+      "battery": {
+        "capacity": 499,
+        "voltage": 48,
+        "chemistry": "li-ion",
+        "cells": "Samsung 18650",
+        "charging_time": 360
+      },
+      "rated_power": 500,
+      "peak_power": 750,
+      "max_torque": 65,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 45,
+          "range_claimed": 50,
+          "e_vehicle_classifications": [
+            "evc/us/class-3"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 32,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 130
+    }
+  ],
+  "sizes": [
+    {
+      "name": "Small-Medium",
+      "geometry": {
+        "top_tube_effective": 593,
+        "seat_tube_ct": 444.5,
+        "head_angle": 70,
+        "seat_angle": 73,
+        "head_tube": 145,
+        "chainstay": 455,
+        "wheelbase": 1107,
+        "standover": 730,
+        "total_weight": 24.9
+      }
+    },
+    {
+      "name": "Medium-Large",
+      "geometry": {
+        "top_tube_effective": 620,
+        "seat_tube_ct": 482.6,
+        "head_angle": 70,
+        "seat_angle": 73,
+        "head_tube": 145,
+        "chainstay": 455,
+        "wheelbase": 1134,
+        "standover": 760
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "bottom-bracket",
+      "manufacturer": "Bafang",
+      "description": "Bafang Torque sensor, 73mm"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro Dorado hydraulic disc, 180mm rotor with motor inhibitors"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 9-speed"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM 11-36T"
+    },
+    {
+      "type": "crankset",
+      "description": "Samox 38T front sprocket, 170mm crank arms",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "derailleur",
+      "manufacturer": "SRAM",
+      "description": "SRAM X5 9-speed"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "Included: 48V 10.4Ah / 499Wh Samsung lithium-ion 18650 cells; Upgrade option: 48V 14Ah / 672Wh Samsung lithium-ion 18650 cells"
+    },
+    {
+      "type": "ebike-displayremote",
+      "description": "Large fixed, backlit LCD display"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "eMTB specific 500W (peaks at 750W) Bafang geared hub motor"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "SR Suntour",
+      "description": "SR Suntour XCM 120mm, 9mm QR axle",
+      "dimensions": {
+        "travel": 120
+      }
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Full length 145mm, black colour, with locking rings",
+      "dimensions": {
+        "length": 145
+      }
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "Promax",
+      "description": "Promax aluminum, 700mm wide, 6° sweep,; 31.8mm clamp diameter",
+      "dimensions": {
+        "width": 700,
+        "diameter": 31.8
+      },
+      "angles": {
+        "backsweep": 6
+      }
+    },
+    {
+      "type": "headset",
+      "description": "Samox tapered with sealed bearings 1 1/8″- 1 1/2″"
+    },
+    {
+      "type": "hub",
+      "description": "1-piece forged CNC with 2 sealed bearings, Cro-Mo axle and Alloy QR"
+    },
+    {
+      "type": "kickstand",
+      "description": "Heavy duty aluminum"
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo platform, with die casting body"
+    },
+    {
+      "type": "rim",
+      "description": "Aluminum Alloy Double Wall Rim, 27.5″x13Gx36H",
+      "dimensions": {
+        "diameter": 584
+      }
+    },
+    {
+      "type": "sensor",
+      "description": "Torque sensing pedal assist with a throttle"
+    },
+    {
+      "type": "shifter",
+      "manufacturer": "SRAM",
+      "description": "SRAM X5 trigger shift"
+    },
+    {
+      "type": "stem",
+      "description": "Ergotech 6 adjustable"
+    },
+    {
+      "type": "throttle",
+      "description": "Thumb push activated throttle"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "27.5″ x 2.8″ CST Patrol",
+      "dimensions": {
+        "width": 71.12,
+        "diameter": 584
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Controller",
+      "description": "12 Mos 48V 500W 25A"
+    }
+  ]
 }

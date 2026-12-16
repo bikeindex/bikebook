@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/reid/2020/etrail-1",
   "manufacturer": "Reid",
   "model_group": "eTrail",
@@ -14,16 +14,55 @@
   "stock_photo": "https://bikebook.bikeindex.org/reid/2020/etrail-1.png",
   "description": "Our eTrail 1 pairs the latest eBike technology to a performance 27.5 MTB at an affordable price point, with a fully integrated downtube battery and powerful rear-drive motor.\nThe handlebar-mounted LCD information display on the eTrail 1shows usual information such as battery level, speed, trip distance (up to 60km) and more. This eTrail 1 1.0 also allows you to choose your assistance level, with 5 levels to choose from. With Shimano gearing, a confidence-inspiring Suntour XCM suspension fork and Tektro disc brakes, the eTrail 1 eBike is a great value eMTB to have fun out on the trails.",
   "first_year": 2020,
-  "final_year": 2020,
+  "final_year": 2021,
   "years": {
+    "2021": {
+      "original_msrp": 179999,
+      "original_msrp_currency": "AUD",
+      "colorways": [
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2020/etrail-1.png",
+          "variants": [
+            {
+              "sku": "BE10007REI-GRY-S",
+              "gtin": "6666666060167",
+              "size": "S - 42cm"
+            },
+            {
+              "sku": "BE10007REI-GRY-M",
+              "gtin": "6666666060181",
+              "size": "M - 47cm"
+            },
+            {
+              "sku": "BE10007REI-GRY-L",
+              "gtin": "6666666060204",
+              "size": "L - 52cm"
+            },
+            {
+              "sku": "BE10007REI-GRY-XL",
+              "gtin": "6666666060228",
+              "size": "XL"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20210618024732/https://www.reidcycles.com.au/products/e-trail-1-0-grey-ebike",
+      "url_live": false
+    },
     "2020": {
+      "original_msrp": 169999,
+      "original_msrp_currency": "AUD",
       "colorways": [
         {
           "name": "Black",
           "colors": [
             "black"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/reid/2020/etrail-1.png",
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2020/etrail-1-black.png",
           "variants": [
             {
               "sku": "1200612043",
@@ -41,6 +80,33 @@
               "size": "L - 52cm"
             }
           ]
+        },
+        {
+          "name": "Charcoal",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2020/etrail-1-charcoal.png",
+          "variants": [
+            {
+              "sku": "BE10005REI-CHA-S",
+              "size": "S - 42cm"
+            },
+            {
+              "sku": "BE10005REI-CHA-M",
+              "gtin": "6666666047977",
+              "size": "M - 47cm"
+            },
+            {
+              "sku": "BE10005REI-CHA-L",
+              "gtin": "6666666047991",
+              "size": "L - 52cm"
+            },
+            {
+              "sku": "BE10005REI-CHA-XL",
+              "size": "XL"
+            }
+          ]
         }
       ],
       "url": "https://reidbikes.com/products/e-trail-1-0-ebike-black",
@@ -49,6 +115,7 @@
   },
   "frame": {
     "material": "aluminum",
+    "material_detail": "6061 Aluminum",
     "cable_routing": "internal",
     "seatpost_diameter": 27.2
   },
@@ -108,16 +175,30 @@
       "drive_wheel": "rear",
       "manufacturer": "Bafang",
       "kind": "hub-drive",
+      "battery": {
+        "capacity": 374,
+        "voltage": 36,
+        "chemistry": "li-ion",
+        "cells": "Panasonic"
+      },
       "rated_power": 250,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 25,
+          "range_claimed": 60,
           "e_vehicle_classifications": [
             "evc/au/pedalec"
           ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 100
     }
   ],
   "sizes": [
@@ -134,7 +215,8 @@
         "front_center": 665,
         "bb_drop": 45,
         "fork_rake": 44,
-        "fork_length_a2c": 475
+        "fork_length_a2c": 475,
+        "crank_length": 170
       }
     },
     {
@@ -149,7 +231,9 @@
         "front_center": 685,
         "bb_drop": 45,
         "fork_rake": 44,
-        "fork_length_a2c": 475
+        "fork_length_a2c": 475,
+        "crank_length": 170,
+        "total_weight": 21.62
       }
     },
     {
@@ -165,7 +249,14 @@
         "front_center": 704,
         "bb_drop": 45,
         "fork_rake": 44,
-        "fork_length_a2c": 475
+        "fork_length_a2c": 475,
+        "crank_length": 175
+      }
+    },
+    {
+      "name": "XL",
+      "geometry": {
+        "crank_length": 175
       }
     }
   ],

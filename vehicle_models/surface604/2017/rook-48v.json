@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/surface604/2017/rook-48v",
   "manufacturer": "Surface604",
   "model_group": "Rook",
@@ -7,7 +7,7 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -17,8 +17,261 @@
   "final_year": 2017,
   "years": {
     "2017": {
+      "original_msrp": 189900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "variants": [
+            {
+              "sku": "S604ROMLG",
+              "size": "M/L – 19.0” Frame"
+            },
+            {
+              "sku": "S604ROSMG",
+              "size": "S/M – 17.5” Frame"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "S604ROMLW",
+              "size": "M/L – 19.0” Frame"
+            },
+            {
+              "sku": "S604ROSMW",
+              "size": "S/M – 17.5” Frame"
+            }
+          ]
+        }
+      ],
       "url": "https://www.surface604bikes.com/electric-bikes/rook-2017",
       "url_live": true
     }
-  }
+  },
+  "frame": {
+    "material": "aluminum",
+    "material_detail": "6061 Aluminum",
+    "top_tube": "step_through",
+    "mounts": [
+      {
+        "type": "fender"
+      },
+      {
+        "type": "rack"
+      }
+    ],
+    "seatpost_diameter": 30.4
+  },
+  "suspension": {
+    "front": {}
+  },
+  "wheels": [
+    {
+      "bsd": 559,
+      "position": [
+        "front",
+        "rear"
+      ],
+      "tire_width": 53
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "10-rear"
+  ],
+  "gearing": {
+    "rear": [
+      11,
+      36
+    ]
+  },
+  "groupset": {
+    "manufacturer": "SRAM",
+    "series": "X5",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "rotor_diameter": 160,
+      "caliper_mount": "Disc Post Mount"
+    }
+  ],
+  "motors": [
+    {
+      "kind": "hub-drive",
+      "sensor_torque": "bottom_bracket_spindle",
+      "battery": {
+        "capacity": 500,
+        "voltage": 48,
+        "chemistry": "li-ion",
+        "charging_time": 300
+      },
+      "rated_power": 500,
+      "peak_power": 750,
+      "max_torque": 65,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 80,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ]
+        }
+      ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 130
+    }
+  ],
+  "sizes": [
+    {
+      "name": "S/M – 17.5” Frame",
+      "geometry": {
+        "total_weight": 25
+      }
+    },
+    {
+      "name": "M/L – 19.0” Frame"
+    }
+  ],
+  "components": [
+    {
+      "type": "bashguardchain-guide",
+      "description": "Chain guard"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro Auriga hydraulic disc, post mount, 160mm rotor"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM PowerGlide™ 1070, 11-36T"
+    },
+    {
+      "type": "derailleur",
+      "manufacturer": "SRAM",
+      "description": "SRAM X5 10-speed"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "48V 10.4Ah / 500Wh Samsung lithium-ion"
+    },
+    {
+      "type": "ebike-displayremote",
+      "description": "Fixed, backlit LCD display"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "500w+ (peaks at 750w)"
+    },
+    {
+      "type": "ebike-motor",
+      "manufacturer": "Bafang",
+      "description": "Bafang rear-mounted geared drive hub"
+    },
+    {
+      "type": "fender",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "fenders (front and rear)"
+    },
+    {
+      "type": "fork",
+      "manufacturer": "SR Suntour",
+      "description": "SR Suntour XCT"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Ergonomic rubber"
+    },
+    {
+      "type": "handlebar",
+      "description": "620mm, 15% backsweep, 20mm rise",
+      "dimensions": {
+        "width": 620,
+        "rise": 20
+      }
+    },
+    {
+      "type": "light",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "LED lights (front and rear)"
+    },
+    {
+      "type": "pedals",
+      "manufacturer": "Wellgo",
+      "description": "Wellgo platform"
+    },
+    {
+      "type": "rack",
+      "position": [
+        "rear"
+      ],
+      "description": "rear rack"
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Selle Royal",
+      "description": "Selle Royal, ergonomic, wide"
+    },
+    {
+      "type": "sensor",
+      "description": "Torque sensing pedal assist with a throttle"
+    },
+    {
+      "type": "shifter",
+      "manufacturer": "SRAM",
+      "description": "SRAM X5 trigger shift"
+    },
+    {
+      "type": "stem",
+      "description": "Adjustable"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "26″ x 2.1″ Kenda Kranium",
+      "dimensions": {
+        "width": 53.34,
+        "diameter": 559
+      }
+    }
+  ]
 }

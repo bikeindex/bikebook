@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/bmc/2023/roadmachine-amp-two",
   "manufacturer": "BMC",
   "model_group": "Roadmachine AMP",
@@ -158,6 +158,7 @@
   "motors": [
     {
       "id": "c/mahle/2022/x20",
+      "drive_wheel": "rear",
       "manufacturer": "Mahle",
       "model": "X20",
       "kind": "hub-drive",
@@ -172,12 +173,32 @@
           "mode": "assist",
           "availability": "stock",
           "e_vehicle_classifications": [
+            "evc/co/electric-bicycle",
+            "evc/br/electric-bicycle",
             "evc/ca/power-assisted-bicycle",
-            "evc/au/pedalec"
+            "evc/ch/light-motor-bicycle",
+            "evc/ad/power-assisted-cycle",
+            "evc/ar/pedal-assisted-bicycle",
+            "evc/au/pedalec",
+            "evc/cr/electrically-assisted-bicycle",
+            "evc/kr/electric-bicycle",
+            "evc/mc/power-assisted-cycle",
+            "evc/mx/motor-assisted-non-motorized-vehicle",
+            "evc/jp/electrically-assisted-bicycle"
           ],
           "markets": [
+            "CH",
+            "AD",
+            "AR",
             "AU",
+            "BR",
             "CA",
+            "CO",
+            "CR",
+            "JP",
+            "KR",
+            "MC",
+            "MX",
             "US"
           ]
         },
@@ -603,7 +624,7 @@
               "mode": "assist",
               "availability": "stock"
             },
-            "assist stock AU+CA+US": false,
+            "assist stock CH+AD+AR+AU+BR+CA+CO+CR+JP+KR+MC+MX+US": false,
             "assist stock EU": false
           }
         }

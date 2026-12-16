@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/mec/2025/origami",
   "manufacturer": "MEC",
   "model_group": "Origami",
@@ -61,6 +61,12 @@
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
     "folding": "half-fold",
+    "mounts": [
+      {
+        "type": "bottle",
+        "location": "downtube"
+      }
+    ],
     "seatpost_diameter": 34.9
   },
   "wheels": [
@@ -100,9 +106,19 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 100
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "rider_height_min": 1470,
+        "rider_height_max": 1880
+      }
     }
   ],
   "components": [

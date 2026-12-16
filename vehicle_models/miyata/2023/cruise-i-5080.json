@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/miyata/2023/cruise-i-5080",
   "manufacturer": "Miyata",
   "model_group": "Cruise",
@@ -102,7 +102,10 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 90
+          "range_claimed": 90,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
         }
       ]
     }
@@ -265,10 +268,6 @@
       "description": "MIYATA, bullet laser beam light"
     },
     {
-      "type": "light",
-      "description": "reflector"
-    },
-    {
       "type": "lock",
       "description": "ring lock, key: shared with battery lock"
     },
@@ -331,6 +330,10 @@
     {
       "type": "tube",
       "description": "Presta valve"
+    },
+    {
+      "type": "unknown",
+      "description": "reflector"
     }
   ]
 }

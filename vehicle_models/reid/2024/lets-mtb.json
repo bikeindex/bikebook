@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/reid/2024/lets-mtb",
   "manufacturer": "Reid",
   "model": "Let's MTB",
@@ -45,7 +45,38 @@
       "url": "https://reidbikes.com/products/lets-mtb-ebike-my24-grey",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 149999,
+      "original_msrp_currency": "AUD",
+      "colorways": [
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/lets-mtb-2024-grey.jpg",
+          "variants": [
+            {
+              "sku": "1247372543",
+              "gtin": "5061021794847",
+              "size": "M 43cm"
+            },
+            {
+              "sku": "1247372548",
+              "gtin": "5061021792898",
+              "size": "L 48cm"
+            },
+            {
+              "sku": "1247372553",
+              "gtin": "5061021797008",
+              "size": "XL 53cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20240914151832/https://www.reidcycles.com.au/products/lets-mtb-ebike-my24-grey",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -106,10 +137,12 @@
         "capacity": 375
       },
       "rated_power": 250,
+      "max_torque": 35,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 50,
           "levels": 5,
           "e_vehicle_classifications": [
             "evc/au/pedalec"
@@ -166,6 +199,19 @@
         "fork_rake": 33,
         "fork_length_a2c": 510
       }
+    },
+    {
+      "name": "M 43cm",
+      "geometry": {
+        "rider_height_min": 1680,
+        "rider_height_max": 1830
+      }
+    },
+    {
+      "name": "L 48cm"
+    },
+    {
+      "name": "XL 53cm"
     }
   ],
   "components": [

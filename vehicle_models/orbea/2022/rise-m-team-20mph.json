@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/orbea/2022/rise-m-team-20mph",
   "manufacturer": "Orbea",
   "model_group": "Rise",
@@ -33,6 +33,9 @@
   },
   "frame": {
     "material": "composite",
+    "bottom_bracket": {
+      "spindle": "Shimano EP8"
+    },
     "headset": "IS42/28.6 | IS52/40",
     "seatpost_diameter": 31.6
   },
@@ -104,13 +107,19 @@
   ],
   "motors": [
     {
+      "id": "c/shimano/2020/ep800-du-ep800",
       "drive_wheel": "rear",
       "manufacturer": "Shimano",
-      "model": "EP8-RS",
+      "model": "DU-EP800",
+      "model_group": "EP800",
       "kind": "mid-drive",
+      "spindle": "Shimano EP8",
+      "sensor_cadence": true,
       "battery": {
         "capacity": 360
       },
+      "rated_power": 250,
+      "max_torque": 85,
       "operating_modes": [
         {
           "mode": "assist",
@@ -278,11 +287,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Shimano",
       "description": "Shimano E7000 switch unit for assist"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Shimano",
-      "description": "Shimano EP8-RS"
     },
     {
       "type": "fork",

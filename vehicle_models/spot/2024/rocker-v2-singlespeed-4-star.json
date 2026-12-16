@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/spot/2024/rocker-v2-singlespeed-4-star",
   "manufacturer": "Spot",
   "model_group": "Rocker",
@@ -29,19 +29,19 @@
           "variants": [
             {
               "sku": "RSS24SM4STRBK",
-              "size": "S"
+              "size": "Small"
             },
             {
               "sku": "RSS24MD4STRBK",
-              "size": "M"
+              "size": "Medium"
             },
             {
               "sku": "RSS24LG4STRBK",
-              "size": "L"
+              "size": "Large"
             },
             {
               "sku": "RSS24XL4STRBK",
-              "size": "XL"
+              "size": "X-Large"
             }
           ]
         },
@@ -54,19 +54,19 @@
           "variants": [
             {
               "sku": "RSS24SM4STRP",
-              "size": "S"
+              "size": "Small"
             },
             {
               "sku": "RSS24MD4STRP",
-              "size": "M"
+              "size": "Medium"
             },
             {
               "sku": "RSS24LG4STRP",
-              "size": "L"
+              "size": "Large"
             },
             {
               "sku": "RSS24XL4STRP",
-              "size": "XL"
+              "size": "X-Large"
             }
           ]
         }
@@ -74,7 +74,72 @@
       "url": "https://spotbikes.com/products/rocker-ss",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 429900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/spot/2024/rocker-v2-singlespeed-4-star.png",
+          "variants": [
+            {
+              "sku": "RSS24SM4STRBK",
+              "gtin": "817782016910",
+              "size": "Small"
+            },
+            {
+              "sku": "RSS24MD4STRBK",
+              "gtin": "817782016927",
+              "size": "Medium"
+            },
+            {
+              "sku": "RSS24LG4STRBK",
+              "gtin": "817782016934",
+              "size": "Large"
+            },
+            {
+              "sku": "RSS24XL4STRBK",
+              "gtin": "817782016941",
+              "size": "X-Large"
+            }
+          ]
+        },
+        {
+          "name": "Twilight Purple",
+          "colors": [
+            "purple"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/spot/2024/rocker-v2-singlespeed-4-star-twilight-purple.png",
+          "variants": [
+            {
+              "sku": "RSS24SM4STRP",
+              "gtin": "817782016873",
+              "size": "Small"
+            },
+            {
+              "sku": "RSS24MD4STRP",
+              "gtin": "817782016880",
+              "size": "Medium"
+            },
+            {
+              "sku": "RSS24LG4STRP",
+              "gtin": "817782016897",
+              "size": "Large"
+            },
+            {
+              "sku": "RSS24XL4STRP",
+              "gtin": "817782016903",
+              "size": "X-Large"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20240623151233/https://spotbikes.com/products/rocker-ss",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "composite",
@@ -97,6 +162,7 @@
       "position": [
         "front"
       ],
+      "tire_width": 61,
       "axle": "thru_axle",
       "axle_diameter": 15,
       "axle_spacing": 110,
@@ -107,6 +173,7 @@
       "position": [
         "rear"
       ],
+      "tire_width": 57,
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 148,
@@ -137,7 +204,7 @@
   ],
   "sizes": [
     {
-      "name": "S",
+      "name": "Small",
       "geometry": {
         "reach": 410,
         "stack": 607,
@@ -155,11 +222,12 @@
         "bb_height": 320,
         "fork_rake": 44,
         "handlebar_width": 760,
-        "dropper_travel": 125
+        "dropper_travel": 125,
+        "total_weight": 9.7
       }
     },
     {
-      "name": "M",
+      "name": "Medium",
       "geometry": {
         "reach": 440,
         "stack": 621,
@@ -177,11 +245,12 @@
         "bb_height": 320,
         "fork_rake": 44,
         "handlebar_width": 760,
-        "dropper_travel": 125
+        "dropper_travel": 125,
+        "total_weight": 9.8
       }
     },
     {
-      "name": "L",
+      "name": "Large",
       "geometry": {
         "reach": 470,
         "stack": 635,
@@ -199,11 +268,12 @@
         "bb_height": 320,
         "fork_rake": 44,
         "handlebar_width": 780,
-        "dropper_travel": 160
+        "dropper_travel": 160,
+        "total_weight": 9.8
       }
     },
     {
-      "name": "XL",
+      "name": "X-Large",
       "geometry": {
         "reach": 500,
         "stack": 644,
@@ -221,7 +291,8 @@
         "bb_height": 320,
         "fork_rake": 44,
         "handlebar_width": 780,
-        "dropper_travel": 185
+        "dropper_travel": 185,
+        "total_weight": 9.8
       }
     }
   ],
@@ -258,6 +329,11 @@
         "rear"
       ],
       "description": "180/160mm HS2 rotor 6-Bolt"
+    },
+    {
+      "type": "crankset",
+      "manufacturer": "SRAM",
+      "description": "SRAM S1000 Eagle"
     },
     {
       "type": "crankset",
@@ -333,12 +409,6 @@
       "dimensions": {
         "length": 50
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Drivetrain",
-      "manufacturer": "SRAM",
-      "description": "SRAM S1000 Eagle"
     },
     {
       "type": "unknown",

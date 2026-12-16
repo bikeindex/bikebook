@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/reid/2024/lets-commute",
   "manufacturer": "Reid",
   "model_group": "Let's Commute",
@@ -46,7 +46,33 @@
       "url": "https://reidbikes.com/products/lets-commute-grey",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 129999,
+      "original_msrp_currency": "AUD",
+      "colorways": [
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/reid/2024/lets-commute.png",
+          "variants": [
+            {
+              "sku": "1247362543",
+              "gtin": "5061021794830",
+              "size": "M - 43cm"
+            },
+            {
+              "sku": "1247362547",
+              "gtin": "5061021792881",
+              "size": "L 47cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20240914141759/https://www.reidcycles.com.au/products/lets-commute-ebike-my24-grey",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -108,10 +134,12 @@
         "capacity": 375
       },
       "rated_power": 250,
+      "max_torque": 35,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 50,
           "levels": 5,
           "e_vehicle_classifications": [
             "evc/au/pedalec"
@@ -143,6 +171,9 @@
         "rider_height_min": 1750,
         "rider_height_max": 1900
       }
+    },
+    {
+      "name": "L 47cm"
     }
   ],
   "components": [

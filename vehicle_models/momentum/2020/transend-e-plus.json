@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/momentum/2020/transend-e-plus",
   "manufacturer": "Momentum",
   "model_group": "Transend",
@@ -16,6 +16,9 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/momentum/2020/transend-e-plus-us.jpg",
+  "target_riders": [
+    "woman"
+  ],
   "description": "The all-new Transend E+ e-bikes represents a smart transportation solution that’s way more fun than a train or a bus. Featuring our SyncDrive Life motor and an integrated battery pack, it gives you a seamless boost of pedaling power so you can ride farther and faster with less effort. You can choose lower support modes for fitness rides, or more support when you want to get across town without breaking a sweat. The Giant E-bike app makes it easy to access navigation functions, fitness info and support modes. It’s everything you need to make daily transportation the best part of your day.",
   "first_year": 2020,
   "final_year": 2020,
@@ -133,13 +136,29 @@
         "capacity": 375,
         "chemistry": "li-ion"
       },
+      "rated_power": 250,
       "max_torque": 60,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 45,
+          "e_vehicle_classifications": [
+            "evc/us/class-3"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 25,
           "e_vehicle_classifications": [
             "evc/eu/epac"
+          ],
+          "markets": [
+            "EU"
           ]
         }
       ]
@@ -315,5 +334,114 @@
         "diameter": 584
       }
     }
-  ]
+  ],
+  "market_variants": {
+    "CA": {
+      "markets": [
+        "CA",
+        "US"
+      ],
+      "description": "The all-new Transend E+ e-bikes represents a smart transportation solution that’s way more fun than a train or a bus. Featuring our SyncDrive Life motor and an integrated battery pack, it gives you a seamless boost of p...",
+      "years": {
+        "2020": {
+          "original_msrp": 319900,
+          "original_msrp_currency": "CAD",
+          "colorways": {
+            "Cobalt Blue": {
+              "variants": null
+            },
+            "Metallic Black": {
+              "variants": null
+            }
+          },
+          "url": "https://index.commoncrawl.org/CC-MAIN-2020-50/20201204101947/https://www.momentum-biking.com/fr-ca/transend-eplus?partnumber=2003231154",
+          "url_live": false
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock CA": {
+              "mode": "assist",
+              "availability": "stock",
+              "max_speed": 32,
+              "e_vehicle_classifications": [
+                "evc/ca/power-assisted-bicycle"
+              ],
+              "markets": [
+                "CA"
+              ]
+            },
+            "assist stock EU": false
+          }
+        }
+      },
+      "sizes": {
+        "Small": {
+          "geometry": false
+        },
+        "Regular": {
+          "geometry": false
+        },
+        "Large": {
+          "geometry": false
+        }
+      }
+    },
+    "EU": {
+      "markets": [
+        "EU",
+        "US"
+      ],
+      "years": {
+        "2020": {
+          "colorways": {
+            "Cobalt Blue": {
+              "variants": null
+            },
+            "Metallic Black": {
+              "variants": null
+            }
+          },
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-34/20260813064928/https://www.momentum-biking.com/hu/transend-eplus-2020",
+          "url_live": false,
+          "original_msrp": null,
+          "original_msrp_currency": null
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "assist stock": {
+              "mode": "assist",
+              "availability": "stock",
+              "e_vehicle_classifications": [
+                "evc/eu/epac"
+              ]
+            },
+            "assist stock US": false,
+            "assist stock EU": false
+          },
+          "rated_power": null
+        }
+      },
+      "sizes": {
+        "Small": {
+          "geometry": {
+            "head_angle": 69
+          }
+        },
+        "Regular": {
+          "geometry": {
+            "head_angle": 69
+          }
+        },
+        "Large": {
+          "geometry": {
+            "head_angle": 69
+          }
+        }
+      }
+    }
+  }
 }

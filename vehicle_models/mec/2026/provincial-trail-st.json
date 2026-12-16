@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.3.0",
   "id": "m/mec/2026/provincial-trail-st",
   "manufacturer": "MEC",
   "model_group": "Provincial Trail",
@@ -55,6 +55,9 @@
     "material_detail": "Reynolds 520 Steel",
     "mounts": [
       {
+        "type": "rack"
+      },
+      {
         "type": "fender",
         "position": [
           "front"
@@ -67,16 +70,8 @@
         ]
       },
       {
-        "type": "rack",
-        "position": [
-          "front"
-        ]
-      },
-      {
-        "type": "rack",
-        "position": [
-          "rear"
-        ]
+        "type": "bottle",
+        "location": "downtube"
       }
     ],
     "cable_routing": "internal",
@@ -89,7 +84,10 @@
         "front"
       ],
       "tire_width": 45,
-      "tire_system": "tubeless_ready"
+      "tire_system": "tubeless_ready",
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_thread_pitch": 1.5
     },
     {
       "bsd": 622,
@@ -99,7 +97,8 @@
       "tire_width": 45,
       "tire_system": "tubeless_ready",
       "axle": "thru_axle",
-      "axle_diameter": 12
+      "axle_diameter": 12,
+      "axle_spacing": 142
     }
   ],
   "drivetrain": [
@@ -239,6 +238,17 @@
     }
   ],
   "components": [
+    {
+      "type": "axle-nuts",
+      "type_detail": "Front Axle",
+      "position": [
+        "front"
+      ],
+      "description": "12mm thru-axle",
+      "dimensions": {
+        "axle_diameter": 12
+      }
+    },
     {
       "type": "bottom-bracket",
       "manufacturer": "Bafang",
