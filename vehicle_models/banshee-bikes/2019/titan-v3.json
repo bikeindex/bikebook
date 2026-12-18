@@ -23,6 +23,8 @@
       "url_live": true
     },
     "2019": {
+      "original_msrp": 229900,
+      "original_msrp_currency": "USD",
       "url": "https://www.bansheebikes.com/titan-v3",
       "url_live": true
     }
@@ -45,23 +47,42 @@
       "travel": 155,
       "shock_length": 205,
       "shock_stroke": 65,
-      "shock_mount": "trunnion, 30.0x8mm hardware at lower mount"
+      "shock_mount": "trunnion, 30.0x8mm hardware at lower mount",
+      "spring": "air"
     }
   },
   "wheels": [
     {
       "bsd": 622,
       "position": [
-        "front",
         "rear"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "tire_width_max": 71
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "rear"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "tire_width_max": 71
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "front"
       ],
       "tire_width_max": 71
     },
     {
       "bsd": 584,
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "tire_width_max": 71
     }
@@ -203,14 +224,27 @@
       "description": "ISCG 05"
     },
     {
-      "type": "unknown",
-      "type_detail": "Dropout Options",
-      "description": "Compact 142x12mm / Compact 148x12mm / Long 142x12mm / Long 148x12mm"
+      "type": "headset",
+      "description": "pre-installed headset"
+    },
+    {
+      "type": "rear-suspension",
+      "type_detail": "Rear Shock",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Fox",
+      "description": "Fox Float X2 Performance shock"
     },
     {
       "type": "unknown",
       "type_detail": "Suggested Sag",
       "description": "28-32% (15.5-17.8mm of shock compression, ignore sag markings on shock)"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "choice of dropouts",
+      "description": "choice of dropouts"
     }
   ]
 }
