@@ -2,6 +2,7 @@
   "schema_version": "2.3.0",
   "id": "m/banshee-bikes/2017/spitfire-v2",
   "manufacturer": "Banshee Bikes",
+  "model_group": "Spitfire",
   "model": "Spitfire V2",
   "model_configuration": "frame",
   "type": "bike",
@@ -12,9 +13,83 @@
   "stock_photo": "https://bikebook.bikeindex.org/banshee-bikes/2017/spitfire-v2.jpg",
   "description": "When the Spitfire was first released, the media thought we were crazy to have a short travel trail bike with such aggressive, slack and low geometry.\nTurns out, we were just leading the way. With the 2017 Spitfire we continue this tradition of cutting-edge performance from a frame that is well balanced, stiff, efficient and confidence inspiring.\nThe Spitfire really is the ultimate trail bike.",
   "first_year": 2017,
-  "final_year": 2017,
+  "final_year": 2019,
   "years": {
+    "2019": {
+      "colorways": [
+        {
+          "name": "Turquoise / Ruby",
+          "colors": [
+            "teal",
+            "red"
+          ]
+        },
+        {
+          "name": "Stealth Black Ano",
+          "colors": [
+            "black"
+          ]
+        },
+        {
+          "name": "Raw / Blue",
+          "colors": [
+            "silver",
+            "blue"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-35/20190820123750/http://bansheebikes.com/spitfire/",
+      "url_live": false
+    },
+    "2018": {
+      "colorways": [
+        {
+          "name": "Turquoise / Ruby",
+          "colors": [
+            "teal",
+            "red"
+          ]
+        },
+        {
+          "name": "Stealth Black Ano",
+          "colors": [
+            "black"
+          ]
+        },
+        {
+          "name": "Raw / Blue",
+          "colors": [
+            "silver",
+            "blue"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-17/20180421111354/http://bansheebikes.com/spitfire/",
+      "url_live": false
+    },
     "2017": {
+      "colorways": [
+        {
+          "name": "Turquoise / Ruby",
+          "colors": [
+            "teal",
+            "red"
+          ]
+        },
+        {
+          "name": "Stealth Black Ano",
+          "colors": [
+            "black"
+          ]
+        },
+        {
+          "name": "Raw / Blue",
+          "colors": [
+            "silver",
+            "blue"
+          ]
+        }
+      ],
       "url": "https://www.bansheebikes.com/past-model-archive",
       "url_live": true
     }
@@ -28,6 +103,7 @@
     "headset": "ZS44/28.6 | ZS56/40",
     "seatpost_diameter": 31.6,
     "seatpost_clamp_diameter": 34.9,
+    "front_derailleur_mount": "SRAM S3 Low direct mount",
     "chainguide_mount": "ISCG05",
     "max_fork_travel": 160
   },
@@ -44,7 +120,9 @@
       "position": [
         "rear"
       ],
+      "axle": "thru_axle",
       "axle_diameter": 12,
+      "axle_spacing": 142,
       "tire_width_max": 66
     },
     {
@@ -52,6 +130,16 @@
       "position": [
         "front"
       ],
+      "tire_width_max": 66
+    },
+    {
+      "bsd": 559,
+      "position": [
+        "rear"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
       "tire_width_max": 66
     }
   ],
@@ -248,25 +336,6 @@
   ],
   "components": [
     {
-      "type": "derailleur",
-      "type_detail": "Front derailleur compatible",
-      "position": [
-        "front"
-      ],
-      "description": "Fits SRAM S3 Low direct mount standard"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Rear hub width options",
-      "position": [
-        "rear"
-      ],
-      "description": "142x12 OR Boost 148x12 dropout options",
-      "dimensions": {
-        "axle_diameter": 12
-      }
-    },
-    {
       "type": "unknown",
       "type_detail": "Max tire clearance",
       "description": "Generous tire clearance for a wide range of tire sizes (see dropout matrix below)"
@@ -295,14 +364,6 @@
       "type": "unknown",
       "type_detail": "Max Tire Size (142x12 Compact)",
       "description": "26x2.6\""
-    },
-    {
-      "type": "wheel",
-      "type_detail": "Rear wheel size options",
-      "position": [
-        "rear"
-      ],
-      "description": "650b OR 26\" compatible depending on dropout choice"
     }
   ]
 }
