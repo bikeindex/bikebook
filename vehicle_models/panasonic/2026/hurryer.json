@@ -59,7 +59,12 @@
     }
   },
   "frame": {
-    "material": "steel"
+    "material": "aluminum"
+  },
+  "suspension": {
+    "front": {
+      "lockout": true
+    }
   },
   "wheels": [
     {
@@ -154,6 +159,14 @@
       "description": "V-brake"
     },
     {
+      "type": "cogcassettefreewheel",
+      "type_detail": "Included",
+      "position": [
+        "rear"
+      ],
+      "description": "7-speed 41T x 12-28T"
+    },
+    {
       "type": "ebike-battery",
       "description": "lithium-ion battery, 25.2V-12Ah (21cells), 303Wh, NKY578B02 (black)"
     },
@@ -162,9 +175,20 @@
       "description": "NKJ075Z"
     },
     {
+      "type": "ebike-displayremote",
+      "description": "LCD switch 5"
+    },
+    {
       "type": "ebike-motor",
       "manufacturer": "Panasonic",
-      "description": "Panasonic KaruPower drive unit, brushless DC motor, 250W, crank-axle mid-drive, pedal-force proportional control - magnetostrictive sensor"
+      "description": "Panasonic KaruPower drive unit, brushless DC motor, 250W, crank-axle mid-drive, pedal-force proportional control"
+    },
+    {
+      "type": "fork",
+      "position": [
+        "front"
+      ],
+      "description": "with lockout front suspension fork"
     },
     {
       "type": "handlebar",
@@ -194,12 +218,27 @@
       "description": "standard"
     },
     {
+      "type": "rack",
+      "position": [
+        "front"
+      ],
+      "description": "front carrier"
+    },
+    {
+      "type": "saddle",
+      "description": "sport saddle"
+    },
+    {
+      "type": "sensor",
+      "description": "magnetostrictive sensor"
+    },
+    {
       "type": "tire",
       "position": [
         "front",
         "rear"
       ],
-      "description": "26 x 1.90 HE",
+      "description": "26 x 1.9 HE",
       "dimensions": {
         "width": 48.26,
         "diameter": 559

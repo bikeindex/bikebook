@@ -76,7 +76,8 @@
     }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "seatpost_diameter": 27.2
   },
   "wheels": [
     {
@@ -124,6 +125,9 @@
     {
       "name": "450mm",
       "geometry": {
+        "handlebar_width": 500,
+        "stem_length": 48,
+        "crank_length": 165,
         "seat_height_min": 805,
         "seat_height_max": 940,
         "dimensions": {
@@ -139,19 +143,23 @@
     {
       "type": "bashguardchain-guide",
       "type_detail": "Chain Guard",
-      "description": "polycarbonate 製 pistol"
+      "description": "polycarbonate pistol"
     },
     {
       "type": "basket",
-      "description": "steel wire basket width 38.0cm x depth 28.0cm x height 26.0cm (top)",
+      "description": "steel wire basket",
       "dimensions": {
-        "width": 380
+        "width": 380,
+        "height": 260,
+        "extra_measurements": {
+          "depth": 280
+        }
       }
     },
     {
       "type": "bellnoisemaker",
       "type_detail": "Bell",
-      "description": "aluminum 製"
+      "description": "aluminum"
     },
     {
       "type": "bottom-bracket",
@@ -173,7 +181,7 @@
     },
     {
       "type": "brake-lever",
-      "description": "aluminum 製"
+      "description": "aluminum"
     },
     {
       "type": "chain",
@@ -189,10 +197,7 @@
     },
     {
       "type": "crankset",
-      "description": "aluminum teeth:42T length:165mm W guard",
-      "dimensions": {
-        "length": 165
-      }
+      "description": "aluminum 42T double guard included"
     },
     {
       "type": "derailleur",
@@ -200,7 +205,7 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano TOURNEY RD-TY21-B-SS 6-speed derailleur guard 付"
+      "description": "Shimano TOURNEY RD-TY21-B-SS 6-speed derailleur guard included"
     },
     {
       "type": "fender",
@@ -208,11 +213,11 @@
         "front",
         "rear"
       ],
-      "description": "polycarbonate 製"
+      "description": "polycarbonate"
     },
     {
       "type": "fork",
-      "description": "steel unicrown straight 形状"
+      "description": "steel unicrown straight shape"
     },
     {
       "type": "gripstape",
@@ -221,16 +226,7 @@
     },
     {
       "type": "handlebar",
-      "type_detail": "Handlebar bar",
-      "description": "steel straight handlebar width 500mm",
-      "dimensions": {
-        "width": 500
-      }
-    },
-    {
-      "type": "handlebar",
-      "type_detail": "Handlebar post",
-      "description": "steel threaded type length 48mm"
+      "description": "steel straight handlebar"
     },
     {
       "type": "headset",
@@ -242,7 +238,7 @@
         "front",
         "rear"
       ],
-      "description": "steel 36Ｈ nut type"
+      "description": "steel 36H nut type"
     },
     {
       "type": "kickstand",
@@ -269,7 +265,7 @@
         "front",
         "rear"
       ],
-      "description": "aluminum 製 36H"
+      "description": "aluminum 36H"
     },
     {
       "type": "saddle",
@@ -282,7 +278,7 @@
     {
       "type": "seatpost-clamp",
       "type_detail": "Seat Clamp",
-      "description": "aluminum 製 lever type"
+      "description": "aluminum lever type"
     },
     {
       "type": "shifter",
@@ -298,12 +294,16 @@
       "description": "steel spokes"
     },
     {
+      "type": "stem",
+      "description": "steel threaded type"
+    },
+    {
       "type": "tire",
       "type_detail": "Front Tire Size",
       "position": [
         "front"
       ],
-      "description": "27 x 1-3/8WO",
+      "description": "27 x 1-3/8",
       "dimensions": {
         "width": 34.93,
         "diameter": 630
@@ -315,7 +315,7 @@
       "position": [
         "rear"
       ],
-      "description": "27 x 1-3/8WO",
+      "description": "27 x 1-3/8",
       "dimensions": {
         "width": 34.93,
         "diameter": 630
