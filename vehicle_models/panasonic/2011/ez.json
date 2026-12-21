@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.3.0",
+  "id": "m/panasonic/2011/ez",
+  "manufacturer": "Panasonic",
+  "model": "EZ",
+  "model_configuration": "complete",
+  "type": "bike",
+  "propulsion": [
+    "pedal-assist"
+  ],
+  "primary_activity": "commuting",
+  "handlebar_type": "horizontal",
+  "first_year": 2011,
+  "final_year": 2011,
+  "years": {
+    "2011": {
+      "original_msrp": 11600000,
+      "original_msrp_currency": "JPY",
+      "colorways": [
+        {
+          "name": "Aircraft Grey",
+          "colors": [
+            "silver"
+          ],
+          "variants": [
+            {
+              "sku": "BE-ENZ032",
+              "size": "20\""
+            }
+          ]
+        },
+        {
+          "name": "Red Brown",
+          "colors": [
+            "red",
+            "brown"
+          ]
+        },
+        {
+          "name": "Tanker Yellow",
+          "colors": [
+            "yellow"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20110427121254/http://cycle.panasonic.jp:80/products/electric/enz2/",
+      "url_live": false
+    }
+  },
+  "frame": {
+    "material": "steel"
+  },
+  "wheels": [
+    {
+      "bsd": 406,
+      "position": [
+        "front",
+        "rear"
+      ],
+      "tire_width": 54
+    }
+  ],
+  "drivetrain": [
+    "1-front",
+    "3-internal-rear"
+  ],
+  "brakes": [
+    {
+      "type": "caliper",
+      "position": [
+        "front"
+      ]
+    },
+    {
+      "type": "linear-pull",
+      "position": [
+        "rear"
+      ],
+      "caliper_mount": "Brake Bosses"
+    }
+  ],
+  "motors": [
+    {
+      "sensor_torque": "bottom_bracket_spindle",
+      "battery": {
+        "capacity": 130,
+        "voltage": 26,
+        "chemistry": "li-ion",
+        "weight": 1.4,
+        "charging_time": 180
+      },
+      "rated_power": 250,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 24,
+          "range_claimed": 21,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "20\"",
+      "geometry": {
+        "wheelbase": 1080,
+        "seat_height_min": 740,
+        "seat_height_max": 905,
+        "dimensions": {
+          "length": 1610,
+          "width": 575
+        },
+        "total_weight": 21.6,
+        "rider_height_min": 1390,
+        "extra_measurements": {
+          "handlebar_height": 1010
+        }
+      }
+    }
+  ],
+  "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front"
+      ],
+      "description": "side-pull caliper brake"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "description": "V-brake"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "lithium-ion battery (NKY328B02), 26V-5Ah"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "stand-type (NKJ033)"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "brushless DC motor, 250W, torque sensor (pedal-force proportional control)"
+    },
+    {
+      "type": "hub",
+      "type_detail": "Gears",
+      "description": "3-speed internal hub shift"
+    },
+    {
+      "type": "light",
+      "type_detail": "Headlight",
+      "position": [
+        "front"
+      ],
+      "description": "battery-powered headlight"
+    },
+    {
+      "type": "lock",
+      "description": "cable lock"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "20 x 2.125 HE",
+      "dimensions": {
+        "width": 53.98,
+        "diameter": 406
+      }
+    }
+  ]
+}

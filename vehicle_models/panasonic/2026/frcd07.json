@@ -39,6 +39,7 @@
       "axle": "thru_axle",
       "axle_spacing": 142,
       "axle_standard": "E-Thru",
+      "dropout": "vertical",
       "tire_width_max": 32
     },
     {
@@ -51,6 +52,21 @@
       "axle_thread_pitch": 1.5,
       "axle_standard": "E-Thru",
       "tire_width_max": 32
+    }
+  ],
+  "brakes": [
+    {
+      "position": [
+        "front"
+      ],
+      "rotor_diameter_max": 160
+    },
+    {
+      "position": [
+        "rear"
+      ],
+      "rotor_diameter_max": 160,
+      "caliper_mount": "Disc Flat Mount"
     }
   ],
   "sizes": [
@@ -72,7 +88,7 @@
         "bb_drop": 60,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 48
+          "top_tube_slope": 48
         }
       }
     },
@@ -94,7 +110,7 @@
         "bb_drop": 60,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 40
+          "top_tube_slope": 40
         }
       }
     },
@@ -116,7 +132,7 @@
         "bb_drop": 63,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 36
+          "top_tube_slope": 36
         }
       }
     },
@@ -138,7 +154,7 @@
         "bb_drop": 63,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 31
+          "top_tube_slope": 31
         }
       }
     },
@@ -160,7 +176,7 @@
         "bb_drop": 65,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 27
+          "top_tube_slope": 27
         }
       }
     },
@@ -182,7 +198,7 @@
         "bb_drop": 65,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 21
+          "top_tube_slope": 21
         }
       }
     },
@@ -204,7 +220,7 @@
         "bb_drop": 65,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 15
+          "top_tube_slope": 15
         }
       }
     },
@@ -226,7 +242,7 @@
         "bb_drop": 65,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 8
+          "top_tube_slope": 8
         }
       }
     },
@@ -248,7 +264,7 @@
         "bb_drop": 65,
         "fork_rake": 45,
         "extra_measurements": {
-          "sl": 3
+          "top_tube_slope": 3
         }
       }
     },
@@ -269,7 +285,9 @@
         "standover": 799,
         "bb_drop": 65,
         "fork_rake": 45,
-        "frame_weight": 2.066
+        "total_weight": 2.431,
+        "frame_weight": 2.066,
+        "fork_weight": 0.365
       }
     },
     {
@@ -402,7 +420,7 @@
     },
     {
       "type": "fork",
-      "description": "full carbon fork 1-1/8\" - 1-1/2\" 365g (550mm size) 12mm E-thru flat mount, dropout spacing 100mm",
+      "description": "full carbon fork 1-1/8\" - 1-1/2\" 12mm E-thru flat mount, dropout spacing 100mm",
       "dimensions": {
         "axle_spacing": 100
       }
@@ -410,11 +428,16 @@
     {
       "type": "headset",
       "manufacturer": "Tange-Seiki",
-      "description": "TANGE SEIKI Technoglide ZS225X (aluminum top cover 5mm, resin C-RING, 上: ZS44/ bearing IS41, 下: EC44/ bearing IS52, aluminum crown race)"
+      "description": "TANGE SEIKI Technoglide ZS225X (aluminum top cover 5mm, resin C-RING, upper: ZS44/ bearing IS41, lower: EC44/ bearing IS52, aluminum crown race)"
     },
     {
       "type": "headset",
       "description": "pressure anchor with carbon top cap"
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "Seat Binder Bolt",
+      "description": "M6 x P0.75"
     },
     {
       "type": "unknown",
@@ -425,11 +448,6 @@
       "type": "unknown",
       "type_detail": "Dropouts",
       "description": "original dropouts 12mm E-thru flat mount, brake mount thickness 15mm, dropout spacing 142mm"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Seat Bolt",
-      "description": "M6 x P0.75"
     },
     {
       "type": "unknown",
