@@ -12,14 +12,41 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/heritage/2014/chief.jpg",
-  "description": "This is a great starter bike, perfect for daily commuting, trips around town, weekend rides. Heritage conventional diamond frame, handcrafted in Chicago with American High-Tensile steel. •1-speed coaster brake hub •Velo-Orange leather saddle •Alloy mustache handlebars •Natural Cork grips •Schwalbe Delta Cruiser tires with K-Guard® •Weinmann Alloy Wheelset Customize Your Chief!",
+  "description": "This is a great starter bike, perfect for daily commuting, trips around town, weekend rides.\nHeritage conventional diamond frame, handcrafted in Chicago with American High-Tensile steel.\n1-speed coaster brake hub\nVelo-Orange leather saddle\nAlloy mustache handlebars\nNatural Cork grips\nSchwalbe Delta Cruiser tires with K-Guard®\nWeinmann Alloy Wheelset",
   "first_year": 2014,
   "final_year": 2014,
   "years": {
     "2014": {
       "original_msrp": 79900,
       "original_msrp_currency": "USD",
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/heritage/2014/the_chief.json",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/heritage/2014/chief.jpg"
+        },
+        {
+          "name": "Royal Blue",
+          "colors": [
+            "blue"
+          ]
+        },
+        {
+          "name": "Moss Green",
+          "colors": [
+            "green"
+          ]
+        },
+        {
+          "name": "Pastel Blue",
+          "colors": [
+            "blue"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2014-35/20140829051817/http://www.heritagebicycles.com/products/chief",
       "url_live": false
     }
   },
@@ -47,9 +74,40 @@
       ]
     }
   ],
+  "sizes": [
+    {
+      "name": "Small",
+      "geometry": {
+        "rider_height_min": 1575,
+        "rider_height_max": 1727
+      }
+    },
+    {
+      "name": "Medium",
+      "geometry": {
+        "rider_height_min": 1676,
+        "rider_height_max": 1778
+      }
+    },
+    {
+      "name": "Large",
+      "geometry": {
+        "rider_height_min": 1727,
+        "rider_height_max": 1880
+      }
+    },
+    {
+      "name": "XL",
+      "geometry": {
+        "rider_height_min": 1829,
+        "rider_height_max": 1981
+      }
+    }
+  ],
   "components": [
     {
       "type": "brake",
+      "type_detail": "1-speed coaster brake hub",
       "position": [
         "rear"
       ],
@@ -57,19 +115,23 @@
     },
     {
       "type": "gripstape",
+      "type_detail": "Natural Cork grips",
       "description": "Natural Cork grips"
     },
     {
       "type": "handlebar",
+      "type_detail": "Alloy mustache handlebars",
       "description": "Alloy mustache handlebars"
     },
     {
       "type": "saddle",
+      "type_detail": "Velo-Orange leather saddle",
       "manufacturer": "Velo Orange",
       "description": "Velo-Orange leather saddle"
     },
     {
       "type": "tire",
+      "type_detail": "Schwalbe Delta Cruiser tires with K-Guard®",
       "position": [
         "front",
         "rear"
@@ -79,6 +141,7 @@
     },
     {
       "type": "wheel",
+      "type_detail": "Weinmann Alloy Wheelset",
       "manufacturer": "Weinmann",
       "description": "Weinmann Alloy Wheelset"
     }
