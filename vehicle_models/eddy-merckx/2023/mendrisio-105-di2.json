@@ -40,7 +40,6 @@
     "RU",
     "SG",
     "TH",
-    "TR",
     "TW",
     "UA",
     "US",
@@ -54,11 +53,12 @@
   "primary_activity": "road-endurance-sportive",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/eddy-merckx/2023/mendrisio-105-di2.jpg",
-  "description": "The Mendrisio is an all-round endurance road bike. Named after the place where Eddy Merckx won his second world title in 1971, it is a very capable all-round road bike. At the time, Mendrisio was a battle between Merckx and his eternal rival Felice Gimondi. Gimondi attacked time and again, but could not shake off his younger rival. The race ended in a sprint, which Merckx won thanks to his explosiveness. That explosiveness is in the Mendrisio. It is a fast, performance-oriented and comfortable endurance bike made for long rides.",
+  "description": "The Mendrisio is an all-round endurance road bike. Named after the place where Eddy Merckx won his second world title in 1971, it is a very capable all-round road bike. At the time, Mendrisio was a battle between Merckx and his eternal rival Felice Gimondi. Gimondi attacked time and again, but could not shake off his younger rival. The race ended in a sprint, which Merckx won thanks to his explosiveness.\n\nThat explosiveness is in the Mendrisio. It is a fast, performance-oriented and comfortable endurance bike made for long rides.",
   "first_year": 2023,
+  "final_year": 2024,
   "years": {
-    "2026": {
-      "original_msrp": 449900,
+    "2024": {
+      "original_msrp": 389900,
       "original_msrp_currency": "EUR",
       "colorways": [
         {
@@ -71,13 +71,14 @@
           "stock_photo": "https://bikebook.bikeindex.org/eddy-merckx/2023/mendrisio-105-di2.jpg",
           "variants": [
             {
-              "sku": "SBIMENEMC007",
-              "gtin": "5400928282772",
-              "size": "S"
+              "sku": "SBIMENEMC006",
+              "gtin": "5400928282734",
+              "size": "XS"
             },
             {
               "sku": "SBIMENEMC010",
-              "size": "XL"
+              "size": "XL",
+              "original_msrp": 419900
             },
             {
               "sku": "SBIMENEMC009",
@@ -88,14 +89,14 @@
               "size": "M"
             },
             {
-              "sku": "SBIMENEMC006",
-              "size": "XS"
+              "sku": "SBIMENEMC007",
+              "size": "S"
             }
           ]
         }
       ],
-      "url": "https://www.eddymerckx.com/en_BE/bikes/SBIMENEMC007",
-      "url_live": true
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-22/20240524123000/https://www.eddymerckx.com/en_US/bikes/SBIMENEMC006",
+      "url_live": false
     },
     "2023": {}
   },
@@ -114,7 +115,8 @@
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 100,
-      "axle_thread_pitch": 1.5
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 30
     },
     {
       "bsd": 622,
@@ -122,7 +124,11 @@
         "rear"
       ],
       "tire_width": 25,
-      "tire_system": "tubeless_ready"
+      "tire_system": "tubeless_ready",
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "tire_width_max": 30
     }
   ],
   "drivetrain": [
@@ -149,15 +155,9 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front"
-      ]
-    },
-    {
-      "type": "disc-hydraulic",
-      "position": [
+        "front",
         "rear"
-      ],
-      "rotor_diameter": 160
+      ]
     }
   ],
   "weight_limits": [
@@ -260,11 +260,6 @@
   ],
   "components": [
     {
-      "type": "chain",
-      "manufacturer": "KMC",
-      "description": "KMC chain X12 110 links + link Silver"
-    },
-    {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
@@ -276,7 +271,10 @@
       "type": "crankset",
       "type_detail": "Crank",
       "manufacturer": "Shimano",
-      "description": "Shimano 105, 172,5, 50/34"
+      "description": "Shimano 105, 50/34, 170mm",
+      "dimensions": {
+        "length": 170
+      }
     },
     {
       "type": "derailleur",
@@ -303,21 +301,16 @@
       }
     },
     {
-      "type": "gripstape",
-      "type_detail": "Handlebar Tape",
-      "description": "Hbr-tape 3,5mm OEM Black - Black Plug W/O Logo"
-    },
-    {
       "type": "handlebar",
-      "description": "Forza Cirrus Pro Integrated, 100mm - 400mm (cc shifters) - 420mm (cc drops), Stealth Black",
+      "description": "Forza Cirrus Pro Integrated, 90mm - 380mm (cc shifters) - 400mm (cc drops), Stealth Black",
       "dimensions": {
-        "width": 400
+        "width": 380
       }
     },
     {
       "type": "saddle",
       "manufacturer": "Selle San Marco",
-      "description": "Selle San Marco Shortfit 2.0"
+      "description": "Selle San Marco Aspide Short Open-Fit"
     },
     {
       "type": "seatpost",
@@ -329,12 +322,8 @@
       }
     },
     {
-      "type": "shifter",
-      "manufacturer": "Shimano",
-      "description": "Shimano 105 R7170 Shift-DiscBrake Kit Right/Rear"
-    },
-    {
       "type": "tire",
+      "type_detail": "Outer Tyre",
       "position": [
         "front",
         "rear"
@@ -351,16 +340,11 @@
       "description": "Glossy"
     },
     {
-      "type": "unknown",
-      "type_detail": "Rotors",
-      "description": "REVER Flat Mount Adapter, Rear 140 -> 160"
-    },
-    {
       "type": "wheel",
       "position": [
         "front"
       ],
-      "description": "Forza Skiron CR38, TA 12x100mm, Clincher-TLR, DT Swiss 370 hub, 19mm Internal Width, 38mm deep",
+      "description": "Forza Levanto db, TA 12x100mm, Clincher-TLR, Forza 3 Beaufort hub, 19mm Internal Width, 38mm deep",
       "dimensions": {
         "height": 38,
         "axle_diameter": 12,
@@ -373,9 +357,12 @@
       "position": [
         "rear"
       ],
-      "description": "FORZA Skiron38, DT Swiss 370 hub, Tubeless Ready// 38mm Deep, 19mmm Internal Width",
+      "description": "Forza Levanto db, Shimano 11s, TA 12x142mm, Clincher-TLR, Forza 3 Beaufort hub, 19mm Internal Width, 38mm deep",
       "dimensions": {
-        "height": 38
+        "height": 38,
+        "axle_diameter": 12,
+        "axle_spacing": 142,
+        "inner_width": 19
       }
     }
   ]

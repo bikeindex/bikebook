@@ -35,7 +35,11 @@
   },
   "frame": {
     "material": "aluminum",
-    "material_detail": "7000 Series Aluminum"
+    "material_detail": "7000 Series Aluminum",
+    "bottom_bracket": {
+      "width": 68,
+      "spindle": "DUB"
+    }
   },
   "wheels": [
     {
@@ -58,6 +62,19 @@
     "1-front",
     "12-rear"
   ],
+  "gearing": {
+    "front": [
+      46
+    ],
+    "rear": [
+      11,
+      50
+    ]
+  },
+  "groupset": {
+    "manufacturer": "SRAM",
+    "electronic": true
+  },
   "brakes": [
     {
       "type": "disc-hydraulic",
@@ -86,7 +103,12 @@
           "width": 838
         },
         "total_weight": 15.4,
+        "rider_inseam_min": 1041,
+        "rider_inseam_max": 1194,
         "extra_measurements": {
+          "gear_inches_max": 114,
+          "gear_inches_min": 25,
+          "seat_travel": 64,
           "track_width": 743,
           "turning_radius": 3708
         }
@@ -95,9 +117,75 @@
   ],
   "components": [
     {
+      "type": "bottom-bracket",
+      "manufacturer": "SRAM",
+      "description": "SRAM Dub (Road wide) 68mm"
+    },
+    {
+      "type": "brake",
+      "type_detail": "Brake Set",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Magura",
+      "description": "Magura Hydraulic"
+    },
+    {
+      "type": "brake-lever",
+      "manufacturer": "Magura",
+      "description": "Magura"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "SRAM",
+      "description": "SRAM PC GX Eagle 12 Spd"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM PG-1230 Eagle 11-50 12 Spd"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crankset / Rings",
+      "manufacturer": "SRAM",
+      "description": "SRAM Rival XPLR Dub Wide 165mm 46t",
+      "dimensions": {
+        "width": 165
+      }
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM GX1 Eagle AXS 12 Spd Lunar Max"
+    },
+    {
       "type": "saddle",
       "type_detail": "Seat Type",
       "description": "7000 Series Aluminum"
+    },
+    {
+      "type": "shifter",
+      "description": "Electronic Controller - SRAM AXS POD D1 2 Button"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Kojak 20x1.35 Front & 700x35 Rear",
+      "dimensions": {
+        "width": 35
+      }
     },
     {
       "type": "unknown",
@@ -106,13 +194,18 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Adjustment",
-      "description": "2.5\""
+      "type_detail": "Boom Type",
+      "description": "Adjustable"
     },
     {
       "type": "unknown",
-      "type_detail": "X-Seam",
-      "description": "41\"-47\""
+      "type_detail": "Steering Stack",
+      "description": "Hybrid Bushing/Bearing"
+    },
+    {
+      "type": "wheel",
+      "type_detail": "Wheel Set",
+      "description": "Aero Touring Rim Carbon"
     }
   ]
 }

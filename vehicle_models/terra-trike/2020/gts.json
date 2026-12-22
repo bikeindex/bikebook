@@ -35,11 +35,45 @@
       "url": "https://www.terratrike.com/product/gts-fog/",
       "url_live": true
     },
+    "2022": {
+      "original_msrp": 334900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Fog",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/terra-trike/2020/gts-2022-fog.jpg",
+          "variants": [
+            {
+              "sku": "TT800528-01",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Molten",
+          "stock_photo": "https://bikebook.bikeindex.org/terra-trike/2020/gts-molten.jpg",
+          "variants": [
+            {
+              "sku": "TT800528-02",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-49/20221208192439/https://www.terratrike.com/product/gts-fog/",
+      "url_live": false
+    },
     "2020": {}
   },
   "frame": {
     "material": "aluminum",
-    "material_detail": "7000 Series Aluminum"
+    "material_detail": "7000 Series Aluminum",
+    "bottom_bracket": {
+      "spindle": "24mm"
+    }
   },
   "wheels": [
     {
@@ -62,6 +96,20 @@
     "2-front",
     "11-rear"
   ],
+  "gearing": {
+    "front": [
+      34,
+      50
+    ],
+    "rear": [
+      11,
+      40
+    ]
+  },
+  "groupset": {
+    "manufacturer": "MicroShift",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-hydraulic",
@@ -90,7 +138,14 @@
           "width": 838
         },
         "total_weight": 17.4,
+        "rider_inseam_min": 940,
+        "rider_inseam_max": 1194,
         "extra_measurements": {
+          "gear_inches_max": 107,
+          "gear_inches_min": 20,
+          "seat_recline_max_degrees": 65,
+          "seat_recline_min_degrees": 45,
+          "seat_travel": 64,
           "track_width": 749,
           "turning_radius": 2642
         }
@@ -99,9 +154,79 @@
   ],
   "components": [
     {
+      "type": "bottom-bracket",
+      "manufacturer": "FSA",
+      "description": "FSA MegaExo"
+    },
+    {
+      "type": "brake",
+      "type_detail": "Brake Set",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Alhonga Hydraulic"
+    },
+    {
+      "type": "brake-lever",
+      "description": "Alhonga Hydraulic"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 11 Spd"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT 11-40 11 Spd"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crankset / Rings",
+      "manufacturer": "FSA",
+      "description": "FSA 170mm 34/50t",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT Double"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT 11 Spd"
+    },
+    {
       "type": "saddle",
       "type_detail": "Seat Type",
       "description": "6061 T6 Aluminum"
+    },
+    {
+      "type": "shifter",
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT Trigger"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Tryker 20x1.5 Front, Schwalbe Marathon 24x1.75 Rear"
     },
     {
       "type": "unknown",
@@ -110,18 +235,19 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Adjustment",
-      "description": "2.5\""
+      "type_detail": "Boom Type",
+      "description": "Adjustable"
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Recline",
-      "description": "45°-65°"
+      "type_detail": "Steering Stack",
+      "description": "Hybrid Bushing/Bearing"
     },
     {
-      "type": "unknown",
-      "type_detail": "X-Seam",
-      "description": "37\"-47\""
+      "type": "wheel",
+      "type_detail": "Wheel Set",
+      "manufacturer": "TerraTrike",
+      "description": "TerraTrike Black Double Wall"
     }
   ]
 }

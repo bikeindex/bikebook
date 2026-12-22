@@ -41,7 +41,10 @@
       {
         "type": "rack"
       }
-    ]
+    ],
+    "bottom_bracket": {
+      "spindle": "square taper"
+    }
   },
   "wheels": [
     {
@@ -58,6 +61,19 @@
     "1-front",
     "continuously-variable"
   ],
+  "gearing": {
+    "front": [
+      42
+    ],
+    "rear": [
+      17
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Enviolo",
+    "series": "City",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-mechanical",
@@ -91,7 +107,14 @@
           "height": 559
         },
         "total_weight": 20.2,
+        "rider_inseam_min": 940,
+        "rider_inseam_max": 1168,
         "extra_measurements": {
+          "gear_inches_max": 82,
+          "gear_inches_min": 26,
+          "seat_recline_max_degrees": 60,
+          "seat_recline_min_degrees": 40,
+          "seat_travel": 152,
           "track_width": 762,
           "turning_radius": 2159
         }
@@ -100,9 +123,75 @@
   ],
   "components": [
     {
+      "type": "bottom-bracket",
+      "description": "Square Taper"
+    },
+    {
+      "type": "brake",
+      "type_detail": "Brake Set",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Alhonga Mechanical"
+    },
+    {
+      "type": "brake-lever",
+      "manufacturer": "Promax",
+      "description": "Promax Linear Pull, Locking"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 8 Spd"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "description": "17t Cog"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crankset / Rings",
+      "description": "Shun Black 170mm 42t",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "description": "Enviolo City Hub"
+    },
+    {
+      "type": "pedals",
+      "description": "Comfort Pedal"
+    },
+    {
       "type": "saddle",
       "type_detail": "Seat Type",
       "description": "6061 T6 Aluminum"
+    },
+    {
+      "type": "shifter",
+      "description": "Enviolo Twist"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Road Cruiser 20x1.75",
+      "dimensions": {
+        "width": 44.45,
+        "diameter": 406
+      }
     },
     {
       "type": "unknown",
@@ -111,18 +200,19 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Adjustment",
-      "description": "6\""
+      "type_detail": "Boom Type",
+      "description": "Adjustable"
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Recline",
-      "description": "40°-60°"
+      "type_detail": "Steering Stack",
+      "description": "Hybrid Bushing/Bearing"
     },
     {
-      "type": "unknown",
-      "type_detail": "X-Seam",
-      "description": "37\"-46\""
+      "type": "wheel",
+      "type_detail": "Wheel Set",
+      "manufacturer": "TerraTrike",
+      "description": "TerraTrike Black Single Wall"
     }
   ]
 }

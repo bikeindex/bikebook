@@ -42,7 +42,38 @@
       "url": "https://www.terratrike.com/product/tandem-pro-sparkle-copper/",
       "url_live": true
     },
-    "2018": {}
+    "2022": {
+      "original_msrp": 824900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Sparkle Copper",
+          "colors": [
+            "orange"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/terra-trike/2018/tandem-pro.jpg",
+          "variants": [
+            {
+              "sku": "TT800229"
+            },
+            {
+              "sku": "TT800228"
+            },
+            {
+              "sku": "TT800109"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-49/20221208203139/https://www.terratrike.com/product/tandem-pro/",
+      "url_live": false
+    },
+    "2018": {
+      "original_msrp": 659900,
+      "original_msrp_currency": "USD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-13/20180320095216/https://www.terratrike.com/tandem.php",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel",
@@ -51,7 +82,10 @@
       {
         "type": "fender"
       }
-    ]
+    ],
+    "bottom_bracket": {
+      "spindle": "24mm"
+    }
   },
   "wheels": [
     {
@@ -68,6 +102,21 @@
     "3-front",
     "10-rear"
   ],
+  "gearing": {
+    "front": [
+      30,
+      42,
+      52
+    ],
+    "rear": [
+      11,
+      32
+    ]
+  },
+  "groupset": {
+    "series": "Tiagra",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-mechanical",
@@ -88,7 +137,8 @@
       "name": "Short",
       "geometry": {
         "extra_measurements": {
-          "track_width": 787
+          "gear_inches_max": 93,
+          "gear_inches_min": 18
         }
       }
     },
@@ -103,16 +153,18 @@
           "length": 3099,
           "width": 864
         },
-        "total_weight": 29,
-        "extra_measurements": {
-          "track_width": 787
-        }
+        "total_weight": 29
       }
     },
     {
-      "name": "Long",
+      "name": "Long"
+    },
+    {
+      "name": "One Size",
       "geometry": {
         "extra_measurements": {
+          "gear_inches_max": 93,
+          "gear_inches_min": 18,
           "track_width": 787
         }
       }
@@ -120,9 +172,88 @@
   ],
   "components": [
     {
+      "type": "bottom-bracket",
+      "description": "Integrated MegaExo"
+    },
+    {
+      "type": "brake",
+      "type_detail": "Brake Set",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Avid",
+      "description": "Avid BB7 Mechanical"
+    },
+    {
+      "type": "brake-lever",
+      "manufacturer": "Promax",
+      "description": "Promax Linear Pull, Locking"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 10 Spd"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT 11-32 10 Spd"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crankset / Rings",
+      "manufacturer": "FSA",
+      "description": "FSA Gossamer MegaExo 170mm 30/42/52t",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Tiagra"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT 10 Spd"
+    },
+    {
+      "type": "pedals",
+      "description": "Comfort Pedal"
+    },
+    {
       "type": "saddle",
       "type_detail": "Seat Type",
       "description": "Chromoly Steel"
+    },
+    {
+      "type": "shifter",
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT Bar End"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Marathon 20x1.5",
+      "dimensions": {
+        "width": 38.1,
+        "diameter": 406
+      }
     },
     {
       "type": "unknown",
@@ -138,6 +269,22 @@
       "type": "unknown",
       "type_detail": "Seat Recline",
       "description": "40°-70° (Rear), 50°-70° (Front)"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Boom Type",
+      "description": "Fixed (3 Sizes)"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Steering Stack",
+      "description": "Bronze Bushing & Kingpin"
+    },
+    {
+      "type": "wheel",
+      "type_detail": "Wheel Set",
+      "manufacturer": "Velocity",
+      "description": "Velocity Aeroheat"
     }
   ]
 }
