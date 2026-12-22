@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.3.0",
+  "id": "m/terra-trike/2007/power-cruiser",
+  "manufacturer": "Terra Trike",
+  "model": "Power Cruiser",
+  "model_configuration": "complete",
+  "type": "recumbent",
+  "type_detail": "tadpole",
+  "propulsion": [
+    "pedal-assist",
+    "throttle"
+  ],
+  "primary_activity": "commuting",
+  "handlebar_type": "forward",
+  "first_year": 2007,
+  "final_year": 2007,
+  "years": {
+    "2007": {
+      "original_msrp": 299900,
+      "original_msrp_currency": "USD",
+      "url": "https://web.archive.org/web/20070612165558/http://www.wizwheelz.com:80/ttpowercruiser.htm",
+      "url_live": false
+    }
+  },
+  "frame": {
+    "material": "steel",
+    "material_detail": "Chromoly Steel"
+  },
+  "motors": [
+    {
+      "drive_wheel": "rear",
+      "manufacturer": "BionX",
+      "model": "PL350",
+      "kind": "hub-drive",
+      "battery": {
+        "voltage": 36,
+        "chemistry": "li-ion"
+      },
+      "rated_power": 350,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "range_claimed": 100,
+          "levels": 4
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size"
+    }
+  ],
+  "components": [
+    {
+      "type": "ebike-battery",
+      "description": "36V Lithium-Ion"
+    },
+    {
+      "type": "ebike-motor",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "BionX",
+      "description": "BionX PL350 350W"
+    },
+    {
+      "type": "throttle",
+      "description": "Throttle Provides Full Power Without Pedaling"
+    }
+  ]
+}

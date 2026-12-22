@@ -35,7 +35,10 @@
   },
   "frame": {
     "material": "steel",
-    "material_detail": "4130 Chromoly Steel"
+    "material_detail": "4130 Chromoly Steel",
+    "bottom_bracket": {
+      "spindle": "square taper"
+    }
   },
   "wheels": [
     {
@@ -52,6 +55,20 @@
     "2-front",
     "9-rear"
   ],
+  "gearing": {
+    "front": [
+      34,
+      50
+    ],
+    "rear": [
+      11,
+      34
+    ]
+  },
+  "groupset": {
+    "manufacturer": "MicroShift",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-mechanical",
@@ -80,7 +97,14 @@
           "width": 889
         },
         "total_weight": 20.9,
+        "rider_inseam_min": 940,
+        "rider_inseam_max": 1194,
         "extra_measurements": {
+          "gear_inches_max": 110,
+          "gear_inches_min": 24,
+          "seat_recline_max_degrees": 70,
+          "seat_recline_min_degrees": 40,
+          "seat_travel": 64,
           "track_width": 787,
           "turning_radius": 2210
         }
@@ -89,9 +113,85 @@
   ],
   "components": [
     {
+      "type": "bottom-bracket",
+      "description": "Square Taper"
+    },
+    {
+      "type": "brake",
+      "type_detail": "Brake Set",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Alhonga Mechanical"
+    },
+    {
+      "type": "brake-lever",
+      "manufacturer": "Promax",
+      "description": "Promax Linear Pull, Locking"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 9 Spd"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT 11-34 9 Spd"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crankset / Rings",
+      "manufacturer": "FSA",
+      "description": "FSA Tempo 165mm 34/50t",
+      "dimensions": {
+        "length": 165
+      }
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "MicroShift",
+      "description": "microSHIFT Double"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "description": "S-Ride 9 Spd"
+    },
+    {
+      "type": "pedals",
+      "description": "Comfort Studded Pedal"
+    },
+    {
       "type": "saddle",
       "type_detail": "Seat Type",
       "description": "Chromoly Steel (Wide)"
+    },
+    {
+      "type": "shifter",
+      "description": "S-Ride Trigger"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Big Ben 24x2.15",
+      "dimensions": {
+        "width": 54.61,
+        "diameter": 507
+      }
     },
     {
       "type": "unknown",
@@ -100,18 +200,19 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Adjustment",
-      "description": "2.5\""
+      "type_detail": "Boom Type",
+      "description": "Adjustable"
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Recline",
-      "description": "40°-70°"
+      "type_detail": "Steering Stack",
+      "description": "Hybrid Bushing/Bearing"
     },
     {
-      "type": "unknown",
-      "type_detail": "X-Seam",
-      "description": "37\"-47\""
+      "type": "wheel",
+      "type_detail": "Wheel Set",
+      "manufacturer": "TerraTrike",
+      "description": "TerraTrike Black Double Wall"
     }
   ]
 }

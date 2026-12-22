@@ -28,11 +28,25 @@
       "url": "https://www.terratrike.com/product/rover-tandem-habanero/",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 350000,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Habanero",
+          "stock_photo": "https://bikebook.bikeindex.org/terra-trike/2024/rover-tandem.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-46/20241103201549/https://www.terratrike.com/product/rover-tandem-habanero/",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel",
-    "material_detail": "Hi-Tensile Steel"
+    "material_detail": "Hi-Tensile Steel",
+    "bottom_bracket": {
+      "spindle": "square taper"
+    }
   },
   "wheels": [
     {
@@ -49,6 +63,19 @@
     "1-front",
     "continuously-variable"
   ],
+  "gearing": {
+    "front": [
+      34
+    ],
+    "rear": [
+      17
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Enviolo",
+    "series": "Heavy Duty",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-mechanical",
@@ -77,7 +104,16 @@
           "width": 838
         },
         "total_weight": 31.8,
+        "rider_inseam_min": 813,
+        "rider_inseam_max": 1194,
         "extra_measurements": {
+          "gear_inches_max": 71,
+          "gear_inches_min": 19,
+          "seat_recline_max_degrees": 65,
+          "seat_recline_min_degrees": 50,
+          "seat_travel": 292,
+          "stoker_rider_inseam_max": 1067,
+          "stoker_rider_inseam_min": 902,
           "track_width": 756,
           "turning_radius": 4953
         }
@@ -86,9 +122,75 @@
   ],
   "components": [
     {
+      "type": "bottom-bracket",
+      "description": "Square Taper"
+    },
+    {
+      "type": "brake",
+      "type_detail": "Brake Set",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Alhonga Mechanical"
+    },
+    {
+      "type": "brake-lever",
+      "manufacturer": "Promax",
+      "description": "Promax Linear Pull, Locking"
+    },
+    {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 8 Spd"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "description": "17t Cog"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crankset / Rings",
+      "description": "Lasco IPS 170mm 34t Front & 170mm 32/34t Rear",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "hub",
+      "position": [
+        "rear"
+      ],
+      "description": "Enviolo Heavy Duty Hub"
+    },
+    {
+      "type": "pedals",
+      "description": "Comfort Pedal"
+    },
+    {
       "type": "saddle",
       "type_detail": "Seat Type",
       "description": "Chromoly Steel"
+    },
+    {
+      "type": "shifter",
+      "description": "Enviolo Twist"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Road Cruiser 20x1.75",
+      "dimensions": {
+        "width": 44.45,
+        "diameter": 406
+      }
     },
     {
       "type": "unknown",
@@ -97,18 +199,19 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Adjustment",
-      "description": "11.5\""
+      "type_detail": "Boom Type",
+      "description": "Adjustable"
     },
     {
       "type": "unknown",
-      "type_detail": "Seat Recline",
-      "description": "50°-65°"
+      "type_detail": "Steering Stack",
+      "description": "Nylon Bushing"
     },
     {
-      "type": "unknown",
-      "type_detail": "X-Seam",
-      "description": "32\"-47\" (captain) / 35.5\"-42\" (stoker)"
+      "type": "wheel",
+      "type_detail": "Wheel Set",
+      "manufacturer": "TerraTrike",
+      "description": "TerraTrike Black Single Wall"
     }
   ]
 }
