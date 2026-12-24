@@ -13,7 +13,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "Attaches to nearly any adult bike!\n\nKEY FEATURES:",
+  "description": "Attaches to nearly any adult bike!",
   "first_year": 2023,
   "final_year": 2023,
   "years": {
@@ -79,9 +79,24 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 48
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 14.5,
+        "rider_height_min": 1346,
+        "rider_height_max": 1524,
+        "rider_inseam_min": 483,
+        "rider_inseam_max": 635,
+        "rider_age_min": 7,
+        "rider_age_max": 13
+      }
     }
   ],
   "components": [
@@ -102,12 +117,8 @@
       "description": "Padded Saddle"
     },
     {
-      "type": "seatpost-clamp",
+      "type": "seatpost",
       "description": "Quick Release Adjustable Seat Post"
-    },
-    {
-      "type": "spokes",
-      "description": "Steel Wheel with Stainless Steel Spokes"
     },
     {
       "type": "stem",
@@ -124,6 +135,10 @@
     {
       "type": "unknown",
       "description": "SyncLink Attachment System Attaches to Most Bikes"
+    },
+    {
+      "type": "wheel",
+      "description": "Steel Wheel with Stainless Steel Spokes"
     }
   ]
 }

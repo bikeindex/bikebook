@@ -13,7 +13,7 @@
   "target_riders": [
     "woman"
   ],
-  "description": "The cruiser of your dreams!\n\nDiscover the ultimate beach cruising experience with the 26\" Kent Innsbruck cruiser Bike. Featuring a step-thru aluminum frame with an integrated rear rack, this bike is rust-resistant, lightweight & nimble. The coaster brakes are easy to use, just pedal backwards to stop. The classic-looking cruiser tires are smooth and provide a comfortable ride. With a single speed drivetrain, you can keep it simple and enjoy the ride. The seat, stem and handlebar are quickly adjustable so you can find the perfect riding position. The front storage basket and rear rack provide practical storage solutions while the cup holder keeps your drink within reach. Pack up your essentials and hit the beach with the Kent Innsbruck Beach Cruiser Bike!\n\nKEY FEATURES:",
+  "description": "The cruiser of your dreams!\n\nDiscover the ultimate beach cruising experience with the 26\" Kent Innsbruck cruiser Bike. Featuring a step-thru aluminum frame with an integrated rear rack, this bike is rust-resistant, lightweight & nimble. The coaster brakes are easy to use, just pedal backwards to stop. The classic-looking cruiser tires are smooth and provide a comfortable ride. With a single speed drivetrain, you can keep it simple and enjoy the ride. The seat, stem and handlebar are quickly adjustable so you can find the perfect riding position. The front storage basket and rear rack provide practical storage solutions while the cup holder keeps your drink within reach. Pack up your essentials and hit the beach with the Kent Innsbruck Beach Cruiser Bike!",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -79,9 +79,23 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 18.1,
+        "rider_height_min": 1600,
+        "rider_height_max": 1829,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
+        "rider_age_min": 13
+      }
     }
   ],
   "components": [
@@ -120,10 +134,6 @@
       "description": "Adjustable Stem & Handlebar"
     },
     {
-      "type": "handlebar",
-      "description": "Handlebar Mounted Cup Holder with Phone Slot"
-    },
-    {
       "type": "saddle",
       "description": "Deluxe Padded Saddle"
     },
@@ -141,6 +151,10 @@
       "dimensions": {
         "diameter": 559
       }
+    },
+    {
+      "type": "water-bottle-cage",
+      "description": "Handlebar Mounted Cup Holder with Phone Slot"
     },
     {
       "type": "wheel",

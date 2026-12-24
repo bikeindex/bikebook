@@ -14,7 +14,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "Your little girl will love this bike!\n\nEquipped with a powder blue tig-welded steel cruiser frame and durable steel fork, this bike is tough and adorable. The hand brakes are easy-to-use, as is the rear coaster brake - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. Pretty pink tires and a handlebar mounted bag add to the functionality and fun. The 18\" Kent Love as cute as it gets!\n\nKEY FEATURES:",
+  "description": "Your little girl will love this bike!\n\nEquipped with a powder blue tig-welded steel cruiser frame and durable steel fork, this bike is tough and adorable. The hand brakes are easy-to-use, as is the rear coaster brake - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. Pretty pink tires and a handlebar mounted bag add to the functionality and fun. The 18\" Kent Love as cute as it gets!",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -58,15 +58,37 @@
   ],
   "brakes": [
     {
+      "type": "caliper",
+      "position": [
+        "front",
+        "rear"
+      ]
+    },
+    {
       "type": "coaster-brake",
       "position": [
         "rear"
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 41
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 12.7,
+        "rider_height_min": 1067,
+        "rider_height_max": 1321,
+        "rider_inseam_min": 457,
+        "rider_inseam_max": 610,
+        "rider_age_min": 5,
+        "rider_age_max": 8
+      }
     }
   ],
   "components": [

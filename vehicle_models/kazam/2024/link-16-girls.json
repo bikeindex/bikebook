@@ -14,7 +14,7 @@
     "kid",
     "woman"
   ],
-  "description": "Riding together is better with the Kazam Link trailer bike!\n\nEasily attaching to most adult bicycles, this unique trailer also folds for easy storage and transport. Featuring a durable steel frame, adjustable seat post, and safety accessories, this trailer bike is sure to be a fun time for both parent and child! Perfect for ages 4-6.\n\nKEY FEATURES:",
+  "description": "Riding together is better with the Kazam Link trailer bike!\n\nEasily attaching to most adult bicycles, this unique trailer also folds for easy storage and transport. Featuring a durable steel frame, adjustable seat post, and safety accessories, this trailer bike is sure to be a fun time for both parent and child! Perfect for ages 4-6.",
   "first_year": 2024,
   "final_year": 2025,
   "years": {
@@ -101,11 +101,23 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 10
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 3.2
+        "total_weight": 3.2,
+        "rider_height_min": 965,
+        "rider_height_max": 1219,
+        "rider_inseam_min": 406,
+        "rider_inseam_max": 559,
+        "rider_age_min": 4,
+        "rider_age_max": 6
       }
     }
   ],
@@ -127,12 +139,8 @@
       "description": "Padded Saddle"
     },
     {
-      "type": "seatpost-clamp",
+      "type": "seatpost",
       "description": "Quick Release Adjustable Seat Post"
-    },
-    {
-      "type": "spokes",
-      "description": "Steel Wheel with Stainless Steel Spokes"
     },
     {
       "type": "stem",
@@ -149,6 +157,10 @@
     {
       "type": "unknown",
       "description": "SyncLink Attachment System Attaches to Most Bikes"
+    },
+    {
+      "type": "wheel",
+      "description": "Steel Wheel with Stainless Steel Spokes"
     }
   ]
 }

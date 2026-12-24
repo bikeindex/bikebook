@@ -13,7 +13,7 @@
   "target_riders": [
     "woman"
   ],
-  "description": "Ride the Wave of electric bikes!\n\nExperience the joy of leisurely rides with the 700c Vitesse Wave, the perfect cruiser electric bicycle designed for comfort and style. With its lightweight aluminum frame and integrated 36V battery, the Vitesse Wave offers a sleek and weather resistant design. It features a convenient front storage basket, rear cargo rack, and full coverage fenders, making it ideal for relaxed, carefree journeys or grocery store trips. The 250-watt rear hub motor provides smooth pedal-assisted power, engaging when you pedal and stopping when you do. The easy-to-read LED display controller allows you to manage speed settings and monitor battery levels effortlessly. Equipped with alloy linear side pull brakes for reliable stopping power, and a single-speed drivetrain for simplicity and low maintenance, the Vitesse Wave offers a comfortable riding experience. The electric-assisted range of up to 40 miles and a battery life of up to 6 hours will keep you cruising longer. Recharging is quick and simple, taking just 4-6 hours to reach 100%, with a battery lifespan of up to 1000 charge cycles. Embrace the relaxed, fun-loving spirit of the 700c Vitesse Wave.\n\nKEY FEATURES:",
+  "description": "Ride the Wave of electric bikes!\n\nExperience the joy of leisurely rides with the 700c Vitesse Wave, the perfect cruiser electric bicycle designed for comfort and style. With its lightweight aluminum frame and integrated 36V battery, the Vitesse Wave offers a sleek and weather resistant design. It features a convenient front storage basket, rear cargo rack, and full coverage fenders, making it ideal for relaxed, carefree journeys or grocery store trips. The 250-watt rear hub motor provides smooth pedal-assisted power, engaging when you pedal and stopping when you do. The easy-to-read LED display controller allows you to manage speed settings and monitor battery levels effortlessly. Equipped with alloy linear side pull brakes for reliable stopping power, and a single-speed drivetrain for simplicity and low maintenance, the Vitesse Wave offers a comfortable riding experience. The electric-assisted range of up to 40 miles and a battery life of up to 6 hours will keep you cruising longer. Recharging is quick and simple, taking just 4-6 hours to reach 100%, with a battery lifespan of up to 1000 charge cycles. Embrace the relaxed, fun-loving spirit of the 700c Vitesse Wave.",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -80,7 +80,8 @@
       "kind": "hub-drive",
       "battery": {
         "capacity": 252,
-        "voltage": 36
+        "voltage": 36,
+        "charging_time": 360
       },
       "rated_power": 250,
       "operating_modes": [
@@ -96,11 +97,22 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 20.4
+        "total_weight": 20.4,
+        "rider_height_min": 1575,
+        "rider_height_max": 1778,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
+        "rider_age_min": 14
       }
     }
   ],
@@ -111,6 +123,11 @@
         "front"
       ],
       "description": "Front Storage Basket"
+    },
+    {
+      "type": "bellnoisemaker",
+      "type_detail": "Bell",
+      "description": "Handlebar Mounted Bell"
     },
     {
       "type": "brake",
@@ -151,10 +168,6 @@
     {
       "type": "gripstape",
       "description": "Padded Faux Leather Grips"
-    },
-    {
-      "type": "handlebar",
-      "description": "Handlebar Mounted Bell"
     },
     {
       "type": "rack",

@@ -13,7 +13,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "The 12\" Kazam v2s is the perfect intro to riding for your little one! Featuring a sturdy steel frame & fork, air tires, and our patented footrest, your child will have a blast learning how to ride as they push along on this colorful balance bike. No more training wheels!\n\nKEY FEATURES:",
+  "description": "The 12\" Kazam v2s is the perfect intro to riding for your little one! Featuring a sturdy steel frame & fork, air tires, and our patented footrest, your child will have a blast learning how to ride as they push along on this colorful balance bike. No more training wheels!",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -66,11 +66,23 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 23
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 4.5
+        "total_weight": 4.5,
+        "rider_height_min": 711,
+        "rider_height_max": 1041,
+        "rider_inseam_min": 381,
+        "rider_inseam_max": 457,
+        "rider_age_min": 2,
+        "rider_age_max": 4
       }
     }
   ],
@@ -92,12 +104,8 @@
       "description": "Padded Saddle"
     },
     {
-      "type": "seatpost-clamp",
+      "type": "seatpost",
       "description": "Quick Release Adjustable Seat Post"
-    },
-    {
-      "type": "spokes",
-      "description": "Steel Wheels with Stainless Steel Spokes"
     },
     {
       "type": "tire",
@@ -110,6 +118,10 @@
     {
       "type": "unknown",
       "description": "Foot Rest for Proper Riding Position"
+    },
+    {
+      "type": "wheel",
+      "description": "Steel Wheels with Stainless Steel Spokes"
     }
   ]
 }

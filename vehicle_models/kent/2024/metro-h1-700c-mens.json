@@ -12,7 +12,7 @@
   "primary_activity": "mtb-trail-all-mountain",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/kent/2024/metro-h1-700c-mens.jpg",
-  "description": "Sleek style and performance!\n\nThe METRO Bicycles H1 is a reliable, versatile bike that can handle everything from leisurely neighborhood rides to daily commutes and light trails. Equipped with a lightweight aluminum frame and fork, this hybrid bike is built for speed, durability, making it perfect for daily use. The 8 speed Microshift drivetrain provides plenty of gearing range and the trigger shifters are smooth, precise and easy to use. The mechanical disc brakes provide top-notch stopping power, even in wet or slippery conditions. 700c x 40mm hybrid tires provide a smooth ride on nearly any surface, from pavement to dirt and gravel, and the lightweight alloy wheels offer a nimble riding experience. Whether you're commuting to work, running errands around town, or hitting the trails for a weekend adventure, the 700c METRO Bicycles H1 might just be the ultimate hybrid bike.\n\nKEY FEATURES:",
+  "description": "Sleek style and performance!\n\nThe METRO Bicycles H1 is a reliable, versatile bike that can handle everything from leisurely neighborhood rides to daily commutes and light trails. Equipped with a lightweight aluminum frame and fork, this hybrid bike is built for speed, durability, making it perfect for daily use. The 8 speed Microshift drivetrain provides plenty of gearing range and the trigger shifters are smooth, precise and easy to use. The mechanical disc brakes provide top-notch stopping power, even in wet or slippery conditions. 700c x 40mm hybrid tires provide a smooth ride on nearly any surface, from pavement to dirt and gravel, and the lightweight alloy wheels offer a nimble riding experience. Whether you're commuting to work, running errands around town, or hitting the trails for a weekend adventure, the 700c METRO Bicycles H1 might just be the ultimate hybrid bike.",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -62,6 +62,9 @@
     "8-rear"
   ],
   "groupset": {
+    "manufacturer": "MicroShift",
+    "series": "Mezzo",
+    "description": "Microshift Mezzo 8 Speed",
     "electronic": false
   },
   "brakes": [
@@ -73,12 +76,19 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "Small",
       "geometry": {
         "rider_height_min": 1575,
-        "rider_height_max": 1676
+        "rider_height_max": 1676,
+        "rider_age_min": 14
       }
     },
     {
@@ -86,14 +96,16 @@
       "geometry": {
         "total_weight": 12.7,
         "rider_height_min": 1651,
-        "rider_height_max": 1778
+        "rider_height_max": 1778,
+        "rider_age_min": 14
       }
     },
     {
       "name": "Large",
       "geometry": {
         "rider_height_min": 1727,
-        "rider_height_max": 1829
+        "rider_height_max": 1829,
+        "rider_age_min": 14
       }
     }
   ],
@@ -136,11 +148,6 @@
       "dimensions": {
         "diameter": 622
       }
-    },
-    {
-      "type": "unknown",
-      "manufacturer": "MicroShift",
-      "description": "Microshift Mezzo 8 Speed Drivetrain"
     },
     {
       "type": "wheel",

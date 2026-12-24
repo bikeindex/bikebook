@@ -12,7 +12,7 @@
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/ozark-trail/2023/vibe-27-5.jpg",
-  "description": "Hit the trails on a hardtail!\n\nThe ultimate hardtail mountain bike for thrill-seekers and adventurers alike! With its high-quality features, this bike is guaranteed to elevate your riding experience to new heights. The Vibe's lightweight formed aluminum frame boasts a tapered head tube and internally routed cables, ensuring a sleek and smooth ride. The SR Suntour XCM30 front suspension fork has 100mm of travel, and provides unparalleled control and stability on even the roughest terrain. The front and rear mechanical disc brakes offer reliable stopping power no matter the conditions. Thanks to the height-adjustable seat post with quick release, you can easily customize your ride to fit your body perfectly. The 8 speed Microshift drivetrain provides plenty of gearing range and is equipped with smooth trigger shifters. The lightweight aluminum wheels are nimble and rust resistant, and the knobby MTB tires provide superior traction and control. Whether you're an experienced mountain biker or just starting out, the Ozark Trail® Vibe is the perfect bike for your next outdoor adventure.\n\nKEY FEATURES:",
+  "description": "Hit the trails on a hardtail!\n\nThe ultimate hardtail mountain bike for thrill-seekers and adventurers alike! With its high-quality features, this bike is guaranteed to elevate your riding experience to new heights. The Vibe's lightweight formed aluminum frame boasts a tapered head tube and internally routed cables, ensuring a sleek and smooth ride. The SR Suntour XCM30 front suspension fork has 100mm of travel, and provides unparalleled control and stability on even the roughest terrain. The front and rear mechanical disc brakes offer reliable stopping power no matter the conditions. Thanks to the height-adjustable seat post with quick release, you can easily customize your ride to fit your body perfectly. The 8 speed Microshift drivetrain provides plenty of gearing range and is equipped with smooth trigger shifters. The lightweight aluminum wheels are nimble and rust resistant, and the knobby MTB tires provide superior traction and control. Whether you're an experienced mountain biker or just starting out, the Ozark Trail® Vibe is the perfect bike for your next outdoor adventure.",
   "first_year": 2023,
   "years": {
     "2026": {
@@ -136,6 +136,8 @@
     "8-rear"
   ],
   "groupset": {
+    "manufacturer": "MicroShift",
+    "description": "8 Speed Microshift",
     "electronic": false
   },
   "brakes": [
@@ -147,18 +149,42 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
-      "name": "Small"
+      "name": "Small",
+      "geometry": {
+        "rider_height_min": 1524,
+        "rider_height_max": 1676,
+        "rider_inseam_min": 711,
+        "rider_inseam_max": 889,
+        "rider_age_min": 14
+      }
     },
     {
       "name": "Medium",
       "geometry": {
-        "total_weight": 16.8
+        "total_weight": 16.8,
+        "rider_height_min": 1600,
+        "rider_height_max": 1727,
+        "rider_inseam_min": 711,
+        "rider_inseam_max": 889,
+        "rider_age_min": 14
       }
     },
     {
-      "name": "Large"
+      "name": "Large",
+      "geometry": {
+        "rider_height_min": 1753,
+        "rider_inseam_min": 711,
+        "rider_inseam_max": 889,
+        "rider_age_min": 14
+      }
     }
   ],
   "components": [

@@ -12,7 +12,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "Learn to balance and ride!\n\nKEY FEATURES:",
+  "description": "Learn to balance and ride!",
   "first_year": 2023,
   "final_year": 2023,
   "years": {
@@ -73,9 +73,24 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 23
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 9.1,
+        "rider_height_min": 610,
+        "rider_height_max": 864,
+        "rider_inseam_min": 381,
+        "rider_inseam_max": 457,
+        "rider_age_min": 2,
+        "rider_age_max": 4
+      }
     }
   ],
   "components": [
@@ -96,12 +111,8 @@
       "description": "Padded Saddle"
     },
     {
-      "type": "seatpost-clamp",
+      "type": "seatpost",
       "description": "Quick Release Adjustable Seat Post"
-    },
-    {
-      "type": "spokes",
-      "description": "Steel Wheels with Stainless Steel Spokes"
     },
     {
       "type": "tire",
@@ -114,6 +125,10 @@
     {
       "type": "unknown",
       "description": "Foot Rest for Proper Riding Position"
+    },
+    {
+      "type": "wheel",
+      "description": "Steel Wheels with Stainless Steel Spokes"
     }
   ]
 }

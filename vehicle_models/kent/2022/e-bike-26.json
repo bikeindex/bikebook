@@ -12,7 +12,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/kent/2022/e-bike-26.jpg",
-  "description": "Electrify your next ride!\n\nA sleek combination of style, comfort and power. A lightweight formed aluminum frame provides an effortless and enjoyable ride, and the 8 speed Shimano drivetrain with twist shifter gives you the freedom to tackle most terrains. Stay clean and dry with the front & rear fenders, and feel confident and in control with the front & rear disc brakes. The adjustable saddle, stem & handlebar allow you to find the perfect fit, and the smooth cruiser tires provide a comfortable ride on any surface. The lightweight double-wall alloy wheels are strong and rust resistant, and the rear cargo rack allows you to bring along everything you need for a day out on the town.The 36V 350 watt motor provides the power you need to tackle any challenge, and the handlebar mounted display controller offers 3 distinct power modes. The lithium ion 10.4Ah battery is removable and secured with a key, allowing you to charge while not installed on the bike. The 26\" Kent E-Cruiser bike is perfect for casual rides, commuting and more!\n\nKEY FEATURES:",
+  "description": "Electrify your next ride!\n\nA sleek combination of style, comfort and power. A lightweight formed aluminum frame provides an effortless and enjoyable ride, and the 8 speed Shimano drivetrain with twist shifter gives you the freedom to tackle most terrains. Stay clean and dry with the front & rear fenders, and feel confident and in control with the front & rear disc brakes. The adjustable saddle, stem & handlebar allow you to find the perfect fit, and the smooth cruiser tires provide a comfortable ride on any surface. The lightweight double-wall alloy wheels are strong and rust resistant, and the rear cargo rack allows you to bring along everything you need for a day out on the town.The 36V 350 watt motor provides the power you need to tackle any challenge, and the handlebar mounted display controller offers 3 distinct power modes. The lithium ion 10.4Ah battery is removable and secured with a key, allowing you to charge while not installed on the bike. The 26\" Kent E-Cruiser bike is perfect for casual rides, commuting and more!",
   "first_year": 2022,
   "final_year": 2024,
   "years": {
@@ -101,23 +101,41 @@
       "drive_wheel": "rear",
       "kind": "hub-drive",
       "battery": {
+        "capacity": 374,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "charging_time": 360
       },
       "rated_power": 350,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 64,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
     }
   ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 22.2
+        "total_weight": 22.2,
+        "rider_height_min": 1600,
+        "rider_height_max": 1829,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
+        "rider_age_min": 14
       }
     }
   ],

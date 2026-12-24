@@ -10,7 +10,7 @@
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
-  "description": "Washed in the ocean, dried in the sun!\n\nMade with comfort in mind, this bike features a durable tig welded steel frame and integrated rear rack, painted in a beautiful wood grain finish. With a 7-speed drivetrain and twist shifter, you can easily navigate any terrain. The height adjustable saddle with quick release and adjustable stem & handlebar ensure a perfect fit. Stay dry with the front & rear fenders with integrated rear reflector and carry everything your need with the front storage basket front basket. Honk your parrot horn, grab your shades, pop open a cold one with the frame mounted bottle opener. Set out for a day of adventure with the 26\" Margaritaville® Driftwood beach cruiser!\n\nKEY FEATURES:",
+  "description": "Washed in the ocean, dried in the sun!\n\nMade with comfort in mind, this bike features a durable tig welded steel frame and integrated rear rack, painted in a beautiful wood grain finish. With a 7-speed drivetrain and twist shifter, you can easily navigate any terrain. The height adjustable saddle with quick release and adjustable stem & handlebar ensure a perfect fit. Stay dry with the front & rear fenders with integrated rear reflector and carry everything your need with the front storage basket front basket. Honk your parrot horn, grab your shades, pop open a cold one with the frame mounted bottle opener. Set out for a day of adventure with the 26\" Margaritaville® Driftwood beach cruiser!",
   "first_year": 2023,
   "final_year": 2023,
   "years": {
@@ -74,9 +74,23 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 18.1,
+        "rider_height_min": 1600,
+        "rider_height_max": 1829,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
+        "rider_age_min": 13
+      }
     }
   ],
   "components": [
@@ -86,6 +100,11 @@
         "front"
       ],
       "description": "Front Storage Basket"
+    },
+    {
+      "type": "bellnoisemaker",
+      "type_detail": "Bell",
+      "description": "Handlebar Mounted Parrot Horn"
     },
     {
       "type": "brake",
@@ -122,10 +141,6 @@
     {
       "type": "handlebar",
       "description": "Adjustable Stem & Handlebar"
-    },
-    {
-      "type": "handlebar",
-      "description": "Handlebar Mounted Parrot Horn"
     },
     {
       "type": "saddle",

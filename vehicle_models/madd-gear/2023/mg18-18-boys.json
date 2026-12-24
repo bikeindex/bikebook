@@ -81,6 +81,18 @@
         "front",
         "rear"
       ]
+    },
+    {
+      "type": "coaster-brake",
+      "position": [
+        "rear"
+      ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 41
     }
   ],
   "sizes": [
@@ -88,6 +100,10 @@
       "name": "One Size",
       "geometry": {
         "total_weight": 12.7,
+        "rider_height_min": 1067,
+        "rider_height_max": 1321,
+        "rider_inseam_min": 457,
+        "rider_inseam_max": 610,
         "rider_age_min": 4,
         "rider_age_max": 6
       }
@@ -128,10 +144,6 @@
     {
       "type": "training-wheels",
       "description": "Removeable and adjustable training wheels"
-    },
-    {
-      "type": "unknown",
-      "description": "Durable steel frame in black and green"
     }
   ]
 }

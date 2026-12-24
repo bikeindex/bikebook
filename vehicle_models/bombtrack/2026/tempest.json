@@ -162,16 +162,27 @@
         "handlebar_width": 406,
         "stem_length": 90,
         "crank_length": 170,
+        "seatpost_length": 350,
         "total_weight": 10.2,
         "frame_weight": 2.11,
         "fork_weight": 0.53,
         "extra_measurements": {
           "bar_end_width": 420,
+          "chainline": 44.5,
+          "chainring_offset": 0,
+          "erd": 585,
+          "fork_steerer_inner_diameter": 23.6,
+          "frame_thickness_rear_brake_mount": 10,
+          "front_hub_pcd": 58,
           "handlebar_backsweep": 6,
           "handlebar_drop": 128,
           "handlebar_flare": 3,
           "handlebar_reach": 77,
-          "q_factor": 148
+          "headset_crown_race_angle_degrees": 45,
+          "q_factor": 148,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 0,
+          "stem_angle_degrees": -6
         }
       }
     },
@@ -196,13 +207,24 @@
         "handlebar_width": 426,
         "stem_length": 100,
         "crank_length": 175,
+        "seatpost_length": 350,
         "extra_measurements": {
           "bar_end_width": 440,
+          "chainline": 44.5,
+          "chainring_offset": 0,
+          "erd": 585,
+          "fork_steerer_inner_diameter": 23.6,
+          "frame_thickness_rear_brake_mount": 10,
+          "front_hub_pcd": 58,
           "handlebar_backsweep": 6,
           "handlebar_drop": 128,
           "handlebar_flare": 3,
           "handlebar_reach": 77,
-          "q_factor": 148
+          "headset_crown_race_angle_degrees": 45,
+          "q_factor": 148,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 0,
+          "stem_angle_degrees": -6
         }
       }
     }
@@ -262,19 +284,6 @@
       "description": "Shimano 105 hydraulic disc brakes"
     },
     {
-      "type": "brake",
-      "type_detail": "Frame thickness rear brake mount",
-      "position": [
-        "rear"
-      ],
-      "description": "10 mm"
-    },
-    {
-      "type": "brake-lever",
-      "manufacturer": "Shimano",
-      "description": "Shimano 105 ST-R7120 STI hydraulic"
-    },
-    {
       "type": "brake-rotor",
       "position": [
         "front",
@@ -297,11 +306,6 @@
       "description": "Shimano 105, 12-speed, 50 / 34 T"
     },
     {
-      "type": "chainrings",
-      "type_detail": "Chainring offset",
-      "description": "0 mm"
-    },
-    {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
@@ -321,11 +325,6 @@
       "type": "crankset",
       "manufacturer": "Shimano",
       "description": "Shimano 105 FC-R7100, hollow forged aluminium crank, 24 mm spindle"
-    },
-    {
-      "type": "crankset",
-      "type_detail": "Crankarm",
-      "description": "XS 165 mm S - M 170 mm L 175 mm"
     },
     {
       "type": "crankset",
@@ -360,11 +359,6 @@
       "description": "Full carbon, TA, 1.1/2'' - 1.1/8''"
     },
     {
-      "type": "fork",
-      "type_detail": "Fork steerer inner diameter",
-      "description": "23.6 mm"
-    },
-    {
       "type": "gripstape",
       "type_detail": "Bar Tape",
       "manufacturer": "Bombtrack",
@@ -391,11 +385,6 @@
     },
     {
       "type": "headset",
-      "type_detail": "Headset crown race angle",
-      "description": "45°"
-    },
-    {
-      "type": "headset",
       "type_detail": "Headset spacers",
       "description": "1 x 10 mm, 2 x 5 mm"
     },
@@ -412,22 +401,6 @@
         "rear"
       ],
       "description": "Seido Tau sealed hub, HG driver, 6-bolt disc"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Front hub PCD",
-      "position": [
-        "front"
-      ],
-      "description": "58 mm"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Rear hub PCD",
-      "position": [
-        "rear"
-      ],
-      "description": "58 mm"
     },
     {
       "type": "hub",
@@ -472,7 +445,7 @@
     {
       "type": "saddle",
       "type_detail": "Seat",
-      "description": "Seido Course seat"
+      "description": "Seido Course saddle"
     },
     {
       "type": "seatpost",
@@ -480,19 +453,6 @@
       "dimensions": {
         "length": 350,
         "diameter": 27.2
-      }
-    },
-    {
-      "type": "seatpost",
-      "type_detail": "Seat post offset",
-      "description": "0 mm"
-    },
-    {
-      "type": "seatpost",
-      "type_detail": "Seat post length",
-      "description": "350 mm",
-      "dimensions": {
-        "length": 350
       }
     },
     {
@@ -506,8 +466,9 @@
     },
     {
       "type": "shift-and-brake-lever",
+      "type_detail": "Brake levers",
       "manufacturer": "Shimano",
-      "description": "Shimano 105 ST-R7120 STI 2x12"
+      "description": "Shimano 105 ST-R7120 STI hydraulic"
     },
     {
       "type": "spokes",
@@ -519,30 +480,8 @@
       "description": "28 / 28"
     },
     {
-      "type": "spokes",
-      "type_detail": "Spoke count (front/ rear)",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "28 / 28"
-    },
-    {
       "type": "stem",
       "description": "Seido Meander forged aluminium stem, -6°",
-      "angles": {
-        "angle": -6
-      }
-    },
-    {
-      "type": "stem",
-      "type_detail": "Stem length",
-      "description": "XS - S 80 mm M 90 mm L 100 mm"
-    },
-    {
-      "type": "stem",
-      "type_detail": "Stem angle",
-      "description": "-6°",
       "angles": {
         "angle": -6
       }
@@ -574,16 +513,6 @@
       "type": "unknown",
       "type_detail": "ISO testing standard",
       "description": "Road"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Chainline",
-      "description": "44.5 mm"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "ERD",
-      "description": "585 mm"
     }
   ]
 }

@@ -169,12 +169,23 @@
         "handlebar_width": 406,
         "stem_length": 90,
         "crank_length": 170,
+        "seatpost_length": 400,
         "extra_measurements": {
           "bar_end_width": 420,
+          "chainline": 44.5,
+          "chainring_offset": 0,
+          "erd": 585,
+          "fork_steerer_inner_diameter": 23.6,
+          "frame_thickness_rear_brake_mount": 20,
+          "front_hub_pcd": 58,
           "handlebar_backsweep": 6,
           "handlebar_drop": 128,
           "handlebar_flare": 3,
-          "handlebar_reach": 77
+          "handlebar_reach": 77,
+          "headset_crown_race_angle_degrees": 45,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 0,
+          "stem_angle_degrees": -7
         }
       }
     },
@@ -199,15 +210,26 @@
         "handlebar_width": 406,
         "stem_length": 90,
         "crank_length": 170,
+        "seatpost_length": 400,
         "total_weight": 10.2,
         "frame_weight": 1.885,
         "fork_weight": 0.5,
         "extra_measurements": {
           "bar_end_width": 420,
+          "chainline": 44.5,
+          "chainring_offset": 0,
+          "erd": 585,
+          "fork_steerer_inner_diameter": 23.6,
+          "frame_thickness_rear_brake_mount": 20,
+          "front_hub_pcd": 58,
           "handlebar_backsweep": 6,
           "handlebar_drop": 128,
           "handlebar_flare": 3,
-          "handlebar_reach": 77
+          "handlebar_reach": 77,
+          "headset_crown_race_angle_degrees": 45,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 0,
+          "stem_angle_degrees": -7
         }
       }
     },
@@ -231,13 +253,23 @@
         "fork_length_a2c": 385,
         "handlebar_width": 426,
         "stem_length": 100,
-        "crank_length": 175,
+        "seatpost_length": 400,
         "extra_measurements": {
           "bar_end_width": 440,
+          "chainline": 44.5,
+          "chainring_offset": 0,
+          "erd": 585,
+          "fork_steerer_inner_diameter": 23.6,
+          "frame_thickness_rear_brake_mount": 20,
+          "front_hub_pcd": 58,
           "handlebar_backsweep": 6,
           "handlebar_drop": 128,
           "handlebar_flare": 3,
-          "handlebar_reach": 77
+          "handlebar_reach": 77,
+          "headset_crown_race_angle_degrees": 45,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 0,
+          "stem_angle_degrees": -7
         }
       }
     }
@@ -297,19 +329,6 @@
       "description": "Shimano Tiagra BR-4770 hydraulic disc brakes"
     },
     {
-      "type": "brake",
-      "type_detail": "Frame thickness rear brake mount",
-      "position": [
-        "rear"
-      ],
-      "description": "20 mm"
-    },
-    {
-      "type": "brake-lever",
-      "manufacturer": "Shimano",
-      "description": "Shimano Tiagra ST-4720 STI hydraulic"
-    },
-    {
       "type": "brake-rotor",
       "position": [
         "front",
@@ -327,11 +346,6 @@
       "type": "chainrings",
       "manufacturer": "Shimano",
       "description": "Shimano Tiagra, 50 T / 34 T"
-    },
-    {
-      "type": "chainrings",
-      "type_detail": "Chainring offset",
-      "description": "0 mm"
     },
     {
       "type": "cogcassettefreewheel",
@@ -379,11 +393,6 @@
       "description": "Seido Banjo full carbon, TA, 1.1/2'' - 1.1/8'', 180 mm max rotor size, lowrider rack compatible, internal hub dynamo cable routing"
     },
     {
-      "type": "fork",
-      "type_detail": "Fork steerer inner diameter",
-      "description": "23.6 mm"
-    },
-    {
       "type": "gripstape",
       "type_detail": "Bar Tape",
       "manufacturer": "Bombtrack",
@@ -410,11 +419,6 @@
     },
     {
       "type": "headset",
-      "type_detail": "Headset crown race angle",
-      "description": "45°"
-    },
-    {
-      "type": "headset",
       "type_detail": "Headset spacers",
       "description": "1 x 10 mm, 2 x 5 mm"
     },
@@ -431,22 +435,6 @@
         "rear"
       ],
       "description": "Seido Tau sealed hub, HG driver, 6-bolt disc"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Front hub PCD",
-      "position": [
-        "front"
-      ],
-      "description": "58 mm"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Rear hub PCD",
-      "position": [
-        "rear"
-      ],
-      "description": "58 mm"
     },
     {
       "type": "hub",
@@ -475,7 +463,7 @@
     {
       "type": "saddle",
       "type_detail": "Seat",
-      "description": "Seido Course seat"
+      "description": "Seido Course saddle"
     },
     {
       "type": "seatpost",
@@ -483,19 +471,6 @@
       "dimensions": {
         "length": 350,
         "diameter": 27.2
-      }
-    },
-    {
-      "type": "seatpost",
-      "type_detail": "Seat post offset",
-      "description": "0 mm"
-    },
-    {
-      "type": "seatpost",
-      "type_detail": "Seat post length",
-      "description": "400 mm",
-      "dimensions": {
-        "length": 400
       }
     },
     {
@@ -508,9 +483,10 @@
       }
     },
     {
-      "type": "shifter",
+      "type": "shift-and-brake-lever",
+      "type_detail": "Brake levers",
       "manufacturer": "Shimano",
-      "description": "Shimano Tiagra ST-4720 STI 2 x 10"
+      "description": "Shimano Tiagra ST-4720 STI hydraulic"
     },
     {
       "type": "spokes",
@@ -524,14 +500,6 @@
     {
       "type": "stem",
       "description": "Seido Scatter forged aluminium stem, -7°",
-      "angles": {
-        "angle": -7
-      }
-    },
-    {
-      "type": "stem",
-      "type_detail": "Stem angle",
-      "description": "-7°",
       "angles": {
         "angle": -7
       }
@@ -563,16 +531,6 @@
       "type": "unknown",
       "type_detail": "ISO testing standard",
       "description": "Road"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Chainline",
-      "description": "44.5 mm"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "ERD",
-      "description": "585 mm"
     }
   ]
 }

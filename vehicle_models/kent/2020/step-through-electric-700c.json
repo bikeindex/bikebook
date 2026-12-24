@@ -57,7 +57,7 @@
     }
   },
   "frame": {
-    "material": "steel",
+    "material": "aluminum",
     "top_tube": "step_through"
   },
   "wheels": [
@@ -81,7 +81,7 @@
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "disc-mechanical",
       "position": [
         "front",
         "rear"
@@ -91,14 +91,17 @@
   "motors": [
     {
       "battery": {
+        "capacity": 374,
         "voltage": 36,
+        "chemistry": "li-ion",
         "charging_time": 300
       },
       "rated_power": 350,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "range_claimed": 40
         }
       ]
     }
@@ -113,11 +116,6 @@
     {
       "name": "One Size",
       "geometry": {
-        "dimensions": {
-          "length": 1438,
-          "width": 249,
-          "height": 757
-        },
         "rider_height_min": 1626
       }
     }
@@ -141,11 +139,15 @@
     },
     {
       "type": "ebike-battery",
-      "description": "Aluminum ultra-low standover comfort fame with semi-integrated battery design"
+      "description": "10.4Ah removable Samsung Lithium-Ion battery"
     },
     {
       "type": "ebike-charger",
-      "description": "10.4 amp hour removable Samsung Lithium-Ion battery (Plugin charger included)"
+      "description": "Plugin charger included"
+    },
+    {
+      "type": "ebike-displayremote",
+      "description": "Mounted LED Digital Controls Panel"
     },
     {
       "type": "ebike-motor",
@@ -174,21 +176,8 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Run Time",
-      "description": "1h and 20 mins, 20-25 miles (varies depending on several factors including pedaling speed, terrain, weight, weather conditions, etc.)"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "RECOMMENDED AGES",
-      "description": "ADULT"
-    },
-    {
-      "type": "unknown",
-      "description": "Pedal Assist Activation"
-    },
-    {
-      "type": "unknown",
-      "description": "Mounted LED Digital Controls Panel"
+      "type_detail": "Box Dimensions",
+      "description": "56.60\"L x 9.8\"W x 29.8\"H"
     }
   ]
 }

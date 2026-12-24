@@ -47,6 +47,9 @@
         "interface": "atranvelo_avs"
       }
     ],
+    "bottom_bracket": {
+      "spindle": "Shimano EP8"
+    },
     "seatpost_diameter": 31.6
   },
   "suspension": {
@@ -94,13 +97,19 @@
   ],
   "motors": [
     {
+      "id": "c/shimano/2024/ep500-du-ep500",
       "drive_wheel": "rear",
       "manufacturer": "Shimano",
-      "model": "EP5",
+      "model": "DU-EP500",
+      "model_group": "EP500",
       "kind": "mid-drive",
+      "spindle": "Shimano EP8",
+      "sensor_cadence": true,
       "battery": {
         "capacity": 500
       },
+      "rated_power": 250,
+      "max_torque": 60,
       "operating_modes": [
         {
           "mode": "assist",
@@ -170,11 +179,6 @@
     {
       "type": "ebike-battery",
       "description": "Phylion 500 Wh integrated in the frame"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Shimano",
-      "description": "Shimano EP5, mid-drive"
     },
     {
       "type": "fender",

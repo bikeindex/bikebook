@@ -11,7 +11,7 @@
   "primary_activity": "mtb-trail-all-mountain",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/kent/2022/cavalier-20.jpg",
-  "description": "Laid back riding!\n\nA great recumbent tricycle for a comfortable and efficient ride. This trike is designed for both leisure and performance, with a durable tig welded steel frame that can fold for easy storage and transport. Whether you're blazing new trails or commuting to work, the Cavalier has you covered. Enjoy smooth and precise gear changes with the 7 speed drivetrain and easy to use twist shifter. Dual front disc brakes provide plenty of stopping power and the lightweight alloy wheels make it easy to maneuver. The adjustable saddle positioning ensures a perfect fit for riders of all sizes, and the adjustable handlebars and headrest allow you to find your ideal riding position. The ergonomic design reduces stress on your back and neck, allowing you to ride for longer periods without discomfort. Cruise down to the beach or take the fun way to work with the Kent Cavalier - the perfect choice for a thrilling and comfortable ride!\n\nKEY FEATURES:",
+  "description": "Laid back riding!\n\nA great recumbent tricycle for a comfortable and efficient ride. This trike is designed for both leisure and performance, with a durable tig welded steel frame that can fold for easy storage and transport. Whether you're blazing new trails or commuting to work, the Cavalier has you covered. Enjoy smooth and precise gear changes with the 7 speed drivetrain and easy to use twist shifter. Dual front disc brakes provide plenty of stopping power and the lightweight alloy wheels make it easy to maneuver. The adjustable saddle positioning ensures a perfect fit for riders of all sizes, and the adjustable handlebars and headrest allow you to find your ideal riding position. The ergonomic design reduces stress on your back and neck, allowing you to ride for longer periods without discomfort. Cruise down to the beach or take the fun way to work with the Kent Cavalier - the perfect choice for a thrilling and comfortable ride!",
   "first_year": 2022,
   "final_year": 2024,
   "years": {
@@ -61,18 +61,26 @@
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "disc-mechanical",
       "position": [
-        "front",
-        "rear"
+        "front"
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
     }
   ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 20.4
+        "total_weight": 20.4,
+        "rider_height_min": 1600,
+        "rider_height_max": 1829,
+        "rider_age_min": 14
       }
     }
   ],
@@ -93,6 +101,10 @@
       "description": "Lightweight Alloy Wheels with Alloy Hubs"
     },
     {
+      "type": "saddle",
+      "description": "Adjustable Seat & Headrest"
+    },
+    {
       "type": "shifter",
       "description": "Twist Shifter"
     },
@@ -110,10 +122,6 @@
     {
       "type": "unknown",
       "description": "Reclined Ergonomic Design"
-    },
-    {
-      "type": "unknown",
-      "description": "Adjustable Seat & Headrest"
     }
   ]
 }

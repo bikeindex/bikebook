@@ -11,7 +11,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/kent/2023/able-bike-co-rlx-27-5.jpg",
-  "description": "The world's most comfortable bicycle?\n\nIt just might be. Carefully crafted from lightweight aluminum, the RLX blends a comfortable, upright riding position with confidence inspiring disk brakes for the ultimate combination of ease-of-use, control and safety. Plus, we think they look pretty cool too.\n\nKEY FEATURES:",
+  "description": "The world's most comfortable bicycle?\n\nIt just might be. Carefully crafted from lightweight aluminum, the RLX blends a comfortable, upright riding position with confidence inspiring disk brakes for the ultimate combination of ease-of-use, control and safety. Plus, we think they look pretty cool too.",
   "first_year": 2023,
   "final_year": 2023,
   "years": {
@@ -92,26 +92,36 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "Small",
       "geometry": {
         "rider_height_min": 1524,
-        "rider_height_max": 1651
+        "rider_height_max": 1651,
+        "rider_age_min": 14
       }
     },
     {
       "name": "Medium",
       "geometry": {
+        "total_weight": 14.5,
         "rider_height_min": 1651,
-        "rider_height_max": 1778
+        "rider_height_max": 1778,
+        "rider_age_min": 14
       }
     },
     {
       "name": "Large",
       "geometry": {
         "rider_height_min": 1778,
-        "rider_height_max": 1854
+        "rider_height_max": 1854,
+        "rider_age_min": 14
       }
     }
   ],

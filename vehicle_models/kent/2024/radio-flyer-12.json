@@ -14,7 +14,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "A classic bike from an iconic brand.\n\nJust like the one you had when you were a kid! The 12\" Radio Flyer features a tig-welded steel frame, durable steel fork and the classic styling you remember. Easy-to-use coaster brakes allow your child to stop by simply pedaling backwards, and the swept back handlebar and deluxe saddle are adjustable, allowing this bike to grow with your child. Smooth rolling cruiser tires and a handlebar bell round out this amazing first bike for your little one. Bring back the memories and create new ones on the 12\" Radio Flyer!\n\nKEY FEATURES:",
+  "description": "A classic bike from an iconic brand.\n\nJust like the one you had when you were a kid! The 12\" Radio Flyer features a tig-welded steel frame, durable steel fork and the classic styling you remember. Easy-to-use coaster brakes allow your child to stop by simply pedaling backwards, and the swept back handlebar and deluxe saddle are adjustable, allowing this bike to grow with your child. Smooth rolling cruiser tires and a handlebar bell round out this amazing first bike for your little one. Bring back the memories and create new ones on the 12\" Radio Flyer!",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -63,12 +63,32 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 23
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 9.1,
+        "rider_height_min": 610,
+        "rider_height_max": 864,
+        "rider_inseam_min": 381,
+        "rider_inseam_max": 457,
+        "rider_age_min": 2,
+        "rider_age_max": 4
+      }
     }
   ],
   "components": [
+    {
+      "type": "bellnoisemaker",
+      "type_detail": "Bell",
+      "description": "Handlebar Bell"
+    },
     {
       "type": "brake",
       "position": [
@@ -87,10 +107,6 @@
     {
       "type": "handlebar",
       "description": "Adjustable Handlebar"
-    },
-    {
-      "type": "handlebar",
-      "description": "Handlebar Bell"
     },
     {
       "type": "saddle",

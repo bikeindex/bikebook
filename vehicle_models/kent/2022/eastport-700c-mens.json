@@ -75,6 +75,11 @@
     "1-front",
     "7-rear"
   ],
+  "groupset": {
+    "manufacturer": "Shimano",
+    "description": "7-speed Shimano",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "linear-pull",
@@ -84,11 +89,22 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 15
+        "total_weight": 15,
+        "rider_height_min": 1626,
+        "rider_height_max": 1829,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
+        "rider_age_min": 14
       }
     }
   ],
@@ -112,11 +128,6 @@
     {
       "type": "stem",
       "description": "Upright alloy stem"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "RECOMMENDED AGE",
-      "description": "ADULT"
     }
   ]
 }
