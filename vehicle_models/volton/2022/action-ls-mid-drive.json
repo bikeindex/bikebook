@@ -37,6 +37,7 @@
           "colors": [
             "purple"
           ],
+          "stock_photo": "https://bikebook.bikeindex.org/volton/2022/action-ls-mid-drive.jpg",
           "variants": [
             {
               "sku": "ACTLS-P",
@@ -52,7 +53,10 @@
   },
   "frame": {
     "material": "aluminum",
-    "material_detail": "T6 6160 Aluminum"
+    "material_detail": "T6 6160 Aluminum",
+    "bottom_bracket": {
+      "spindle": "square taper"
+    }
   },
   "suspension": {
     "front": {
@@ -89,16 +93,28 @@
   ],
   "motors": [
     {
+      "id": "c/bafang/m400-mm-g330-250-c",
       "drive_wheel": "rear",
       "manufacturer": "Bafang",
-      "model": "M400",
+      "model": "MM G330.250.C",
+      "model_group": "M400",
       "kind": "mid-drive",
+      "spindle": "square taper",
+      "sensor_cadence": true,
       "sensor_torque": "bottom_bracket_spindle",
+      "certifications": [
+        "EN 14764",
+        "CE",
+        "RoHS"
+      ],
+      "water_rating": "IPX5",
       "battery": {
         "capacity": 672,
         "voltage": 48,
         "chemistry": "li-ion"
       },
+      "rated_power": 250,
+      "max_torque": 80,
       "operating_modes": [
         {
           "mode": "assist",

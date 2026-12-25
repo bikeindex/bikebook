@@ -15,7 +15,7 @@
     "kid",
     "woman"
   ],
-  "description": "For the girl who loves unicorns!\n\nEquipped with a white & pink tig-welded steel cruiser frame and durable steel fork, this bike is tough and adorable. The hand brakes are easy-to-use, as is the rear coaster brake - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. Front & rear fenders and handlebar mounted bag add to the functionality and fun. The 16\" Kent Starshine is as cute as it gets!\n\nKEY FEATURES:",
+  "description": "For the girl who loves unicorns!\n\nEquipped with a white & pink tig-welded steel cruiser frame and durable steel fork, this bike is tough and adorable. The hand brakes are easy-to-use, as is the rear coaster brake - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. Front & rear fenders and handlebar mounted bag add to the functionality and fun. The 16\" Kent Starshine is as cute as it gets!",
   "first_year": 2022,
   "final_year": 2025,
   "years": {
@@ -75,17 +75,36 @@
   ],
   "brakes": [
     {
+      "type": "caliper",
+      "position": [
+        "front",
+        "rear"
+      ]
+    },
+    {
       "type": "coaster-brake",
       "position": [
         "rear"
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 34
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 12.2
+        "total_weight": 12.2,
+        "rider_height_min": 965,
+        "rider_height_max": 1219,
+        "rider_inseam_min": 406,
+        "rider_inseam_max": 559,
+        "rider_age_min": 4,
+        "rider_age_max": 6
       }
     }
   ],

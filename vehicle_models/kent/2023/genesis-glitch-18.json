@@ -14,7 +14,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "Chrome will take you home!\n\nEquipped with a multi-color chrome tig-welded steel frame and durable steel fork, this bike is an eye-catcher. The rear coaster brake is easy to use - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. Dual front pegs add to the cool factor. This show-stopping bike will make all the neighborhood kids jealous!\n\nKEY FEATURES:",
+  "description": "Chrome will take you home!\n\nEquipped with a multi-color chrome tig-welded steel frame and durable steel fork, this bike is an eye-catcher. The rear coaster brake is easy to use - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. Dual front pegs add to the cool factor. This show-stopping bike will make all the neighborhood kids jealous!",
   "first_year": 2023,
   "final_year": 2023,
   "years": {
@@ -71,9 +71,24 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 41
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 12.7,
+        "rider_height_min": 1067,
+        "rider_height_max": 1321,
+        "rider_inseam_min": 457,
+        "rider_inseam_max": 610,
+        "rider_age_min": 5,
+        "rider_age_max": 8
+      }
     }
   ],
   "components": [
@@ -126,10 +141,6 @@
     {
       "type": "training-wheels",
       "description": "Removable Training Wheels Included"
-    },
-    {
-      "type": "unknown",
-      "description": "Unique NEOCHROME Paint Finish"
     }
   ]
 }

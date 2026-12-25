@@ -9,8 +9,8 @@
     "pedal-assist"
   ],
   "primary_activity": "commuting",
-  "handlebar_type": "drop_bar",
-  "description": "An electric bike with Flare!\n\nExperience the future of cycling with the 700c Vitesse Flare, the ultimate hybrid electric bicycle designed for performance and comfort. Featuring a lightweight aluminum frame with an integrated 36V battery, this e-bike is both sleek and durable. The ZOOM front suspension fork offers 40mm of travel, ensuring a smooth ride over any terrain. Powered by a 250-watt rear hub motor, the Vitesse Flare provides pedal-assisted propulsion, effortlessly engaging when you pedal and ceasing when you stop. The LED display controller allows you to easily monitor speed settings and battery levels. Enjoy precise stopping power with Tektro mechanical disc brakes and seamless shifting through the 8-speed drivetrain with thumb shifters. The ProWheel aluminum crank enhances pedaling efficiency, while the 7 amp-hour battery delivers an impressive 40-mile range on a single charge, with a total battery lifespan of up to 1000 charge cycles. Recharging from 0-100% takes just 4-6 hours, ensuring you're always ready for your next adventure. The 700c Vitesse Flare—where innovation meets the joy of riding.\n\nKEY FEATURES:",
+  "handlebar_type": "horizontal",
+  "description": "An electric bike with Flare!\n\nExperience the future of cycling with the 700c Vitesse Flare, the ultimate hybrid electric bicycle designed for performance and comfort. Featuring a lightweight aluminum frame with an integrated 36V battery, this e-bike is both sleek and durable. The ZOOM front suspension fork offers 40mm of travel, ensuring a smooth ride over any terrain. Powered by a 250-watt rear hub motor, the Vitesse Flare provides pedal-assisted propulsion, effortlessly engaging when you pedal and ceasing when you stop. The LED display controller allows you to easily monitor speed settings and battery levels. Enjoy precise stopping power with Tektro mechanical disc brakes and seamless shifting through the 8-speed drivetrain with thumb shifters. The ProWheel aluminum crank enhances pedaling efficiency, while the 7 amp-hour battery delivers an impressive 40-mile range on a single charge, with a total battery lifespan of up to 1000 charge cycles. Recharging from 0-100% takes just 4-6 hours, ensuring you're always ready for your next adventure. The 700c Vitesse Flare—where innovation meets the joy of riding.",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -61,6 +61,8 @@
   ],
   "groupset": {
     "manufacturer": "MicroShift",
+    "series": "Mezzo",
+    "description": "Microshift Mezzo 8 Speed",
     "electronic": false
   },
   "brakes": [
@@ -78,7 +80,8 @@
       "kind": "hub-drive",
       "battery": {
         "capacity": 252,
-        "voltage": 36
+        "voltage": 36,
+        "charging_time": 360
       },
       "rated_power": 250,
       "operating_modes": [
@@ -94,11 +97,22 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 18.6
+        "total_weight": 18.6,
+        "rider_height_min": 1676,
+        "rider_height_max": 1880,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
+        "rider_age_min": 14
       }
     }
   ],
@@ -174,11 +188,6 @@
         "width": 35,
         "diameter": 622
       }
-    },
-    {
-      "type": "unknown",
-      "manufacturer": "MicroShift",
-      "description": "Microshift Mezzo 8 Speed Drivetrain"
     },
     {
       "type": "wheel",

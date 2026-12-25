@@ -76,7 +76,22 @@
       "url": "https://voltbike.com/products/outback",
       "url_live": true
     },
-    "2023": {}
+    "2023": {
+      "original_msrp": 319900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "variants": [
+            {
+              "sku": "VBKEOTBK",
+              "size": "19\""
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20230529051351/https://www.voltbike.com/voltbike-outback.html",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel",
@@ -84,6 +99,7 @@
   },
   "suspension": {
     "front": {
+      "travel": 100,
       "lockout": true
     },
     "rear": {
@@ -100,6 +116,21 @@
     },
     {
       "bsd": 559,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 76,
+      "cassette_interface": "freewheel"
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "front"
+      ],
+      "tire_width": 76
+    },
+    {
+      "bsd": 584,
       "position": [
         "rear"
       ],
@@ -137,17 +168,20 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
       "manufacturer": "Bafang",
       "model": "G06",
       "kind": "hub-drive",
       "battery": {
         "capacity": 960,
         "capacity_options": [
+          840,
           1200
         ],
         "voltage": 48,
         "chemistry": "li-ion",
         "cells": "Samsung",
+        "removable": true,
         "certifications": [
           "UL 2271"
         ]
@@ -221,6 +255,25 @@
           "handlebar_height": 1041
         }
       }
+    },
+    {
+      "name": "19\"",
+      "geometry": {
+        "reach": 457,
+        "top_tube_effective": 572,
+        "wheelbase": 1194,
+        "standover": 838,
+        "seat_height_min": 927,
+        "seat_height_max": 1041,
+        "dimensions": {
+          "length": 1880
+        },
+        "total_weight": 31.8,
+        "extra_measurements": {
+          "handlebar_height_max": 1181,
+          "handlebar_height_min": 1118
+        }
+      }
     }
   ],
   "components": [
@@ -273,10 +326,6 @@
     {
       "type": "ebike-battery",
       "description": "48V 20Ah Li-ion Samsung (960Wh) Samsung Cells. UL 2271 certified. Assembled by Phylion."
-    },
-    {
-      "type": "ebike-battery",
-      "description": "Battery Style: Clip-on"
     },
     {
       "type": "ebike-motor",

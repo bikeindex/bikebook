@@ -14,7 +14,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "A great bike for cruisin' in style!\n\nSporting a gloss white tig-welded steel frame and durable steel fork, this bike is tough and an eye-catcher with its hot pink accents. The hand brakes are easy-to-use, as is the rear coaster brake - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. A handlebar mounted storage bag and dual front pegs add to the functionality and fun. The perfect all-around bike for neighborhood fun!\n\nKEY FEATURES:",
+  "description": "A great bike for cruisin' in style!\n\nSporting a gloss white tig-welded steel frame and durable steel fork, this bike is tough and an eye-catcher with its hot pink accents. The hand brakes are easy-to-use, as is the rear coaster brake - just pedal backwards to stop. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. The included training wheels are removable, letting mom or dad choose when it's time to take the next step. A handlebar mounted storage bag and dual front pegs add to the functionality and fun. The perfect all-around bike for neighborhood fun!",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -58,15 +58,37 @@
   ],
   "brakes": [
     {
+      "type": "caliper",
+      "position": [
+        "front",
+        "rear"
+      ]
+    },
+    {
       "type": "coaster-brake",
       "position": [
         "rear"
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 41
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 12.7,
+        "rider_height_min": 1067,
+        "rider_height_max": 1321,
+        "rider_inseam_min": 457,
+        "rider_inseam_max": 610,
+        "rider_age_min": 5,
+        "rider_age_max": 8
+      }
     }
   ],
   "components": [

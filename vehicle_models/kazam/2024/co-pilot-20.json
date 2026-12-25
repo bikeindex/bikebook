@@ -13,7 +13,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "Riding together is better with the Kazam Co-Pilot trailer bike!\n\nKEY FEATURES:",
+  "description": "Riding together is better with the Kazam Co-Pilot trailer bike!",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -76,9 +76,24 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 48
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 11.3,
+        "rider_height_min": 1067,
+        "rider_height_max": 1321,
+        "rider_inseam_min": 483,
+        "rider_inseam_max": 635,
+        "rider_age_min": 6,
+        "rider_age_max": 8
+      }
     }
   ],
   "components": [
@@ -107,12 +122,8 @@
       "description": "Padded Saddle"
     },
     {
-      "type": "seatpost-clamp",
+      "type": "seatpost",
       "description": "Quick Release Adjustable Seat Post"
-    },
-    {
-      "type": "spokes",
-      "description": "Steel Wheel with Stainless Steel Spokes"
     },
     {
       "type": "stem",
@@ -129,6 +140,10 @@
     {
       "type": "unknown",
       "description": "SyncLink Attachment System Attaches to Most Bikes"
+    },
+    {
+      "type": "wheel",
+      "description": "Steel Wheel with Stainless Steel Spokes"
     }
   ]
 }

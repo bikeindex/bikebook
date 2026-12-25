@@ -144,23 +144,25 @@
         "front",
         "rear"
       ]
-    },
+    }
+  ],
+  "weight_limits": [
     {
-      "type": "disc-hydraulic",
-      "position": [
-        "front"
-      ]
-    },
-    {
-      "type": "caliper",
-      "position": [
-        "rear"
-      ]
+      "load": "rider",
+      "weight": 125
     }
   ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 17.2,
+        "rider_height_min": 1676,
+        "rider_height_max": 1905,
+        "rider_inseam_min": 737,
+        "rider_inseam_max": 838,
+        "rider_age_min": 14
+      }
     }
   ],
   "components": [
@@ -198,10 +200,6 @@
       "description": "Shimano 21-Speed twist shifters - just twist to shift!"
     },
     {
-      "type": "spokes",
-      "description": "36-spoke machined sidewall wheels"
-    },
-    {
       "type": "stem",
       "description": "Steel MTB stem"
     },
@@ -219,12 +217,11 @@
     },
     {
       "type": "unknown",
-      "type_detail": "RECOMMENDED AGES",
-      "description": "ADULT"
+      "description": "Assembled in the USA"
     },
     {
-      "type": "unknown",
-      "description": "Assembled in the USA"
+      "type": "wheel",
+      "description": "36-spoke machined sidewall wheels"
     }
   ]
 }

@@ -22,7 +22,8 @@
           "stock_photo": "https://bikebook.bikeindex.org/kent/2013/grape-super-scooter-14-boys.jpg",
           "variants": [
             {
-              "sku": "09148"
+              "sku": "09148",
+              "size": "One Size"
             }
           ]
         }
@@ -40,14 +41,35 @@
       ]
     }
   ],
+  "brakes": [
+    {
+      "type": "caliper",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 8.2
+      }
+    }
+  ],
   "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Bicycle side-pulls"
+    },
     {
       "type": "handlebar",
       "description": "Real handlebars"
-    },
-    {
-      "type": "spokes",
-      "description": "Spoked wheels"
     },
     {
       "type": "tire",
@@ -65,12 +87,8 @@
       "description": "45 x 34 x 6"
     },
     {
-      "type": "unknown",
-      "description": "Weight: 18 pounds"
-    },
-    {
-      "type": "unknown",
-      "description": "Bicycle side-pulls"
+      "type": "wheel",
+      "description": "Spoked wheels"
     }
   ]
 }

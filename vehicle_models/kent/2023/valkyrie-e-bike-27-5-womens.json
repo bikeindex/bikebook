@@ -15,7 +15,7 @@
   "target_riders": [
     "woman"
   ],
-  "description": "Electrify your next ride!\n\nLooking for a powerful and lightweight electric mountain bike? Look no further! With its formed aluminum frame and semi-integrated battery, this bike is designed to handle tough terrains or daily rides with ease. The dual mechanical disc brakes ensure maximum stopping power when you need it. The knobby MTB tires are designed to provide optimal traction on any surface, so you can tackle many different terrains with confidence. Get the perfect fit with the quick-adjust saddle, and keep a firm grip on your handlebars with the MTB style locking grips. The 8-speed Shimano TX800 drivetrain provides plenty of gearing range, and the 350-watt pedal-assisted rear hub motor provides an extra boost when you need it. The 36V lithium-ion battery is removable and lockable, and will give you up to 40 miles of pedal assisted power. The handlebar-mounted controller display has 3 speed settings, allowing you to choose the perfect amount of boost for any situation. Give yourself the extra power needed to tackle your next adventure!\n\nKEY FEATURES:",
+  "description": "Electrify your next ride!\n\nLooking for a powerful and lightweight electric mountain bike? Look no further! With its formed aluminum frame and semi-integrated battery, this bike is designed to handle tough terrains or daily rides with ease. The dual mechanical disc brakes ensure maximum stopping power when you need it. The knobby MTB tires are designed to provide optimal traction on any surface, so you can tackle many different terrains with confidence. Get the perfect fit with the quick-adjust saddle, and keep a firm grip on your handlebars with the MTB style locking grips. The 8-speed Shimano TX800 drivetrain provides plenty of gearing range, and the 350-watt pedal-assisted rear hub motor provides an extra boost when you need it. The 36V lithium-ion battery is removable and lockable, and will give you up to 40 miles of pedal assisted power. The handlebar-mounted controller display has 3 speed settings, allowing you to choose the perfect amount of boost for any situation. Give yourself the extra power needed to tackle your next adventure!",
   "first_year": 2023,
   "final_year": 2024,
   "years": {
@@ -61,6 +61,9 @@
     "8-rear"
   ],
   "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Tourney",
+    "description": "8 Speed Shimano TX800",
     "electronic": false
   },
   "brakes": [
@@ -77,22 +80,41 @@
       "drive_wheel": "rear",
       "kind": "hub-drive",
       "battery": {
-        "voltage": 36
+        "capacity": 374,
+        "voltage": 36,
+        "chemistry": "li-ion",
+        "charging_time": 360
       },
       "rated_power": 350,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 64,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ]
         }
       ]
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
     }
   ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 24
+        "total_weight": 24,
+        "rider_height_min": 1651,
+        "rider_height_max": 1905,
+        "rider_inseam_min": 660,
+        "rider_inseam_max": 838,
+        "rider_age_min": 14
       }
     }
   ],

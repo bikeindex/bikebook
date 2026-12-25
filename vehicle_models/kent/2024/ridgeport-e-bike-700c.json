@@ -11,7 +11,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/kent/2024/ridgeport-e-bike-700c.jpg",
-  "description": "Your Perfect Hybrid Commuter E-Bike!\n\nThe Kent Ridgeport is the perfect blend of convenience, efficiency, and style for your daily commuting needs. This hybrid commuter e-bike features a lightweight formed aluminum frame with a semi-integrated battery, providing both durability and a sleek look. With its 350 watt rear hub motor and pedal-assist technology, you'll experience powerful and responsive performance, with the electric boost kicking in when you pedal. The 16-speed drivetrain ensures smooth transitions and adaptability to any riding condition, while the front and rear mechanical disc brakes deliver superior stopping power. The hybrid commuter tires strike the perfect balance between speed and grip, making them ideal for urban streets and light off-road adventures. Customize your ride with the height-adjustable seat post and enjoy the convenience of quick-release adjustments. Stay clean and dry with the front and rear fenders, and carry your essentials effortlessly with the built-in luggage rack. Upgrade your commuting experience today with the 700c Kent Ridgeport, and embrace a future of efficient and enjoyable rides while reducing your carbon footprint.\n\nKEY FEATURES:",
+  "description": "Your Perfect Hybrid Commuter E-Bike!\n\nThe Kent Ridgeport is the perfect blend of convenience, efficiency, and style for your daily commuting needs. This hybrid commuter e-bike features a lightweight formed aluminum frame with a semi-integrated battery, providing both durability and a sleek look. With its 350 watt rear hub motor and pedal-assist technology, you'll experience powerful and responsive performance, with the electric boost kicking in when you pedal. The 16-speed drivetrain ensures smooth transitions and adaptability to any riding condition, while the front and rear mechanical disc brakes deliver superior stopping power. The hybrid commuter tires strike the perfect balance between speed and grip, making them ideal for urban streets and light off-road adventures. Customize your ride with the height-adjustable seat post and enjoy the convenience of quick-release adjustments. Stay clean and dry with the front and rear fenders, and carry your essentials effortlessly with the built-in luggage rack. Upgrade your commuting experience today with the 700c Kent Ridgeport, and embrace a future of efficient and enjoyable rides while reducing your carbon footprint.",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -63,6 +63,9 @@
     "8-rear"
   ],
   "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Tourney",
+    "description": "16 Speed Shimano TX800",
     "electronic": false
   },
   "brakes": [
@@ -79,20 +82,42 @@
       "drive_wheel": "rear",
       "kind": "hub-drive",
       "battery": {
-        "voltage": 36
+        "capacity": 374,
+        "voltage": 36,
+        "chemistry": "li-ion",
+        "charging_time": 360
       },
       "rated_power": 350,
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 32,
+          "range_claimed": 64,
+          "e_vehicle_classifications": [
+            "evc/us/class-1"
+          ]
         }
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 24,
+        "rider_height_min": 1651,
+        "rider_height_max": 1905,
+        "rider_inseam_min": 660,
+        "rider_inseam_max": 838,
+        "rider_age_min": 14
+      }
     }
   ],
   "components": [

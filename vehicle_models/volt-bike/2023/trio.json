@@ -39,7 +39,12 @@
       "url": "https://voltbike.com/products/trio",
       "url_live": true
     },
-    "2023": {}
+    "2023": {
+      "original_msrp": 369900,
+      "original_msrp_currency": "CAD",
+      "url": "https://web.archive.org/web/20230805153310/https://www.voltbike.com/voltbike-trio.html",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel",
@@ -54,11 +59,10 @@
   },
   "wheels": [
     {
-      "bsd": 406,
+      "bsd": 507,
       "position": [
         "front"
-      ],
-      "tire_width": 76
+      ]
     },
     {
       "bsd": 406,
@@ -103,8 +107,12 @@
       "kind": "hub-drive",
       "battery": {
         "capacity": 960,
+        "capacity_options": [
+          768
+        ],
         "voltage": 48,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "removable": true
       },
       "rated_power": 500,
       "peak_power": 750,
@@ -123,6 +131,7 @@
         {
           "mode": "throttle",
           "availability": "stock",
+          "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/ca/power-assisted-bicycle"
           ]
@@ -214,10 +223,6 @@
     {
       "type": "ebike-battery",
       "description": "48V 20Ah Li-ion Samsung (960Wh)"
-    },
-    {
-      "type": "ebike-battery",
-      "description": "Battery Style: Slide-on"
     },
     {
       "type": "ebike-displayremote",

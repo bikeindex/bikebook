@@ -4,7 +4,7 @@
   "manufacturer": "Kent",
   "model": "Alameda 26",
   "model_configuration": "complete",
-  "type": "bike",
+  "type": "tricycle",
   "propulsion": [
     "foot-pedal"
   ],
@@ -140,10 +140,21 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
+        "total_weight": 22.7,
+        "rider_height_min": 1600,
+        "rider_height_max": 1829,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
         "rider_age_min": 13
       }
     }
@@ -172,10 +183,6 @@
     {
       "type": "saddle",
       "description": "Comfy bumper suspension seat"
-    },
-    {
-      "type": "unknown",
-      "description": "Limit | 275 lbs"
     }
   ]
 }

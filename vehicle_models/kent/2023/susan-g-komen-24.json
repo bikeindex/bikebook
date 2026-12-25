@@ -15,7 +15,7 @@
   "target_riders": [
     "kid"
   ],
-  "description": "Join the fight for the cure!\n\nFeaturing a tig welded steel frame & hi-tensile steel fork, the Bayside is built for casual rides around town. Front & rear linear pull brakes provide great stopping power and classic cruiser tires offer terrific performance & style. A high rise cruiser style handlebar allows for smooth navigation while the deluxe padded saddle adds to your ride comfort. Front & rear fenders keep dirt off your clothes and you can store your stuff in the convenient front basket. Don't forget to stay hydrated with the handlebar mounted cup holder!\n\nFor every Susan G. Komen bike sold, $15 is donated to the organization!\n\nKEY FEATURES:",
+  "description": "Join the fight for the cure!\n\nFeaturing a tig welded steel frame & hi-tensile steel fork, the Bayside is built for casual rides around town. Front & rear linear pull brakes provide great stopping power and classic cruiser tires offer terrific performance & style. A high rise cruiser style handlebar allows for smooth navigation while the deluxe padded saddle adds to your ride comfort. Front & rear fenders keep dirt off your clothes and you can store your stuff in the convenient front basket. Don't forget to stay hydrated with the handlebar mounted cup holder!\n\nFor every Susan G. Komen bike sold, $15 is donated to the organization!",
   "first_year": 2023,
   "final_year": 2023,
   "years": {
@@ -74,9 +74,24 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 113
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 15,
+        "rider_height_min": 1372,
+        "rider_height_max": 1676,
+        "rider_inseam_min": 584,
+        "rider_inseam_max": 711,
+        "rider_age_min": 8,
+        "rider_age_max": 15
+      }
     }
   ],
   "components": [
@@ -116,10 +131,6 @@
       "description": "Adjustable Stem & Handlebar"
     },
     {
-      "type": "handlebar",
-      "description": "Handlebar Mounted Cup Holder"
-    },
-    {
       "type": "saddle",
       "description": "Deluxe Padded Saddle"
     },
@@ -141,6 +152,10 @@
       "dimensions": {
         "diameter": 507
       }
+    },
+    {
+      "type": "water-bottle-cage",
+      "description": "Handlebar Mounted Cup Holder"
     },
     {
       "type": "wheel",

@@ -185,13 +185,26 @@
         "fork_rake": 40,
         "trail": 45,
         "fork_length_a2c": 348,
+        "stem_length": 60,
+        "crank_length": 170,
+        "seatpost_length": 400,
         "total_weight": 14.8,
         "frame_weight": 3.24,
         "fork_weight": 0.77,
         "extra_measurements": {
           "bar_end_width": 680,
+          "chainline": 49,
+          "chainring_offset": 0,
+          "fork_steerer_inner_diameter": 24.6,
+          "front_erd": 380,
+          "front_hub_pcd": 58,
           "handlebar_backsweep": 8,
-          "q_factor": 174
+          "headset_crown_race_angle_degrees": 45,
+          "q_factor": 174,
+          "rear_erd": 563,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 24,
+          "stem_angle_degrees": 17
         }
       }
     },
@@ -213,10 +226,23 @@
         "fork_rake": 40,
         "trail": 48,
         "fork_length_a2c": 348,
+        "stem_length": 60,
+        "crank_length": 170,
+        "seatpost_length": 400,
         "extra_measurements": {
           "bar_end_width": 680,
+          "chainline": 49,
+          "chainring_offset": 0,
+          "fork_steerer_inner_diameter": 24.6,
+          "front_erd": 380,
+          "front_hub_pcd": 58,
           "handlebar_backsweep": 8,
-          "q_factor": 174
+          "headset_crown_race_angle_degrees": 45,
+          "q_factor": 174,
+          "rear_erd": 563,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 24,
+          "stem_angle_degrees": 17
         }
       }
     }
@@ -271,14 +297,6 @@
       "description": "BT-TA-R-603"
     },
     {
-      "type": "axle-nuts",
-      "type_detail": "Throughaxle rear",
-      "position": [
-        "rear"
-      ],
-      "description": "BT-TA-R-603"
-    },
-    {
       "type": "bottom-bracket",
       "description": "BSA sealed BB, 119 mm, square taper"
     },
@@ -294,7 +312,7 @@
     {
       "type": "brake-lever",
       "manufacturer": "Shimano",
-      "description": "Shimano BL-M200 hydraulic brake levers"
+      "description": "Shimano BL-MT200 hydraulic brake levers"
     },
     {
       "type": "brake-rotor",
@@ -318,11 +336,6 @@
       "description": "Forged steel, 36 / 22 T"
     },
     {
-      "type": "chainrings",
-      "type_detail": "Chainring offset",
-      "description": "0 mm"
-    },
-    {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
@@ -342,14 +355,6 @@
       "type": "crankset",
       "manufacturer": "Bombtrack",
       "description": "Bombtrack Aude aluminium crank, square taper"
-    },
-    {
-      "type": "crankset",
-      "type_detail": "Crankarm",
-      "description": "170 mm",
-      "dimensions": {
-        "length": 170
-      }
     },
     {
       "type": "crankset",
@@ -384,11 +389,6 @@
       "description": "6061 aluminium, TA dropouts, with fender mounts, internal light cable routing"
     },
     {
-      "type": "fork",
-      "type_detail": "Fork steerer inner diameter",
-      "description": "24.6 mm"
-    },
-    {
       "type": "gripstape",
       "type_detail": "Grips",
       "manufacturer": "Bombtrack",
@@ -416,11 +416,6 @@
     },
     {
       "type": "headset",
-      "type_detail": "Headset crown race angle",
-      "description": "45°"
-    },
-    {
-      "type": "headset",
       "type_detail": "Headset spacers",
       "description": "2 x 10 mm, 1 x 5 mm"
     },
@@ -438,23 +433,7 @@
         "rear"
       ],
       "manufacturer": "Bombtrack",
-      "description": "Bombtrack Arc sealed hub, 11-speed HG body, 6-bolt disc"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Front hub PCD",
-      "position": [
-        "front"
-      ],
-      "description": "58 mm"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Rear hub PCD",
-      "position": [
-        "rear"
-      ],
-      "description": "58 mm"
+      "description": "Bombtrack Arc sealed hub, 11-speed, 6-bolt disc"
     },
     {
       "type": "hub",
@@ -528,7 +507,7 @@
       "type": "saddle",
       "type_detail": "Seat",
       "manufacturer": "Bombtrack",
-      "description": "Bombtrack Fuzz seat"
+      "description": "Bombtrack Fuzz saddle"
     },
     {
       "type": "seatpost",
@@ -537,19 +516,6 @@
       "dimensions": {
         "length": 400,
         "diameter": 27.2
-      }
-    },
-    {
-      "type": "seatpost",
-      "type_detail": "Seat post offset",
-      "description": "24 mm"
-    },
-    {
-      "type": "seatpost",
-      "type_detail": "Seat post length",
-      "description": "400 mm",
-      "dimensions": {
-        "length": 400
       }
     },
     {
@@ -600,22 +566,6 @@
       }
     },
     {
-      "type": "stem",
-      "type_detail": "Stem length",
-      "description": "60 mm",
-      "dimensions": {
-        "length": 60
-      }
-    },
-    {
-      "type": "stem",
-      "type_detail": "Stem angle",
-      "description": "17°",
-      "angles": {
-        "angle": 17
-      }
-    },
-    {
       "type": "tire",
       "position": [
         "front"
@@ -653,16 +603,6 @@
       "type": "unknown",
       "type_detail": "ISO testing standard",
       "description": "MTB"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Chainline",
-      "description": "49 mm"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "ERD",
-      "description": "380 mm / 563 mm"
     }
   ]
 }

@@ -9,12 +9,12 @@
     "foot-pedal"
   ],
   "primary_activity": "commuting",
-  "handlebar_type": "drop_bar",
+  "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/kent/2024/dazzle-20.jpg",
   "target_riders": [
     "kid"
   ],
-  "description": "Fashionable Fun!\n\nDesigned with an easy-to-mount drop bar steel frame and durable steel fork, this bike rides as nice as it looks. A front hand brake provides great stopping power and the rear coaster brake is easy to use - just pedal backwards to stop. The tires offer a smooth ride and the wheels are made of aluminum, making them lightweight and rust-resistant. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. Dual front pegs, handlebar bag & streamers add to the fun factor. The perfect bike for your little fashionista!\n\nKEY FEATURES:",
+  "description": "Fashionable Fun!\n\nDesigned with an easy-to-mount drop bar steel frame and durable steel fork, this bike rides as nice as it looks. A front hand brake provides great stopping power and the rear coaster brake is easy to use - just pedal backwards to stop. The tires offer a smooth ride and the wheels are made of aluminum, making them lightweight and rust-resistant. Both the comfortable seat, and the handlebars are fully adjustable for height and angle. Dual front pegs, handlebar bag & streamers add to the fun factor. The perfect bike for your little fashionista!",
   "first_year": 2024,
   "final_year": 2024,
   "years": {
@@ -70,9 +70,24 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 48
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "total_weight": 14.5,
+        "rider_height_min": 1346,
+        "rider_height_max": 1524,
+        "rider_inseam_min": 483,
+        "rider_inseam_max": 635,
+        "rider_age_min": 7,
+        "rider_age_max": 13
+      }
     }
   ],
   "components": [
@@ -97,8 +112,8 @@
       "description": "Adjustable Handlebar"
     },
     {
-      "type": "handlebar",
-      "description": "Handlebar Storage Bag & Streamers"
+      "type": "handlebar-bag",
+      "description": "Handlebar Storage Bag"
     },
     {
       "type": "pegs",
@@ -125,6 +140,10 @@
       "dimensions": {
         "diameter": 406
       }
+    },
+    {
+      "type": "unknown",
+      "description": "Streamers"
     },
     {
       "type": "wheel",

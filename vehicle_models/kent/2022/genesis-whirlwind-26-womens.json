@@ -15,7 +15,7 @@
   "target_riders": [
     "woman"
   ],
-  "description": "A whirlwind of Fun!\n\nFeaturing a lightweight aluminum full suspension frame and front suspension fork, this bike is all about comfortable performance. A front disc brake & rear linear pull brake provide powerful stopping ability and knobby mountain bike tires offer great grip on tough terrain. The padded MTB style saddle is adjustable, allowing riders to get the perfect fit. A versatile 21 speed drivetrain makes most terrains easy to conquer and the trigger shifters allow for smooth & rapid gear changes. Tackle your local trails in comfort and style on the Genesis Whirlwind!\n\nKEY FEATURES:",
+  "description": "A whirlwind of Fun!\n\nFeaturing a lightweight aluminum full suspension frame and front suspension fork, this bike is all about comfortable performance. A front disc brake & rear linear pull brake provide powerful stopping ability and knobby mountain bike tires offer great grip on tough terrain. The padded MTB style saddle is adjustable, allowing riders to get the perfect fit. A versatile 21 speed drivetrain makes most terrains easy to conquer and the trigger shifters allow for smooth & rapid gear changes. Tackle your local trails in comfort and style on the Genesis Whirlwind!",
   "first_year": 2022,
   "final_year": 2024,
   "years": {
@@ -83,7 +83,7 @@
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "disc-mechanical",
       "position": [
         "front"
       ]
@@ -95,11 +95,22 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "rider",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 17.2
+        "total_weight": 17.2,
+        "rider_height_min": 1600,
+        "rider_height_max": 1829,
+        "rider_inseam_min": 635,
+        "rider_inseam_max": 762,
+        "rider_age_min": 13
       }
     }
   ],

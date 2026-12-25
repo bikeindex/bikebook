@@ -206,11 +206,23 @@
         "fork_length_a2c": 420,
         "stem_length": 50,
         "crank_length": 170,
+        "seatpost_length": 400,
         "total_weight": 11.7,
         "frame_weight": 2.145,
         "fork_weight": 1,
         "extra_measurements": {
-          "q_factor": 179
+          "chainline": 50,
+          "chainring_offset": 0,
+          "erd": 606,
+          "fork_steerer_inner_diameter": 24.6,
+          "frame_thickness_rear_brake_mount": 20,
+          "front_hub_pcd": 58,
+          "headset_crown_race_angle_degrees": 45,
+          "q_factor": 179,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 0,
+          "spoke_length_front_wheel": 292,
+          "stem_angle_degrees": 3
         }
       }
     },
@@ -234,8 +246,20 @@
         "fork_length_a2c": 420,
         "stem_length": 80,
         "crank_length": 175,
+        "seatpost_length": 400,
         "extra_measurements": {
-          "q_factor": 179
+          "chainline": 50,
+          "chainring_offset": 0,
+          "erd": 606,
+          "fork_steerer_inner_diameter": 24.6,
+          "frame_thickness_rear_brake_mount": 20,
+          "front_hub_pcd": 58,
+          "headset_crown_race_angle_degrees": 45,
+          "q_factor": 179,
+          "rear_hub_pcd": 58,
+          "seat_post_offset": 0,
+          "spoke_length_front_wheel": 292,
+          "stem_angle_degrees": 3
         }
       }
     }
@@ -304,14 +328,6 @@
       "description": "TRP Spyre C mechanic disc brakes"
     },
     {
-      "type": "brake",
-      "type_detail": "Frame thickness rear brake mount",
-      "position": [
-        "rear"
-      ],
-      "description": "20 mm"
-    },
-    {
       "type": "brake-lever",
       "manufacturer": "SRAM",
       "description": "Sram Apex double tap mechanic"
@@ -335,11 +351,6 @@
       "description": "Steel, narrow-wide, 36 T"
     },
     {
-      "type": "chainrings",
-      "type_detail": "Chainring offset",
-      "description": "0 mm"
-    },
-    {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
@@ -359,11 +370,6 @@
       "type": "crankset",
       "manufacturer": "Bombtrack",
       "description": "Bombtrack Ames forged aluminium crank, 24 mm spindle"
-    },
-    {
-      "type": "crankset",
-      "type_detail": "Crankarm",
-      "description": "S - M 170 mm L 175 mm"
     },
     {
       "type": "crankset",
@@ -395,11 +401,6 @@
       "description": "6061 aluminium, TA, 1.1/2'' - 1.1/8'', fender / rack / triple cage mounts, internal hub dynamo cable routing"
     },
     {
-      "type": "fork",
-      "type_detail": "Fork steerer inner diameter",
-      "description": "24.6 mm"
-    },
-    {
       "type": "gripstape",
       "type_detail": "Bar Tape",
       "manufacturer": "Bombtrack",
@@ -427,11 +428,6 @@
     },
     {
       "type": "headset",
-      "type_detail": "Headset crown race angle",
-      "description": "45°"
-    },
-    {
-      "type": "headset",
       "type_detail": "Headset spacers",
       "description": "1 x 10 mm, 2 x 5 mm XL 1 x 10 mm, 1 x 5 mm"
     },
@@ -449,23 +445,7 @@
         "rear"
       ],
       "manufacturer": "Bombtrack",
-      "description": "Bombtrack Arc sealed hub, 11-speed HG body, 6-bolt disc"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Front hub PCD",
-      "position": [
-        "front"
-      ],
-      "description": "58 mm"
-    },
-    {
-      "type": "hub",
-      "type_detail": "Rear hub PCD",
-      "position": [
-        "rear"
-      ],
-      "description": "58 mm"
+      "description": "Bombtrack Arc sealed hub, 11-speed, 6-bolt disc"
     },
     {
       "type": "hub",
@@ -512,7 +492,7 @@
       "type": "saddle",
       "type_detail": "Seat",
       "manufacturer": "Bombtrack",
-      "description": "Bombtrack Fuzz seat"
+      "description": "Bombtrack Fuzz saddle"
     },
     {
       "type": "seatpost",
@@ -523,19 +503,6 @@
       }
     },
     {
-      "type": "seatpost",
-      "type_detail": "Seat post offset",
-      "description": "0 mm"
-    },
-    {
-      "type": "seatpost",
-      "type_detail": "Seat post length",
-      "description": "400 mm",
-      "dimensions": {
-        "length": 400
-      }
-    },
-    {
       "type": "seatpost-clamp",
       "type_detail": "Seat clamp",
       "manufacturer": "Bombtrack",
@@ -543,14 +510,6 @@
       "dimensions": {
         "diameter": 34.9
       }
-    },
-    {
-      "type": "spokes",
-      "type_detail": "Spoke length front wheel",
-      "position": [
-        "front"
-      ],
-      "description": "S 272 mm / M - XL 292 mm"
     },
     {
       "type": "spokes",
@@ -573,19 +532,6 @@
       "type": "stem",
       "manufacturer": "Bombtrack",
       "description": "Bombtrack Tramp forged aluminium stem, 3°",
-      "angles": {
-        "angle": 3
-      }
-    },
-    {
-      "type": "stem",
-      "type_detail": "Stem length",
-      "description": "S - M 50 mm L - XL 80 mm"
-    },
-    {
-      "type": "stem",
-      "type_detail": "Stem angle",
-      "description": "3°",
       "angles": {
         "angle": 3
       }
@@ -616,16 +562,6 @@
       "type": "unknown",
       "type_detail": "ISO testing standard",
       "description": "MTB"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Chainline",
-      "description": "50 mm"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "ERD",
-      "description": "S - S 570 mm M - XL 606 mm"
     },
     {
       "type": "unknown",
