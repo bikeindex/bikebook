@@ -68,10 +68,6 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
-    "bottom_bracket": {
-      "width": 68,
-      "spindle": "square taper"
-    },
     "seatpost_diameter": 28.6
   },
   "suspension": {
@@ -129,8 +125,10 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
       "manufacturer": "Bafang",
       "model": "bbs02",
+      "kind": "mid-drive",
       "sensor_cadence": true,
       "battery": {
         "capacity": 816,
@@ -177,6 +175,7 @@
           "length": 1980
         },
         "total_weight": 28.7,
+        "rider_height_min": 1676,
         "extra_measurements": {
           "handlebar_height": 1140
         }

@@ -10,6 +10,7 @@
     "pedal-assist"
   ],
   "primary_activity": "atb-gravel",
+  "description": "When the paved road ends leaving the path to the dirt road, the real fun begins with the new Zydeco E-Mud, equipped with the Mahler Ebikemotion X35 engine integrated in the rear wheel hub. The bike, with Columbus carbon monocoque frame and clean aesthetics, has been designed and engineered to make you experience the most natural assisted ride. The engine system, 250Wh battery included, weights just 3.5 kg.The climbs, whether on asphalt or dirt roads, will be the most exciting experience ever!",
   "first_year": 2020,
   "final_year": 2020,
   "years": {
@@ -32,6 +33,10 @@
         "position": [
           "rear"
         ]
+      },
+      {
+        "type": "top-tube-bag",
+        "location": "top_tube"
       }
     ],
     "cable_routing": "internal",
@@ -49,7 +54,6 @@
       "position": [
         "rear"
       ],
-      "axle_spacing": 125,
       "tire_width_max": 44
     },
     {
@@ -57,7 +61,6 @@
       "position": [
         "rear"
       ],
-      "axle_spacing": 125,
       "tire_width_max": 48
     },
     {
@@ -65,6 +68,11 @@
       "position": [
         "front"
       ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_length": 125,
+      "axle_thread_pitch": 1.5,
       "tire_width_max": 44
     },
     {
@@ -72,6 +80,11 @@
       "position": [
         "front"
       ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_length": 125,
+      "axle_thread_pitch": 1.5,
       "tire_width_max": 48
     }
   ],
@@ -87,14 +100,17 @@
   ],
   "motors": [
     {
+      "id": "c/mahle/2020/x35",
       "drive_wheel": "rear",
       "manufacturer": "Mahle",
-      "model": "Ebikemotion X",
+      "model": "X35",
       "kind": "hub-drive",
       "battery": {
         "capacity": 250,
         "chemistry": "li-ion"
       },
+      "rated_power": 250,
+      "max_torque": 40,
       "operating_modes": [
         {
           "mode": "assist",
@@ -189,9 +205,29 @@
   ],
   "components": [
     {
+      "type": "axle-nuts",
+      "type_detail": "Front axle",
+      "position": [
+        "front"
+      ],
+      "description": "TA 12x100mm - M12x125",
+      "dimensions": {
+        "axle_diameter": 12,
+        "axle_spacing": 100
+      }
+    },
+    {
+      "type": "axle-nuts",
+      "type_detail": "Rear axle",
+      "position": [
+        "rear"
+      ],
+      "description": "136mm"
+    },
+    {
       "type": "ebike-motor",
       "manufacturer": "Mahle",
-      "description": "MAHLE Ebikemotion X35 / 250Wh battery"
+      "description": "MAHLE X35 motor, 250Wh battery"
     },
     {
       "type": "fork",

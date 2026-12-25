@@ -11,40 +11,46 @@
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
-  "stock_photo": "https://bikebook.bikeindex.org/prevelo/2017/alpha-three-mki.jpg",
   "target_riders": [
     "kid"
   ],
-  "description": "The Alpha Three MkI is the previous-generation Alpha Three, Prevelo's 20-inch geared bike for riders roughly 5 to 9 years old. This page is kept as a reference for existing owners. The Alpha Three MkI is no longer in production.\n\nLooking for the current version? See the Alpha Three, or browse the full Alpha series.",
+  "description": "Lightweight 20\" Kid's Bike - the Alpha Three is the perfect bike for 5 to 9 year olds. Features 8-speed Shimano drive train, hand brakes, aluminum construction.",
   "first_year": 2017,
-  "final_year": 2017,
+  "final_year": 2018,
   "years": {
-    "2017": {
+    "2018": {
+      "original_msrp": 49900,
+      "original_msrp_currency": "USD",
       "colorways": [
         {
-          "name": "Speed Silver",
-          "colors": [
-            "silver"
-          ],
-          "stock_photo": "https://bikebook.bikeindex.org/prevelo/2017/alpha-three-mki.jpg"
-        },
-        {
-          "name": "Braap Blue",
-          "colors": [
-            "blue"
-          ],
-          "stock_photo": "https://bikebook.bikeindex.org/prevelo/2017/alpha-three-mki-braap-blue.jpg"
-        },
-        {
-          "name": "Power Purple",
-          "colors": [
-            "purple"
-          ],
-          "stock_photo": "https://bikebook.bikeindex.org/prevelo/2017/alpha-three-mki-power-purple.jpg"
+          "variants": [
+            {
+              "sku": "AP20017",
+              "gtin": "863832000422",
+              "size": "One Size"
+            }
+          ]
         }
       ],
-      "url": "https://prevelo.com/products/alpha-three-mki",
-      "url_live": true
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-09/20180220110627/https://prevelobikes.com/collections/bikes/products/alpha-three",
+      "url_live": false
+    },
+    "2017": {
+      "original_msrp": 49900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "variants": [
+            {
+              "sku": "AP20017",
+              "gtin": "863832000422",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-43/20171021210113/https://prevelobikes.com/collections/bikes/products/alpha-three",
+      "url_live": false
     }
   },
   "frame": {
@@ -61,12 +67,13 @@
         "front",
         "rear"
       ],
-      "tire_width": 38
+      "tire_width": 38,
+      "axle": "quick_release"
     }
   ],
   "drivetrain": [
     "1-front",
-    "9-rear"
+    "8-rear"
   ],
   "gearing": {
     "front": [
@@ -74,11 +81,12 @@
     ],
     "rear": [
       11,
-      36
+      34
     ]
   },
   "groupset": {
-    "manufacturer": "MicroShift",
+    "manufacturer": "Shimano",
+    "series": "Altus",
     "electronic": false
   },
   "brakes": [
@@ -100,12 +108,13 @@
         "seat_angle": 71.5,
         "chainstay": 350,
         "wheelbase": 835,
-        "standover": 444.5,
         "bb_height": 205,
         "fork_rake": 35,
-        "crank_length": 110,
         "seat_height_min": 525,
         "seat_height_max": 648,
+        "total_weight": 8.6,
+        "rider_inseam_min": 445,
+        "rider_inseam_max": 584,
         "rider_age_min": 5,
         "rider_age_max": 9
       }
@@ -114,6 +123,7 @@
   "components": [
     {
       "type": "bottom-bracket",
+      "type_detail": "BB SET",
       "description": "Sealed cartridge"
     },
     {
@@ -122,7 +132,17 @@
         "front",
         "rear"
       ],
-      "description": "Aluminum alloy V-brake"
+      "manufacturer": "Tektro",
+      "description": "Tektro aluminum alloy V-brake"
+    },
+    {
+      "type": "brake-lever",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "Tektro aluminum alloy"
     },
     {
       "type": "chainrings",
@@ -130,15 +150,15 @@
     },
     {
       "type": "cogcassettefreewheel",
-      "type_detail": "Freewheel cassette",
+      "type_detail": "FREEWHEEL/CASSETTE",
       "position": [
         "rear"
       ],
-      "description": "11-36T"
+      "manufacturer": "Shimano",
+      "description": "Shimano 11-34T"
     },
     {
       "type": "crankset",
-      "type_detail": "Crank",
       "manufacturer": "Prevelo",
       "description": "Prevelo anodized alloy 3-piece square taper with 110MM crank length.",
       "dimensions": {
@@ -147,8 +167,11 @@
     },
     {
       "type": "derailleur",
-      "manufacturer": "MicroShift",
-      "description": "9-speed Microshift"
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "8-speed Shimano Altus double servo with Smart cage"
     },
     {
       "type": "fork",
@@ -165,9 +188,9 @@
     {
       "type": "handlebar",
       "manufacturer": "Prevelo",
-      "description": "Prevelo aluminum big bore - 560mm width x 40mm rise with 31.8mm to 22mm taper",
+      "description": "Prevelo aluminum big bore - 580mm width x 40mm rise with 31.8mm to 22mm taper",
       "dimensions": {
-        "width": 560,
+        "width": 580,
         "diameter": 31.8,
         "rise": 40
       }
@@ -182,7 +205,7 @@
         "front",
         "rear"
       ],
-      "description": "Lightweight alloy 1-piece forged CNC"
+      "description": "Lightweight alloy 1-piece forged CNC with quick release"
     },
     {
       "type": "pedals",
@@ -199,17 +222,24 @@
     },
     {
       "type": "seatpost-clamp",
-      "type_detail": "Seat clamp",
+      "type_detail": "SEAT CLAMP",
       "description": "Aluminum alloy with toolless adjustment"
     },
     {
       "type": "shifter",
-      "manufacturer": "MicroShift",
-      "description": "Microshift Thumb Shifter"
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Acera RAPIDFIRE Plus"
     },
     {
       "type": "stem",
-      "description": "Forged aluminum"
+      "type_detail": "HANDLEBAR STEM",
+      "description": "Aluminum 60mm extension",
+      "dimensions": {
+        "length": 60
+      }
     },
     {
       "type": "tire",
@@ -226,8 +256,8 @@
     },
     {
       "type": "unknown",
-      "type_detail": "Gain ratio",
-      "description": "2.0 - 6.7"
+      "type_detail": "Gain Ratio",
+      "description": "2.2 - 6.7"
     }
   ]
 }

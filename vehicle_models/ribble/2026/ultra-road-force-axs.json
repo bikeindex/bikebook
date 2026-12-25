@@ -9,15 +9,13 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "road-biking",
+  "primary_activity": "road-all-road",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/ribble/2026/ultra-road-force-axs.png",
   "description": "An ULTRA series carbon bike, built around a geometry that works with you, not against you. This build combines SRAM Force AXS E1 fully wireless shifting, Mavic Cosmic S 42 carbon wheels and Vittoria Corsa N.EXT tyres to deliver race-level performance that more riders can hold for longer. Finished with the Selle Italia SLR Advan Superflow saddle.",
   "first_year": 2026,
   "years": {
     "2026": {
-      "original_msrp": 384000,
-      "original_msrp_currency": "GBP",
       "colorways": [
         {
           "name": "Damson Metallic",
@@ -134,7 +132,8 @@
       "position": [
         "front"
       ],
-      "tire_width": 18,
+      "tire_width": 32,
+      "tire_system": "tubeless_ready",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_thread_pitch": 1.5,
@@ -145,7 +144,8 @@
       "position": [
         "rear"
       ],
-      "tire_width": 18,
+      "tire_width": 32,
+      "tire_system": "tubeless_ready",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_thread_pitch": 1,
@@ -182,6 +182,16 @@
       "rotor_diameter": 160
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 112
+    },
+    {
+      "load": "gross",
+      "weight": 120
+    }
+  ],
   "sizes": [
     {
       "name": "XX Small",
@@ -189,7 +199,7 @@
         "reach": 356,
         "stack": 499,
         "top_tube_effective": 485,
-        "seat_tube_ctc": 420,
+        "seat_tube_ct": 420,
         "head_angle": 70.5,
         "seat_angle": 75.5,
         "head_tube": 100,
@@ -215,7 +225,7 @@
         "reach": 367,
         "stack": 516,
         "top_tube_effective": 506,
-        "seat_tube_ctc": 450,
+        "seat_tube_ct": 450,
         "head_angle": 71,
         "seat_angle": 75,
         "head_tube": 112,
@@ -241,7 +251,7 @@
         "reach": 376,
         "stack": 538,
         "top_tube_effective": 525,
-        "seat_tube_ctc": 480,
+        "seat_tube_ct": 480,
         "head_angle": 72,
         "seat_angle": 74.5,
         "head_tube": 132,
@@ -267,7 +277,7 @@
         "reach": 379,
         "stack": 560,
         "top_tube_effective": 545,
-        "seat_tube_ctc": 500,
+        "seat_tube_ct": 500,
         "head_angle": 73,
         "seat_angle": 73.5,
         "head_tube": 152,
@@ -295,7 +305,7 @@
         "reach": 393,
         "stack": 579,
         "top_tube_effective": 565,
-        "seat_tube_ctc": 520,
+        "seat_tube_ct": 520,
         "head_angle": 73,
         "seat_angle": 73.5,
         "head_tube": 172,
@@ -321,7 +331,7 @@
         "reach": 408,
         "stack": 599,
         "top_tube_effective": 585,
-        "seat_tube_ctc": 540,
+        "seat_tube_ct": 540,
         "head_angle": 73,
         "seat_angle": 73.5,
         "head_tube": 192,
@@ -440,6 +450,10 @@
       "description": "Sram Powerpack 2 Battery & Charger (cable not included)"
     },
     {
+      "type": "internal-frame-storage",
+      "description": "Internal downtube storage compartment"
+    },
+    {
       "type": "saddle",
       "manufacturer": "Selle Italia",
       "description": "Selle Italia SLR Advan Superflow L3 Saddle"
@@ -456,6 +470,18 @@
       "type": "shifter",
       "manufacturer": "SRAM",
       "description": "Sram Force AXS E1 Shift Lever & Caliper LH"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Vittoria Corsa N.EXT TLR G2.0 Black 700x32mm",
+      "dimensions": {
+        "width": 32,
+        "diameter": 622
+      }
     },
     {
       "type": "tube",

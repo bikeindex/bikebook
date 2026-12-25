@@ -20,7 +20,7 @@
       "original_msrp_currency": "GBP",
       "colorways": [
         {
-          "name": "Gloss Stealth Green",
+          "name": "Stealth Green",
           "colors": [
             "black",
             "green"
@@ -46,7 +46,10 @@
       "width": 68,
       "spindle": "24mm"
     },
-    "seatpost_diameter": 30.9
+    "headset": "ZS44/28.6 | ZS56/40",
+    "seatpost_diameter": 30.9,
+    "seatpost_clamp_diameter": 34.9,
+    "front_derailleur_mount": "Band"
   },
   "wheels": [
     {
@@ -58,7 +61,8 @@
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 100,
-      "axle_thread_pitch": 1.5
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 42
     },
     {
       "bsd": 622,
@@ -69,7 +73,32 @@
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 142,
-      "axle_thread_pitch": 1.5
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 42
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "rear"
+      ],
+      "configured": false,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 47
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "front"
+      ],
+      "configured": false,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 47
     }
   ],
   "drivetrain": [
@@ -238,13 +267,6 @@
       "description": "Shimano GRX RD-RX812 11spd"
     },
     {
-      "type": "derailleur",
-      "position": [
-        "front"
-      ],
-      "description": "Band"
-    },
-    {
       "type": "fork",
       "description": "Strange Full Carbon"
     },
@@ -262,28 +284,6 @@
       "description": "FPD 44mm / 56mm zerostack"
     },
     {
-      "type": "hub",
-      "position": [
-        "rear"
-      ],
-      "description": "142 x 12",
-      "dimensions": {
-        "axle_diameter": 12,
-        "axle_spacing": 142
-      }
-    },
-    {
-      "type": "hub",
-      "position": [
-        "front"
-      ],
-      "description": "100 x 12",
-      "dimensions": {
-        "axle_diameter": 12,
-        "axle_spacing": 100
-      }
-    },
-    {
       "type": "saddle",
       "manufacturer": "SDG",
       "description": "SDG Bel Air III"
@@ -299,14 +299,6 @@
       "type": "seatpost-clamp",
       "type_detail": "Seat Clamp",
       "description": "Strange Bolted"
-    },
-    {
-      "type": "seatpost-clamp",
-      "type_detail": "Seat Clamp Ø",
-      "description": "34.9 mm",
-      "dimensions": {
-        "diameter": 34.9
-      }
     },
     {
       "type": "shifter",

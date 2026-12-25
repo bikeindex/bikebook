@@ -25,6 +25,7 @@
           "colors": [
             "white"
           ],
+          "stock_photo": "https://bikebook.bikeindex.org/orange-bikes/2025/switch-6-rs.png",
           "variants": [
             {
               "sku": "PHASEEVOLE-14",
@@ -97,6 +98,7 @@
           "colors": [
             "green"
           ],
+          "stock_photo": "https://bikebook.bikeindex.org/orange-bikes/2025/switch-6-rs-wasabi-green.jpg",
           "variants": [
             {
               "sku": "PHASEEVOLE-6",
@@ -243,14 +245,27 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "6061-T6 Monocoque UK-Formed Custom Aluminum",
+    "mounts": [
+      {
+        "type": "bottle",
+        "location": "top_tube"
+      },
+      {
+        "type": "accessory",
+        "location": "top_tube"
+      }
+    ],
     "bottom_bracket": {
       "width": 73,
       "spindle": "DUB"
     },
     "headset": "ZS49/28.6 | ZS56/40",
     "seatpost_diameter": 30.9,
+    "seatpost_clamp_diameter": 34.9,
+    "front_derailleur_mount": "none",
     "derailleur_hanger": "SRAM UDH",
-    "chainguide_mount": "ISCG05"
+    "chainguide_mount": "ISCG05",
+    "max_fork_travel": 160
   },
   "suspension": {
     "front": {
@@ -474,22 +489,6 @@
       "description": "Cane Creek ZS49/ZS56"
     },
     {
-      "type": "headset",
-      "type_detail": "Tapered Headset",
-      "description": "Upper: ZS49/28.6, Lower: ZS56/40"
-    },
-    {
-      "type": "hub",
-      "position": [
-        "rear"
-      ],
-      "description": "12 x 148mm Boost",
-      "dimensions": {
-        "axle_diameter": 12,
-        "axle_spacing": 148
-      }
-    },
-    {
       "type": "rear-suspension",
       "type_detail": "Rear Shock",
       "position": [
@@ -497,18 +496,6 @@
       ],
       "manufacturer": "RockShox",
       "description": "RockShox Super Deluxe Select+, 205x65",
-      "dimensions": {
-        "length": 205,
-        "travel": 65
-      }
-    },
-    {
-      "type": "rear-suspension",
-      "type_detail": "Shock Length",
-      "position": [
-        "rear"
-      ],
-      "description": "205 x 65 mm",
       "dimensions": {
         "length": 205,
         "travel": 65
@@ -528,14 +515,6 @@
       "type": "seatpost-clamp",
       "type_detail": "Seat Clamp",
       "description": "Strange Bolted"
-    },
-    {
-      "type": "seatpost-clamp",
-      "type_detail": "Seatclamp Ø",
-      "description": "34.9 mm",
-      "dimensions": {
-        "diameter": 34.9
-      }
     },
     {
       "type": "shifter",

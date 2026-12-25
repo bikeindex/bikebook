@@ -9,14 +9,15 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "road-biking",
+  "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/montague/2016/fit.jpg",
-  "description": "The FIT is a performance folding road bike by Montague Bikes. Equipped with a carbon fork, disc brakes, and 28mm tires, it's the highest-performance folding road bike in the world.",
+  "description": "The FIT is equipped with mechanical disc brakes. They offer quicker response, more stopping power, and better performance in wet weather than rim brakes.",
   "first_year": 2016,
+  "final_year": 2017,
   "years": {
-    "2026": {
-      "original_msrp": 179500,
+    "2017": {
+      "original_msrp": 129500,
       "original_msrp_currency": "USD",
       "colorways": [
         {
@@ -25,27 +26,32 @@
             "black",
             "green"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/montague/2016/fit.jpg",
-          "variants": [
-            {
-              "sku": "FITDC21",
-              "size": "Large - 21\""
-            },
-            {
-              "sku": "FITDC19",
-              "size": "Medium - 19\""
-            }
-          ]
+          "stock_photo": "https://bikebook.bikeindex.org/montague/2016/fit.jpg"
         }
       ],
-      "url": "https://www.montaguebikes.com/product/fit/",
-      "url_live": true
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-30/20170726203728/https://www.montaguebikes.com/product/fit/",
+      "url_live": false
     },
-    "2016": {}
+    "2016": {
+      "original_msrp": 129500,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Gloss Black/Green",
+          "colors": [
+            "black",
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/montague/2016/fit.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2016-30/20160731013700/https://www.montaguebikes.com/fit-folding-bike.html",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
-    "material_detail": "6061 Series Aluminum",
+    "material_detail": "7005 Series Aluminum",
     "folding": "half-fold"
   },
   "wheels": [
@@ -59,17 +65,14 @@
     }
   ],
   "drivetrain": [
-    "2-front",
+    "3-front",
     "10-rear"
   ],
   "gearing": {
     "front": [
-      34,
+      30,
+      39,
       50
-    ],
-    "rear": [
-      11,
-      25
     ]
   },
   "groupset": {
@@ -90,28 +93,42 @@
     {
       "name": "Medium - 19\"",
       "geometry": {
-        "standover": 711,
         "dimensions_folded": {
           "length": 914,
           "width": 711,
           "height": 305
         },
-        "total_weight": 12,
-        "rider_height_min": 1600,
-        "rider_height_max": 1778
+        "total_weight": 12
       }
     },
     {
       "name": "Large - 21\"",
       "geometry": {
-        "standover": 711,
         "dimensions_folded": {
           "length": 914,
           "width": 711,
           "height": 305
-        },
-        "rider_height_min": 1803,
-        "rider_height_max": 1930
+        }
+      }
+    },
+    {
+      "name": "19”",
+      "geometry": {
+        "dimensions_folded": {
+          "length": 914,
+          "width": 711,
+          "height": 305
+        }
+      }
+    },
+    {
+      "name": "21”",
+      "geometry": {
+        "dimensions_folded": {
+          "length": 914,
+          "width": 711,
+          "height": 305
+        }
       }
     }
   ],
@@ -131,17 +148,12 @@
       "description": "Tektro Mechanical Disc Brakes"
     },
     {
-      "type": "cogcassettefreewheel",
-      "type_detail": "Rear Cogs",
-      "position": [
-        "rear"
-      ],
-      "description": "11-25T"
-    },
-    {
       "type": "crankset",
       "manufacturer": "FSA",
-      "description": "FSA, VERO PRO. 50/34T. Black"
+      "description": "FSA. 50/39/30. Alloy 170mm crank arm. Black",
+      "dimensions": {
+        "length": 170
+      }
     },
     {
       "type": "derailleur",
@@ -149,7 +161,7 @@
         "front"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano Road. 10-Speed. Top Pull"
+      "description": "Shimano Road. 10-Speed for Triple Crankset. Top Pull"
     },
     {
       "type": "derailleur",
@@ -161,7 +173,7 @@
     },
     {
       "type": "fork",
-      "description": "Carbon blades, with ramped dropout"
+      "description": "Carbon blades, with CLIX™ Wheel Release System ramped dropout"
     },
     {
       "type": "handlebar",

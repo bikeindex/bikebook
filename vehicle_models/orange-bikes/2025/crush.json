@@ -58,7 +58,9 @@
     },
     "headset": "ZS44/28.6 | ZS56/40",
     "seatpost_diameter": 30.9,
-    "chainguide_mount": "ISCG05"
+    "seatpost_clamp_diameter": 34.9,
+    "chainguide_mount": "ISCG05",
+    "max_fork_travel": 150
   },
   "suspension": {
     "front": {
@@ -72,7 +74,8 @@
       "position": [
         "front"
       ],
-      "tire_width": 66
+      "tire_width": 66,
+      "tire_width_max": 66
     },
     {
       "bsd": 584,
@@ -82,7 +85,8 @@
       "tire_width": 66,
       "axle": "thru_axle",
       "axle_diameter": 12,
-      "axle_spacing": 148
+      "axle_spacing": 148,
+      "tire_width_max": 66
     }
   ],
   "drivetrain": [
@@ -270,22 +274,6 @@
       "description": "FPD 44mm / 56mm zerostack"
     },
     {
-      "type": "headset",
-      "type_detail": "Tapered Headset",
-      "description": "Upper: ZS44/28.6, Lower: ZS56/40"
-    },
-    {
-      "type": "hub",
-      "position": [
-        "rear"
-      ],
-      "description": "12 x 148 mm Boost",
-      "dimensions": {
-        "axle_diameter": 12,
-        "axle_spacing": 148
-      }
-    },
-    {
       "type": "saddle",
       "manufacturer": "SDG",
       "description": "SDG Bel Air"
@@ -299,14 +287,6 @@
       "type": "seatpost-clamp",
       "type_detail": "Seat Clamp",
       "description": "Strange Bolted"
-    },
-    {
-      "type": "seatpost-clamp",
-      "type_detail": "Seatclamp Ø",
-      "description": "34.9 mm",
-      "dimensions": {
-        "diameter": 34.9
-      }
     },
     {
       "type": "shifter",
