@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.3.0",
+  "id": "m/belize/2006/e-trike",
+  "manufacturer": "Belize",
+  "model": "E-Trike",
+  "model_configuration": "complete",
+  "type": "tricycle",
+  "propulsion": [
+    "pedal-assist",
+    "throttle"
+  ],
+  "primary_activity": "commuting",
+  "handlebar_type": "horizontal",
+  "stock_photo": "https://bikebook.bikeindex.org/belize/2006/e-trike.jpg",
+  "description": "The E-TRIKE comes in two versions, with a basket in red or with a seat in blue. The 24\" front wheel mounted brushless 350 watt hub motor in the E-TRIKE allows it to cruise at 15 mph without pedaling and will cruise at 20 mph with pedal assist. It operates at 36V-12Ah and can travel more than 15 miles with its rechargeable battery pack.\nStreet legal in most jurisdictions. For battery power the key must be on and the pedals turned or the throttle twisted. Once underway there is a cruise control to lock on a steady speed which will be cancelled by the application of either brake.",
+  "first_year": 2006,
+  "final_year": 2006,
+  "years": {
+    "2006": {
+      "colorways": [
+        {
+          "name": "Red",
+          "colors": [
+            "red"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/belize/2006/e-trike.jpg"
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20061216030357/http://www.belizebike.com:80/english/etrikered.html",
+      "url_live": false
+    }
+  },
+  "frame": {
+    "material": "steel"
+  },
+  "wheels": [
+    {
+      "bsd": 507,
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
+  "motors": [
+    {
+      "drive_wheel": "front",
+      "kind": "hub-drive",
+      "battery": {
+        "capacity": 432,
+        "voltage": 36
+      },
+      "rated_power": 350,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "e_vehicle_classifications": [
+            "evc/ca/power-assisted-bicycle"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 24,
+          "throttle_type": "Twist",
+          "e_vehicle_classifications": [
+            "evc/ca/power-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "type": "ebike-battery",
+      "description": "36V-12Ah"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "350W"
+    },
+    {
+      "type": "throttle",
+      "description": "twist throttle"
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "front"
+      ],
+      "description": "24\" wheel",
+      "dimensions": {
+        "diameter": 507
+      }
+    }
+  ]
+}

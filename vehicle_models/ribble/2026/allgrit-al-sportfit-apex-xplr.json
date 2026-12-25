@@ -16,7 +16,7 @@
   "first_year": 2026,
   "years": {
     "2026": {
-      "original_msrp": 142500,
+      "original_msrp": 169900,
       "original_msrp_currency": "GBP",
       "colorways": [
         {
@@ -24,7 +24,7 @@
           "colors": [
             "orange"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/ribble/2026/allgrit-al-sportfit-apex-xplr-satin-copper.png",
+          "stock_photo": "https://bikebook.bikeindex.org/ribble/2026/allgrit-al-sportfit-apex-xplr.png",
           "variants": [
             {
               "sku": "AGRAVALG3APXPFBCOPXXS",
@@ -49,6 +49,14 @@
             {
               "sku": "AGRAVALG2APXPFBC01XLG",
               "size": "Extra Large"
+            },
+            {
+              "sku": "AGRAVALG2APXPFBC01MED",
+              "size": "Medium"
+            },
+            {
+              "sku": "AGRAVALG2APXPFBC01LRG",
+              "size": "Large"
             }
           ]
         }
@@ -85,6 +93,9 @@
       ],
       "tire_width": 45,
       "tire_system": "tubeless_ready",
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_thread_pitch": 1,
       "cassette_interface": "hg",
       "tire_width_max": 50
     }
@@ -113,7 +124,18 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
+    }
+  ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 109
+    },
+    {
+      "load": "gross",
+      "weight": 120
     }
   ],
   "sizes": [
@@ -123,7 +145,7 @@
         "reach": 365,
         "stack": 527,
         "top_tube_effective": 506,
-        "seat_tube_ctc": 450,
+        "seat_tube_ct": 450,
         "head_angle": 69.5,
         "seat_angle": 75,
         "head_tube": 105,
@@ -150,7 +172,7 @@
         "reach": 386,
         "stack": 526,
         "top_tube_effective": 522,
-        "seat_tube_ctc": 470,
+        "seat_tube_ct": 470,
         "head_angle": 70.5,
         "seat_angle": 75.5,
         "head_tube": 105,
@@ -160,6 +182,8 @@
         "bb_drop": 70,
         "fork_rake": 50,
         "fork_length_a2c": 395,
+        "handlebar_width": 660,
+        "stem_length": 90,
         "crank_length": 165,
         "max_seatpost_insertion": 215,
         "seat_height_min": 643,
@@ -177,7 +201,7 @@
         "reach": 394,
         "stack": 545,
         "top_tube_effective": 550,
-        "seat_tube_ctc": 490,
+        "seat_tube_ct": 490,
         "head_angle": 71.5,
         "seat_angle": 74,
         "head_tube": 125,
@@ -187,6 +211,8 @@
         "bb_drop": 67,
         "fork_rake": 50,
         "fork_length_a2c": 395,
+        "handlebar_width": 660,
+        "stem_length": 90,
         "crank_length": 170,
         "max_seatpost_insertion": 235,
         "seat_height_min": 653,
@@ -204,7 +230,7 @@
         "reach": 390,
         "stack": 579,
         "top_tube_effective": 556,
-        "seat_tube_ctc": 510,
+        "seat_tube_ct": 510,
         "head_angle": 71,
         "seat_angle": 74,
         "head_tube": 160,
@@ -214,6 +240,8 @@
         "bb_drop": 70,
         "fork_rake": 50,
         "fork_length_a2c": 395,
+        "handlebar_width": 660,
+        "stem_length": 90,
         "crank_length": 170,
         "max_seatpost_insertion": 255,
         "seat_height_min": 673,
@@ -233,7 +261,7 @@
         "reach": 405,
         "stack": 598,
         "top_tube_effective": 582,
-        "seat_tube_ctc": 530,
+        "seat_tube_ct": 530,
         "head_angle": 71,
         "seat_angle": 73.5,
         "head_tube": 182,
@@ -243,6 +271,8 @@
         "bb_drop": 67.5,
         "fork_rake": 50,
         "fork_length_a2c": 395,
+        "handlebar_width": 660,
+        "stem_length": 90,
         "crank_length": 172.5,
         "max_seatpost_insertion": 275,
         "seat_height_min": 693,
@@ -260,7 +290,7 @@
         "reach": 417,
         "stack": 607,
         "top_tube_effective": 602,
-        "seat_tube_ctc": 550,
+        "seat_tube_ct": 550,
         "head_angle": 72,
         "seat_angle": 73,
         "head_tube": 190,
@@ -270,6 +300,8 @@
         "bb_drop": 65,
         "fork_rake": 50,
         "fork_length_a2c": 395,
+        "handlebar_width": 660,
+        "stem_length": 90,
         "crank_length": 172.5,
         "max_seatpost_insertion": 295,
         "seat_height_min": 713,
@@ -292,6 +324,13 @@
       "description": "M12 x 1.5 mm x 123 mm"
     },
     {
+      "type": "axle-nuts",
+      "position": [
+        "rear"
+      ],
+      "description": "MY25 Alloy UDH Rear Thru Axle"
+    },
+    {
       "type": "bottom-bracket",
       "manufacturer": "SRAM",
       "description": "Sram DUB BSA 68mm Road WIDE Bottom Bracket"
@@ -307,7 +346,11 @@
         "front",
         "rear"
       ],
-      "description": "Level Centre Lock Rotor Lockring"
+      "manufacturer": "SRAM",
+      "description": "Sram Centreline CL Rotor 160mm",
+      "dimensions": {
+        "diameter": 160
+      }
     },
     {
       "type": "chain",

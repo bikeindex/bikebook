@@ -74,7 +74,127 @@
       "url": "https://vamoosecycle.com/products/city-commuter",
       "url_live": true
     },
-    "2024": {}
+    "2025": {
+      "original_msrp": 299900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Matte Gunmetal Grey and Black",
+          "colors": [
+            "silver",
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/vamoose-cycles/2024/city-commuter.jpg",
+          "variants": [
+            {
+              "sku": "VM01CMR10216-MGG",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Sherpa Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/vamoose-cycles/2024/city-commuter-sherpa-blue.jpg",
+          "variants": [
+            {
+              "sku": "VM01CMR10216-MSB",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Vanilla Milkshake White and Lavender",
+          "colors": [
+            "white",
+            "purple"
+          ],
+          "variants": [
+            {
+              "sku": "VM01CMR10216-VML",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Gloss Cherry Red and White",
+          "colors": [
+            "red",
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "VM01CMR10216 - CRW",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-30/20250715044326/https://vamoosecycle.com/products/city-commuter",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 289900,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Matte Gunmetal Grey and Black",
+          "colors": [
+            "silver",
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "VAM000616",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Sherpa Blue",
+          "colors": [
+            "blue"
+          ],
+          "variants": [
+            {
+              "sku": "VAM000700",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Vanilla Milkshake White and Lavender",
+          "colors": [
+            "white",
+            "purple"
+          ],
+          "variants": [
+            {
+              "sku": "VAM000617",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Mint Green and Gloss White",
+          "colors": [
+            "teal",
+            "green",
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "VAM000615",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-26/20240614003303/https://vamoosecycle.com/products/city-commuter",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -87,6 +207,11 @@
         "type": "rack"
       }
     ]
+  },
+  "suspension": {
+    "front": {
+      "travel": 100
+    }
   },
   "wheels": [
     {
@@ -102,6 +227,11 @@
     "1-front",
     "7-rear"
   ],
+  "gearing": {
+    "front": [
+      42
+    ]
+  },
   "groupset": {
     "manufacturer": "Shimano",
     "series": "Tourney",
@@ -122,6 +252,7 @@
       "drive_wheel": "rear",
       "manufacturer": "Ananda",
       "kind": "mid-drive",
+      "sensor_torque": "bottom_bracket_spindle",
       "battery": {
         "capacity": 720,
         "voltage": 48,
@@ -161,7 +292,9 @@
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 32.7
+        "total_weight": 32.7,
+        "rider_height_min": 1575,
+        "rider_height_max": 1930
       }
     }
   ],
@@ -173,6 +306,41 @@
         "rear"
       ],
       "description": "Union Star hydraulic disc 2 piston, 180 mm rotor"
+    },
+    {
+      "type": "brake-pad",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Metallic"
+    },
+    {
+      "type": "chain",
+      "description": "Anti-rust 142 links"
+    },
+    {
+      "type": "chainrings",
+      "manufacturer": "Promax",
+      "description": "PROMAX™ 42T with chain guard"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "type_detail": "Cassette/Freewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO™ 7 Speed"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Crank",
+      "description": "Prowheel™ alloy"
+    },
+    {
+      "type": "e-bike-wiring-harness",
+      "description": "High quality, weather-resistent connectors and wiring harness."
     },
     {
       "type": "ebike-battery",
@@ -203,6 +371,15 @@
       "description": "VAMOOSE BOXER"
     },
     {
+      "type": "handlebar",
+      "manufacturer": "Promax",
+      "description": "PROMAX™ aluminum alloy"
+    },
+    {
+      "type": "kickstand",
+      "description": "Custom built side kick"
+    },
+    {
       "type": "light",
       "type_detail": "Front and rear lights",
       "position": [
@@ -226,9 +403,18 @@
       "description": "Rear, with front mount option"
     },
     {
+      "type": "rim",
+      "description": "Custom build Aluminum alloy"
+    },
+    {
       "type": "saddle",
       "manufacturer": "Velo",
       "description": "Velo VL-6221 Black"
+    },
+    {
+      "type": "seatpost",
+      "manufacturer": "Promax",
+      "description": "PROMAX™ suspension post"
     },
     {
       "type": "shifter",
@@ -237,8 +423,22 @@
       "description": "SHIMANO Tourney 7-SPEED"
     },
     {
+      "type": "stem",
+      "manufacturer": "Promax",
+      "description": "PROMAX™ aluminum alloy"
+    },
+    {
       "type": "throttle",
       "description": "Yes - RIGHT HAND TWIST"
+    },
+    {
+      "type": "tire",
+      "type_detail": "Wheels",
+      "description": "26\"\" X 2.4\"\" KENDA City",
+      "dimensions": {
+        "width": 61,
+        "diameter": 559
+      }
     },
     {
       "type": "unknown",
@@ -256,11 +456,14 @@
       "description": "60 x 10 x 33"
     },
     {
-      "type": "wheel",
-      "description": "26\"\" X 2.4\"\" KENDA City",
-      "dimensions": {
-        "diameter": 559
-      }
+      "type": "unknown",
+      "type_detail": "Controller",
+      "description": "48V 500W controller, rated current 20Amp"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Voltage input",
+      "description": "110V~230V"
     }
   ]
 }

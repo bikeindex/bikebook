@@ -170,13 +170,26 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "6061-T6 Monocoque UK Formed Custom Aluminum",
+    "mounts": [
+      {
+        "type": "bottle",
+        "location": "top_tube"
+      },
+      {
+        "type": "accessory",
+        "location": "top_tube"
+      }
+    ],
     "bottom_bracket": {
       "width": 73
     },
     "headset": "ZS49/28.6 | ZS56/40",
     "seatpost_diameter": 30.9,
+    "seatpost_clamp_diameter": 34.9,
+    "front_derailleur_mount": "none",
     "derailleur_hanger": "SRAM UDH",
-    "chainguide_mount": "ISCG05"
+    "chainguide_mount": "ISCG05",
+    "max_fork_travel": 160
   },
   "suspension": {
     "rear": {
@@ -299,11 +312,6 @@
       }
     },
     {
-      "type": "headset",
-      "type_detail": "Tapered Headset",
-      "description": "Upper: ZS49/28.6, Lower: ZS56/40"
-    },
-    {
       "type": "rear-suspension",
       "type_detail": "Shock",
       "position": [
@@ -317,29 +325,9 @@
       }
     },
     {
-      "type": "rear-suspension",
-      "type_detail": "Shock Length",
-      "position": [
-        "rear"
-      ],
-      "description": "205 x 65 mm",
-      "dimensions": {
-        "length": 205,
-        "travel": 65
-      }
-    },
-    {
       "type": "seatpost-clamp",
       "type_detail": "Seat Clamp",
       "description": "Strange Bolted"
-    },
-    {
-      "type": "seatpost-clamp",
-      "type_detail": "Seatclamp Ø",
-      "description": "34.9 mm",
-      "dimensions": {
-        "diameter": 34.9
-      }
     }
   ]
 }

@@ -10,6 +10,7 @@
     "foot-pedal"
   ],
   "primary_activity": "atb-gravel",
+  "description": "Zydeco LaLa is the new member of the Zydeco gravel family. The frame is made of triple-thickness Columbus Zonal aluminium tubes, fitted with Shimano Sora and two front rings for those who prefer them to 1x set up. Columbus Futura Disc 1-1/8” fork, mechanical disc brakes, flat mount, with discs up to 160mm. Compatible with hydraulic disc brakes. External cable routing facilitate the maintenance of this machine designed to conquer new riders to the increasingly popular discipline of gravel.",
   "first_year": 2020,
   "final_year": 2020,
   "years": {
@@ -30,6 +31,30 @@
   "frame": {
     "material": "aluminum",
     "material_detail": "COLUMBUS Zonal Triple-Butted Aluminum",
+    "mounts": [
+      {
+        "type": "rack",
+        "position": [
+          "rear"
+        ]
+      },
+      {
+        "type": "fender",
+        "position": [
+          "front"
+        ]
+      },
+      {
+        "type": "fender",
+        "position": [
+          "rear"
+        ]
+      },
+      {
+        "type": "top-tube-bag",
+        "location": "top_tube"
+      }
+    ],
     "cable_routing": "external",
     "bottom_bracket": {
       "shell": "BSA",
@@ -37,15 +62,31 @@
     },
     "headset": "ZS44/28.6 | ZS44/30",
     "seatpost_diameter": 27.2,
-    "seatpost_clamp_diameter": 31.8
+    "seatpost_clamp_diameter": 31.8,
+    "front_derailleur_mount": "Clamp-on Ø 31,8mm"
   },
   "wheels": [
     {
       "bsd": 622,
       "position": [
-        "front",
         "rear"
       ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "axle_length": 158,
+      "tire_width_max": 42
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_length": 119,
+      "axle_thread_pitch": 1.5,
       "tire_width_max": 42
     }
   ],
@@ -166,17 +207,6 @@
   ],
   "components": [
     {
-      "type": "derailleur",
-      "type_detail": "Ft. derailleur",
-      "position": [
-        "front"
-      ],
-      "description": "Clamp-on Ø 31,8mm",
-      "dimensions": {
-        "diameter": 31.8
-      }
-    },
-    {
       "type": "fork",
       "description": "COLUMBUS Disc Alu/Carbon 1\"-1/8"
     },
@@ -187,7 +217,7 @@
     {
       "type": "included-not-installed",
       "type_detail": "Spare Derailleur Hanger",
-      "description": "Front&Rear fender compatibile, rear rack eyelets / Extra hanger / Fast fuel eyelets"
+      "description": "Extra hanger"
     }
   ]
 }

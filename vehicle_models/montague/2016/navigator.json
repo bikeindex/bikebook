@@ -11,11 +11,12 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/montague/2016/navigator.jpg",
-  "description": "The Montague Navigator is a full-size, 27-speed pavement bike with mechanical disc brakes and 35mm tires. Like all Montague Bikes models, it folds in seconds to a compact size for easy storage and travel.",
+  "description": "The Navigator is a multi-use folding bike with standard 700c wheels and all the bells and whistles. Knobby 35mm tires, 27 speeds, and disc brakes has it at home on paved or un-paved roads.",
   "first_year": 2016,
+  "final_year": 2017,
   "years": {
-    "2026": {
-      "original_msrp": 124000,
+    "2017": {
+      "original_msrp": 95900,
       "original_msrp_currency": "USD",
       "colorways": [
         {
@@ -26,54 +27,64 @@
           "stock_photo": "https://bikebook.bikeindex.org/montague/2016/navigator.jpg",
           "variants": [
             {
-              "sku": "NAVDC21 N RS",
-              "size": "Large - 21\""
-            },
-            {
-              "sku": "NAVDC19 N RS",
-              "size": "Medium - 19\""
-            },
-            {
-              "sku": "NAVDC17 N RS",
+              "sku": "NAV DC 17",
               "size": "Small - 17\""
             },
             {
-              "sku": "NAVDC17",
-              "size": "Small - 17\"",
-              "original_msrp": 129500
+              "sku": "NAV DC 19",
+              "size": "Medium - 19\""
             },
             {
-              "sku": "NAVDC19",
-              "size": "Medium - 19\"",
-              "original_msrp": 129500
-            },
-            {
-              "sku": "NAVDC21",
-              "size": "Large - 21\"",
-              "original_msrp": 129500
+              "sku": "NAV DC 21",
+              "size": "Large - 21\""
             }
           ]
         }
       ],
-      "url": "https://www.montaguebikes.com/product/navigator/",
-      "url_live": true
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-26/20170629122833/https://www.montaguebikes.com/product/navigator/",
+      "url_live": false
     },
-    "2016": {}
+    "2016": {
+      "original_msrp": 95900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Midnight Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/montague/2016/navigator.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2016-30/20160727010957/https://www.montaguebikes.com/navigator-folding-commuter-bike.html",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
-    "material_detail": "6061 Series Aluminum",
-    "folding": "half-fold"
+    "material_detail": "7005 Series Aluminum",
+    "folding": "half-fold",
+    "mounts": [
+      {
+        "type": "rack"
+      }
+    ]
   },
   "wheels": [
     {
       "bsd": 622,
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "tire_width": 35,
       "axle": "quick_release"
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 35
     }
   ],
   "drivetrain": [
@@ -85,10 +96,6 @@
       28,
       38,
       48
-    ],
-    "rear": [
-      11,
-      25
     ]
   },
   "groupset": {
@@ -109,41 +116,62 @@
     {
       "name": "Small - 17\"",
       "geometry": {
-        "standover": 699,
         "dimensions_folded": {
           "length": 914,
           "width": 711,
           "height": 305
-        },
-        "rider_height_min": 1422,
-        "rider_height_max": 1575
+        }
       }
     },
     {
       "name": "Medium - 19\"",
       "geometry": {
-        "standover": 718,
         "dimensions_folded": {
           "length": 914,
           "width": 711,
           "height": 305
         },
-        "total_weight": 13.2,
-        "rider_height_min": 1600,
-        "rider_height_max": 1778
+        "total_weight": 13.2
       }
     },
     {
       "name": "Large - 21\"",
       "geometry": {
-        "standover": 718,
         "dimensions_folded": {
           "length": 914,
           "width": 711,
           "height": 305
-        },
-        "rider_height_min": 1803,
-        "rider_height_max": 1930
+        }
+      }
+    },
+    {
+      "name": "17″",
+      "geometry": {
+        "dimensions_folded": {
+          "length": 914,
+          "width": 711,
+          "height": 305
+        }
+      }
+    },
+    {
+      "name": "19”",
+      "geometry": {
+        "dimensions_folded": {
+          "length": 914,
+          "width": 711,
+          "height": 305
+        }
+      }
+    },
+    {
+      "name": "21”",
+      "geometry": {
+        "dimensions_folded": {
+          "length": 914,
+          "width": 711,
+          "height": 305
+        }
       }
     }
   ],
@@ -159,21 +187,16 @@
         "front",
         "rear"
       ],
-      "manufacturer": "Tektro",
-      "description": "Tektro mechanical disc brakes."
-    },
-    {
-      "type": "cogcassettefreewheel",
-      "type_detail": "Rear Cogs",
-      "position": [
-        "rear"
-      ],
-      "description": "11-25T"
+      "manufacturer": "Promax",
+      "description": "Promax mechanical disc brakes."
     },
     {
       "type": "crankset",
       "manufacturer": "SR Suntour",
-      "description": "SR Suntour. 48/38/28. Alloy 175mm crank arm (170mm on 17″ frame)"
+      "description": "SR Suntour. 48/38/28. Alloy 170mm crank arm. Black.",
+      "dimensions": {
+        "length": 170
+      }
     },
     {
       "type": "derailleur",
@@ -200,7 +223,7 @@
     },
     {
       "type": "fork",
-      "description": "Full Cro-Mo, with disc mounts and ramped dropout."
+      "description": "Full Cro-Mo, with disc mounts and CLIX™ Wheel Release System ramped dropout."
     },
     {
       "type": "handlebar",
@@ -214,7 +237,7 @@
       "type": "hub",
       "type_detail": "Hubset",
       "manufacturer": "Formula",
-      "description": "Formula, Alloy, quick release. Disc ready."
+      "description": "Formula, Alloy. CLIX™ front quick release. Disc ready."
     },
     {
       "type": "pedals",
@@ -246,7 +269,7 @@
     },
     {
       "type": "stem",
-      "description": "Angle adjustable stem."
+      "description": "Octagon™ height adjustable stem. No tools required."
     },
     {
       "type": "tire",

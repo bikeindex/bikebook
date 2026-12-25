@@ -9,15 +9,13 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "road-biking",
+  "primary_activity": "road-all-road",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/ribble/2026/ultra-road-105-di2.png",
   "description": "An ULTRA series carbon bike, built around a geometry that works with you, not against you. This build combines Shimano 105 Di2 electronic shifting, Mavic Allroad wheels and Vittoria Rubino tyres to deliver race-level performance that more riders can hold for longer. Finished with the Selle Italia Model X Lite saddle.",
   "first_year": 2026,
   "years": {
     "2026": {
-      "original_msrp": 259000,
-      "original_msrp_currency": "GBP",
       "colorways": [
         {
           "name": "Damson Metallic",
@@ -134,7 +132,8 @@
       "position": [
         "front"
       ],
-      "tire_width": 28,
+      "tire_width": 32,
+      "tire_system": "tubeless_ready",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_thread_pitch": 1.5,
@@ -145,7 +144,8 @@
       "position": [
         "rear"
       ],
-      "tire_width": 28,
+      "tire_width": 32,
+      "tire_system": "tubeless_ready",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_thread_pitch": 1,
@@ -178,6 +178,16 @@
       "rotor_diameter": 160
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 110
+    },
+    {
+      "load": "gross",
+      "weight": 120
+    }
+  ],
   "sizes": [
     {
       "name": "XX Small",
@@ -185,7 +195,7 @@
         "reach": 356,
         "stack": 499,
         "top_tube_effective": 485,
-        "seat_tube_ctc": 420,
+        "seat_tube_ct": 420,
         "head_angle": 70.5,
         "seat_angle": 75.5,
         "head_tube": 100,
@@ -210,7 +220,7 @@
         "reach": 367,
         "stack": 516,
         "top_tube_effective": 506,
-        "seat_tube_ctc": 450,
+        "seat_tube_ct": 450,
         "head_angle": 71,
         "seat_angle": 75,
         "head_tube": 112,
@@ -235,7 +245,7 @@
         "reach": 376,
         "stack": 538,
         "top_tube_effective": 525,
-        "seat_tube_ctc": 480,
+        "seat_tube_ct": 480,
         "head_angle": 72,
         "seat_angle": 74.5,
         "head_tube": 132,
@@ -260,7 +270,7 @@
         "reach": 379,
         "stack": 560,
         "top_tube_effective": 545,
-        "seat_tube_ctc": 500,
+        "seat_tube_ct": 500,
         "head_angle": 73,
         "seat_angle": 73.5,
         "head_tube": 152,
@@ -287,7 +297,7 @@
         "reach": 393,
         "stack": 579,
         "top_tube_effective": 565,
-        "seat_tube_ctc": 520,
+        "seat_tube_ct": 520,
         "head_angle": 73,
         "seat_angle": 73.5,
         "head_tube": 172,
@@ -312,7 +322,7 @@
         "reach": 408,
         "stack": 599,
         "top_tube_effective": 585,
-        "seat_tube_ctc": 540,
+        "seat_tube_ct": 540,
         "head_angle": 73,
         "seat_angle": 73.5,
         "head_tube": 192,
@@ -402,11 +412,6 @@
       "description": "Shimano BTDN3001 Di2 Battery 3-Port"
     },
     {
-      "type": "electronic-shifting-part",
-      "manufacturer": "Shimano",
-      "description": "Shimano EW-EC300 Di2 Charging Cable 1700mm USB"
-    },
-    {
       "type": "fork",
       "manufacturer": "Ribble",
       "description": "Ribble Ultra-Road Carbon Fork 55 Rake Grey"
@@ -419,6 +424,10 @@
     {
       "type": "handlebar",
       "description": "Level Alloy Handlebar"
+    },
+    {
+      "type": "internal-frame-storage",
+      "description": "Internal downtube storage compartment"
     },
     {
       "type": "saddle",
@@ -437,6 +446,18 @@
       "type": "shift-and-brake-lever",
       "manufacturer": "Shimano",
       "description": "Shimano ST-R7170 105 STI Lever & BR-R7170 Caliper 12spd RH"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Vittoria Rubino V TLR G2.0 Black 700x32mm",
+      "dimensions": {
+        "width": 32,
+        "diameter": 622
+      }
     },
     {
       "type": "tube",

@@ -9,9 +9,9 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "commuting",
-  "handlebar_type": "horizontal",
-  "description": "1",
+  "primary_activity": "road-triathlon",
+  "handlebar_type": "forward",
+  "description": "WYSIWYG (What You See Is What You Get) is a long time classic in Cinelli Triathlon and Time Trial frame concept. The brand new Wysiwyg frame, Team Colpack Ballan Ltd Colour, is the TT machine in carbon monocoque, with dedicated carbon fork. The super-reactive geometry with ultra-short chain stays (395mm in all sizes) for added stiffness, alongside with the generous but aero shapes of the tubing and the integrated elements, all address the maximum performance and speed against time, keeping the athlete in the most compact and aerodynamic position on the saddle. The TT frame for experienced riders. Available as a frame kit (complete with handlebar, extensions, seatpost, stem and front brake) or as a complete bicycle fitted with Ultegra Di2.",
   "first_year": 2021,
   "final_year": 2021,
   "years": {
@@ -34,7 +34,8 @@
       "width": 86.5,
       "spindle": "24mm"
     },
-    "headset": "IS42/28.6 | IS42/30"
+    "headset": "IS42/28.6 | IS42/30",
+    "front_derailleur_mount": "Braze on"
   },
   "wheels": [
     {
@@ -43,7 +44,7 @@
         "front"
       ],
       "tire_width": 25,
-      "axle_spacing": 130,
+      "axle_spacing": 100,
       "tire_width_max": 25
     },
     {
@@ -52,6 +53,7 @@
         "rear"
       ],
       "tire_width": 25,
+      "axle_spacing": 130,
       "tire_width_max": 25
     }
   ],
@@ -76,10 +78,15 @@
   },
   "brakes": [
     {
+      "type": "caliper",
+      "position": [
+        "rear"
+      ]
+    },
+    {
       "type": "linear-pull",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "caliper_mount": "Brake Bosses"
     }
@@ -195,11 +202,18 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano Ultegra direct mount rear / TRP Aero V-brake front"
+      "description": "Shimano Ultegra direct mount"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "TRP",
+      "description": "TRP Aero V-brake"
     },
     {
       "type": "chain",

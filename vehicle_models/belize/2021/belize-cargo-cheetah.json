@@ -24,6 +24,7 @@
           "colors": [
             "blue"
           ],
+          "stock_photo": "https://bikebook.bikeindex.org/belize/2021/belize-cargo-cheetah.jpg",
           "variants": [
             {
               "sku": "91001-BLU",
@@ -47,7 +48,39 @@
       "url": "https://belizebike.com/products/belize-cargo-cheetah-e-bike",
       "url_live": true
     },
-    "2021": {}
+    "2021": {
+      "original_msrp": 650000,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/belize/2021/belize-cargo-cheetah.jpg",
+          "variants": [
+            {
+              "sku": "91001BLU",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "91001BLK",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20210804232658/https://belizebike.com/products/belize-cargo-cheetah-e-bike",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -55,7 +88,10 @@
       {
         "type": "fender"
       }
-    ]
+    ],
+    "bottom_bracket": {
+      "spindle": "square taper"
+    }
   },
   "wheels": [
     {
@@ -90,10 +126,21 @@
   ],
   "motors": [
     {
+      "id": "c/bafang/m400-mm-g330-250-c",
       "drive_wheel": "rear",
       "manufacturer": "Bafang",
-      "model": "M400",
+      "model": "MM G330.250.C",
+      "model_group": "M400",
       "kind": "mid-drive",
+      "spindle": "square taper",
+      "sensor_cadence": true,
+      "sensor_torque": "bottom_bracket_spindle",
+      "certifications": [
+        "EN 14764",
+        "CE",
+        "RoHS"
+      ],
+      "water_rating": "IPX5",
       "battery": {
         "capacity": 374,
         "voltage": 36,
@@ -101,6 +148,7 @@
         "cells": "Samsung"
       },
       "rated_power": 250,
+      "max_torque": 80,
       "operating_modes": [
         {
           "mode": "assist",

@@ -10,6 +10,7 @@
     "foot-pedal"
   ],
   "primary_activity": "road-biking",
+  "description": "The racing bicycle for all seasons: the frame made with aluminum tubes Columbus Airplane, the wheel passages designed to allow the assembly of mudguards or the use of generous tires, along with the possibility of mounting a rear rack, make Semper the ideal vehicle for winter workouts, outdoor trips or urban commuting.",
   "first_year": 2018,
   "final_year": 2018,
   "years": {
@@ -49,14 +50,15 @@
         ]
       }
     ],
-    "cable_routing": "internal",
+    "cable_routing": "external",
     "bottom_bracket": {
       "shell": "BSA",
       "width": 68
     },
     "headset": "ZS44/28.6 | EC44/40",
     "seatpost_diameter": 27.2,
-    "seatpost_clamp_diameter": 31.8
+    "seatpost_clamp_diameter": 31.8,
+    "front_derailleur_mount": "Clamp Ø31,8mm"
   },
   "wheels": [
     {
@@ -64,6 +66,10 @@
       "position": [
         "rear"
       ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "axle_length": 167,
       "tire_width_max": 30
     },
     {
@@ -71,7 +77,11 @@
       "position": [
         "front"
       ],
-      "axle_spacing": 167,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_length": 119,
+      "axle_thread_pitch": 1.5,
       "tire_width_max": 30
     }
   ],
@@ -196,17 +206,6 @@
     }
   ],
   "components": [
-    {
-      "type": "derailleur",
-      "type_detail": "Ft. derailleur",
-      "position": [
-        "front"
-      ],
-      "description": "Clamp Ø31,8mm",
-      "dimensions": {
-        "diameter": 31.8
-      }
-    },
     {
       "type": "fork",
       "description": "COLUMBUS Disc 1-1/8” - 1-1/2” Tapered Alu/Carbon"
