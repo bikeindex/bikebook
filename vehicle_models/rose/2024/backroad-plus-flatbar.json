@@ -85,30 +85,10 @@
   },
   "wheels": [
     {
-      "bsd": 622,
-      "position": [
-        "front"
-      ],
-      "tire_width": 100,
-      "tire_system": "tubeless_ready",
-      "axle_diameter": 12,
-      "axle_spacing": 100
-    },
-    {
-      "bsd": 622,
-      "position": [
-        "rear"
-      ],
-      "tire_width": 100,
-      "tire_system": "tubeless_ready",
-      "axle": "thru_axle"
-    },
-    {
       "bsd": 584,
       "position": [
         "front"
       ],
-      "configured": false,
       "tire_system": "tubeless_ready",
       "axle_diameter": 12,
       "axle_spacing": 100
@@ -118,9 +98,10 @@
       "position": [
         "rear"
       ],
-      "configured": false,
       "tire_system": "tubeless_ready",
-      "axle": "thru_axle"
+      "axle_diameter": 12,
+      "axle_spacing": 148,
+      "cassette_interface": "freewheel"
     }
   ],
   "drivetrain": [
@@ -277,7 +258,16 @@
       "position": [
         "front"
       ],
-      "description": "Front wheel: Shimano BL-MT200 / BR-UR300, black 1000mm"
+      "manufacturer": "Shimano",
+      "description": "Shimano BL-MT200 / BR-UR300, black 1000mm"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano BL-MT200 / BR-UR300, black 1700mm"
     },
     {
       "type": "chain",
@@ -294,7 +284,10 @@
     },
     {
       "type": "crankset",
-      "description": "Miranda Chainflow 3D, Boost Spider, 42 teeth 42T"
+      "description": "Miranda Chainflow 3D, Boost Spider, 42 teeth 42T; Miranda Delta for Shimano EP8, 170mm",
+      "dimensions": {
+        "length": 170
+      }
     },
     {
       "type": "derailleur",
@@ -346,6 +339,9 @@
     },
     {
       "type": "wheel",
+      "position": [
+        "front"
+      ],
       "manufacturer": "DT Swiss",
       "description": "DT Swiss HG1800 Spline Hybrid, 12x100TA, 622x24C, TLR, 29\"",
       "dimensions": {
@@ -356,7 +352,20 @@
     },
     {
       "type": "wheel",
-      "description": "27.5\"\" / 28\"\"\""
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss HG1800 Spline Hybrid, 3-pawl, steel freewheel, 12x148TA boost, 622x24C, TLR, 29\"",
+      "dimensions": {
+        "diameter": 622,
+        "axle_diameter": 12,
+        "axle_spacing": 148
+      }
+    },
+    {
+      "type": "wheel",
+      "description": "27.5\"\" / 28\"\""
     }
   ]
 }

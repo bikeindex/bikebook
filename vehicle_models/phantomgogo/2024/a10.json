@@ -35,10 +35,53 @@
       "url": "https://www.phantomgogo.com/products/a10-electric-standing-scooter",
       "url_live": true
     },
-    "2024": {}
+    "2025": {
+      "original_msrp": 49900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/phantomgogo/2024/a10.jpg",
+          "variants": [
+            {
+              "sku": "A10-black",
+              "gtin": "860011779506"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-05/20250125121516/https://www.phantomgogo.com/products/a10-electric-standing-scooter",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 49900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/phantomgogo/2024/a10-white.jpg"
+        },
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/phantomgogo/2024/a10-grey.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240422100153/https://www.phantomgogo.com/products/p9-electric-standing-scooter",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "steel"
+    "material": "steel",
+    "folding": "stem-fold"
   },
   "wheels": [
     {
@@ -46,6 +89,21 @@
       "position": [
         "front",
         "rear"
+      ],
+      "tire_width": 54
+    }
+  ],
+  "brakes": [
+    {
+      "type": "drum-brake",
+      "position": [
+        "front"
+      ]
+    },
+    {
+      "type": "motor-brake",
+      "position": [
+        "motor"
       ]
     }
   ],
@@ -53,11 +111,20 @@
     {
       "drive_wheel": "rear",
       "kind": "hub-drive",
+      "water_rating": "IPX5",
+      "battery": {
+        "capacity": 365,
+        "voltage": 36.5,
+        "charging_time": 360
+      },
       "rated_power": 400,
       "operating_modes": [
         {
           "mode": "throttle",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 24,
+          "range_claimed": 45,
+          "max_slope": 9
         }
       ]
     }
@@ -70,10 +137,42 @@
   ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "dimensions": {
+          "length": 1143,
+          "width": 439,
+          "height": 1212
+        },
+        "dimensions_folded": {
+          "length": 1143,
+          "width": 439,
+          "height": 516
+        },
+        "total_weight": 19.1,
+        "rider_height_min": 1397,
+        "rider_height_max": 1981,
+        "rider_age_min": 12
+      }
     }
   ],
   "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Front drum brake and rear electric brake"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "36.5V 10Ah 365Wh"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "400W"
+    },
     {
       "type": "tire",
       "position": [
@@ -84,6 +183,11 @@
       "dimensions": {
         "diameter": 152
       }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Min Load",
+      "description": "88 lbs"
     }
   ]
 }

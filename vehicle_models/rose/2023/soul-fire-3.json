@@ -2,6 +2,7 @@
   "schema_version": "2.3.0",
   "id": "m/rose/2023/soul-fire-3",
   "manufacturer": "ROSE",
+  "model_group": "Soul Fire",
   "model": "Soul Fire 3",
   "model_configuration": "complete",
   "type": "bike",
@@ -50,7 +51,27 @@
       "url": "https://www.rosebikes.com/p/rose-soul-fire-3-2704621",
       "url_live": true
     },
-    "2023": {}
+    "2023": {
+      "original_msrp": 349900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Matt Black/Yellow",
+          "colors": [
+            "black",
+            "yellow"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2023/soul-fire-3.png",
+          "variants": [
+            {
+              "sku": "232149704"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-23/20230604100131/https://www.rosebikes.com/rose-soul-fire-3-2704621",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -64,6 +85,7 @@
       "spring": "air"
     },
     "rear": {
+      "travel": 190,
       "shock_length": 222,
       "shock_stroke": 70,
       "spring": "coil"
@@ -86,7 +108,10 @@
         "rear"
       ],
       "tire_width": 61,
-      "tire_system": "tubeless_ready"
+      "tire_system": "tubeless_ready",
+      "axle_diameter": 12,
+      "axle_spacing": 148,
+      "cassette_interface": "xd"
     }
   ],
   "drivetrain": [
@@ -158,6 +183,7 @@
         "standover": 760,
         "bb_drop": -2,
         "bb_height": 355,
+        "total_weight": 15.9,
         "rider_height_min": 1730,
         "rider_height_max": 1820
       }
@@ -211,7 +237,16 @@
       "position": [
         "front"
       ],
-      "description": "Front wheel: SRAM Code RSC, black PM"
+      "manufacturer": "SRAM",
+      "description": "SRAM Code RSC, black PM"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM Code RSC, black"
     },
     {
       "type": "chain",
@@ -319,7 +354,7 @@
         "rear"
       ],
       "manufacturer": "Schwalbe",
-      "description": "Schwalbe Big Betty Evolution, Super Gravity, TLE, Addix Soft, black 27.5x2.4",
+      "description": "Schwalbe Big Betty Evolution, Super Gravity, TLE, Addix Soft, black 27.5x2.4; Schwalbe Magic Mary Evolution, Super Gravity, TLE, Addix Soft, black 27.5x2.4",
       "dimensions": {
         "width": 60.96,
         "diameter": 584
@@ -327,11 +362,28 @@
     },
     {
       "type": "wheel",
-      "description": "Front wheel: DT Swiss FR1950 Classic, 584x30C, 15x110mm, TLR, Boost, 27.5\"",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss FR1950 Classic, 584x30C, 15x110mm, TLR, Boost, 27.5\"",
       "dimensions": {
         "diameter": 584,
         "axle_diameter": 15,
         "axle_spacing": 110
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss FR1950 Classic, 584x30C, 12x148mm, TLR, Boost, XD, 27.5\"",
+      "dimensions": {
+        "diameter": 584,
+        "axle_diameter": 12,
+        "axle_spacing": 148
       }
     }
   ]

@@ -75,10 +75,69 @@
       "url": "https://www.phantomgogo.com/products/p14-ebike",
       "url_live": true
     },
-    "2025": {}
+    "2025": {
+      "original_msrp": 62999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Arctic White",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/phantomgogo/2025/p14-arctic-white.jpg",
+          "variants": [
+            {
+              "gtin": "860011883913",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Storm Gray",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/phantomgogo/2025/p14.jpg",
+          "variants": [
+            {
+              "gtin": "860011883937",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Electric Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/phantomgogo/2025/p14-electric-blue.jpg",
+          "variants": [
+            {
+              "gtin": "860011883906",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Cosmic Pink",
+          "colors": [
+            "pink"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/phantomgogo/2025/p14-cosmic-pink.jpg",
+          "variants": [
+            {
+              "gtin": "860011883920",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-13/20250320015057/https://www.phantomgogo.com/products/p14-ebike",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "steel",
+    "material": "aluminum",
     "folding": "half-fold"
   },
   "suspension": {
@@ -108,10 +167,12 @@
       "certifications": [
         "UL 2849"
       ],
+      "water_rating": "IPX4",
       "battery": {
         "capacity": 281,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "charging_time": 240
       },
       "rated_power": 350,
       "operating_modes": [
@@ -129,6 +190,7 @@
           "mode": "throttle",
           "availability": "stock",
           "max_slope": 15,
+          "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -146,11 +208,17 @@
     {
       "name": "One Size",
       "geometry": {
+        "wheelbase": 950,
+        "dimensions": {
+          "length": 1270,
+          "height": 1030
+        },
         "dimensions_folded": {
           "length": 800,
           "height": 599
         },
-        "total_weight": 21.1
+        "total_weight": 21.1,
+        "rider_age_min": 15
       }
     }
   ],
@@ -180,14 +248,25 @@
       "description": "Anti-Slip Throttle"
     },
     {
-      "type": "unknown",
-      "type_detail": "Safety Features",
-      "description": "LED Lights, Anti-Slip Throttle"
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "14 inch",
+      "dimensions": {
+        "diameter": 254
+      }
     },
     {
       "type": "unknown",
       "type_detail": "Warranty",
       "description": "1 Year"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Min. Supported Weight",
+      "description": "70 lbs"
     }
   ]
 }

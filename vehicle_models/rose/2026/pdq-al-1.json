@@ -65,16 +65,18 @@
       "position": [
         "front"
       ],
-      "tire_width": 110,
+      "tire_width": 61,
       "axle_diameter": 15,
       "axle_spacing": 110
     },
     {
-      "bsd": 622,
+      "bsd": 584,
       "position": [
         "rear"
       ],
-      "tire_width": 61
+      "tire_width": 61,
+      "axle_diameter": 12,
+      "axle_spacing": 148
     }
   ],
   "drivetrain": [
@@ -101,7 +103,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "rotor_diameter": 180
     }
   ],
   "weight_limits": [
@@ -207,7 +210,28 @@
       "position": [
         "front"
       ],
-      "description": "Front wheel: Shimano BL-MT200, (L), BR-MT200 (F) black"
+      "manufacturer": "Shimano",
+      "description": "Shimano BL-MT200, (L), BR-MT200 (F) black"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano BL-MT200, BR-MT200 (R), black"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SM-RT10, 180mm Ø180mm",
+      "dimensions": {
+        "diameter": 180
+      }
     },
     {
       "type": "chain",
@@ -304,11 +328,26 @@
     },
     {
       "type": "wheel",
+      "position": [
+        "front"
+      ],
       "manufacturer": "ROSE",
-      "description": "Front: Rose XC27 15x110, 27.5\" [XS, S], rear: Rose XC29, 29'' [M, L, XL]",
+      "description": "Rose XC27 15x110, 27.5\" [XS, S], rear: Rose XC29, 29'' [M, L, XL]",
       "dimensions": {
         "axle_diameter": 15,
         "axle_spacing": 110
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "description": "12x148 Boost, 30mm IW, FHB-SHIM-MS, CL Disc, Rim Tape, 27.5\"",
+      "dimensions": {
+        "diameter": 584,
+        "axle_diameter": 12,
+        "axle_spacing": 148
       }
     }
   ]

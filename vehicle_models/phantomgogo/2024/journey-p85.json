@@ -2,6 +2,7 @@
   "schema_version": "2.3.0",
   "id": "m/phantomgogo/2024/journey-p85",
   "manufacturer": "Phantomgogo",
+  "model_group": "Journey",
   "model": "Journey P85",
   "model_configuration": "complete",
   "type": "e-scooter",
@@ -77,6 +78,62 @@
       "url": "https://www.phantomgogo.com/products/journey-p85",
       "url_live": true
     },
+    "2025": {
+      "original_msrp": 29900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "p85-SCT-bk",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Red",
+          "colors": [
+            "red"
+          ],
+          "variants": [
+            {
+              "sku": "p85-SCT-R",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "variants": [
+            {
+              "sku": "p85-SCT-blue",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "p85-SCT-w",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-05/20250125132109/https://www.phantomgogo.com/products/journey-p85",
+      "url_live": false
+    },
     "2024": {}
   },
   "frame": {
@@ -92,11 +149,30 @@
       ]
     }
   ],
+  "brakes": [
+    {
+      "type": "disc-mechanical",
+      "position": [
+        "rear"
+      ]
+    },
+    {
+      "type": "motor-brake",
+      "position": [
+        "motor"
+      ]
+    }
+  ],
   "motors": [
     {
       "certifications": [
         "UL 2272"
       ],
+      "battery": {
+        "capacity": 184,
+        "voltage": 36,
+        "chemistry": "li-ion"
+      },
       "rated_power": 350,
       "operating_modes": [
         {
@@ -104,7 +180,8 @@
           "availability": "stock",
           "max_speed": 25,
           "range_claimed": 19,
-          "max_slope": 8
+          "max_slope": 8,
+          "throttle_type": "Twist"
         }
       ]
     }
@@ -119,7 +196,18 @@
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 12.1
+        "dimensions": {
+          "length": 1090,
+          "width": 424,
+          "height": 1069
+        },
+        "dimensions_folded": {
+          "length": 1090,
+          "width": 424,
+          "height": 569
+        },
+        "total_weight": 12.1,
+        "rider_age_min": 12
       }
     }
   ],
@@ -133,27 +221,49 @@
       "description": "Dual Braking"
     },
     {
+      "type": "ebike-battery",
+      "description": "5.1Ah 36V DC Lithium Battery"
+    },
+    {
+      "type": "ebike-displayremote",
+      "description": "LED Display"
+    },
+    {
       "type": "ebike-motor",
       "description": "350W Brushless"
+    },
+    {
+      "type": "fork",
+      "position": [
+        "front"
+      ],
+      "description": "Rigid Steel Fork"
     },
     {
       "type": "light",
       "description": "Reflectors, Flashing Lights"
     },
     {
-      "type": "unknown",
-      "type_detail": "Foldable",
-      "description": "2-Step Mechanism"
+      "type": "throttle",
+      "description": "Twist Throttle"
     },
     {
-      "type": "unknown",
-      "type_detail": "Safety Features",
-      "description": "Reflectors, Flashing Lights"
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "8.5\" anti-slip rubber"
     },
     {
       "type": "unknown",
       "type_detail": "Warranty",
       "description": "1 Year"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Min. Supported Weight",
+      "description": "44 lbs"
     },
     {
       "type": "wheel",

@@ -9,7 +9,7 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "atb-gravel",
+  "primary_activity": "road-endurance-sportive",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/rose/2025/blend-road.png",
   "description": "Forget the rules. With the Blend Road, you decide where to go. It’s light and flexible, fast and stable – an aluminium road bike where everything comes together: Affordable for those just starting out. Comfortable to keep you engaged. Nice and clean, so you can shine – whether on fast group rides or everyday journeys. Highlights: • Carbon fork – less weight and more comfort • 40 mm tyre clearance – also suitable for gravel tyres • Hydraulic disc brakes – safe braking without compromise • Integrated cable routing – a clean look and more space on the handlebar • Ground-down weld seams¹ – seamless transitions, just like with carbon • Ready for everyday life – mudguard and kickstand separately available • UDH mounting standard – future-proof for all shifting systems The Blend Road comes with the Shimano Cues groupset featuring 2x10 gears – versatile, robust and ideal for beginners. Road bike tyres from Continental and G20 aluminium wheels combine speed, comfort and stability. The slim Selle Italia saddle offers a sporty fit and remains comfortable for a long time. Get on and let’s go. Weight: approx. 10.3 kg, may vary by up to +/- 5 % due to manufacturing tolerances, weight for matt salmon frame, size M, without pedals. ¹ Only for models in matt salmon / matt black",
@@ -306,7 +306,13 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
         "rear"
       ],
       "rotor_diameter": 160
@@ -513,9 +519,32 @@
     {
       "type": "brake",
       "position": [
+        "front",
         "rear"
       ],
-      "description": "Rear wheel: Shimano Bremsscheibe SM-RT10, 160mm Ø160mm",
+      "manufacturer": "Shimano",
+      "description": "Shimano CUES, ST-U6030; Shimano ST-U6030(L), BR-U6030(R)"
+    },
+    {
+      "type": "brake-rotor",
+      "type_detail": "Front Rotor",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SM-RT10, 180mm Ø180mm",
+      "dimensions": {
+        "diameter": 180
+      }
+    },
+    {
+      "type": "brake-rotor",
+      "type_detail": "Rear Rotor",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Bremsscheibe SM-RT10, 160mm Ø160mm",
       "dimensions": {
         "diameter": 160
       }
@@ -610,6 +639,9 @@
     },
     {
       "type": "wheel",
+      "position": [
+        "front"
+      ],
       "manufacturer": "ROSE",
       "description": "Rose FW G20 622 Fade R J-Bend CL 28\"",
       "dimensions": {
@@ -618,7 +650,11 @@
     },
     {
       "type": "wheel",
-      "description": "700C\"",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "ROSE",
+      "description": "Rose HR G20 622 Fade R J-Bend CL, 28\"",
       "dimensions": {
         "diameter": 622
       }

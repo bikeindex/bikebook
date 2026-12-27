@@ -2,13 +2,14 @@
   "schema_version": "2.3.0",
   "id": "m/rose/2023/thrill-hill-2",
   "manufacturer": "ROSE",
+  "model_group": "Thrill Hill",
   "model": "Thrill Hill 2",
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "mtb",
+  "primary_activity": "mtb-cross-country",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/rose/2023/thrill-hill-2.png",
   "geometry_photo": "https://bikebook.bikeindex.org/rose/2023/thrill-hill-2-geometry.svg",
@@ -37,7 +38,33 @@
       "url": "https://www.rosebikes.com/p/rose-thrill-hill-2-2699091",
       "url_live": true
     },
-    "2023": {}
+    "2023": {
+      "original_msrp": 339900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Matt Black/Piano Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2023/thrill-hill-2-matt-black-piano-black.png",
+          "variants": [
+            {
+              "sku": "231371202"
+            }
+          ]
+        },
+        {
+          "name": "Moss Green",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2023/thrill-hill-2.png"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-23/20230601191556/https://www.rosebikes.com/rose-thrill-hill-2-2699091",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "composite",
@@ -84,9 +111,16 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
     }
   ],
   "weight_limits": [
@@ -96,6 +130,26 @@
     }
   ],
   "sizes": [
+    {
+      "name": "S",
+      "geometry": {
+        "reach": 410,
+        "stack": 593,
+        "top_tube_effective": 574,
+        "seat_tube_ct": 422,
+        "head_angle": 69.5,
+        "seat_angle": 74.5,
+        "head_tube": 100,
+        "chainstay": 439,
+        "wheelbase": 1109,
+        "standover": 778,
+        "bb_drop": 42,
+        "bb_height": 330.5,
+        "fork_rake": 44,
+        "rider_height_min": 1600,
+        "rider_height_max": 1720
+      }
+    },
     {
       "name": "M",
       "geometry": {
@@ -112,8 +166,49 @@
         "bb_drop": 42,
         "bb_height": 330.5,
         "fork_rake": 44,
+        "total_weight": 12.1,
         "rider_height_min": 1730,
         "rider_height_max": 1830
+      }
+    },
+    {
+      "name": "L",
+      "geometry": {
+        "reach": 458,
+        "stack": 602,
+        "top_tube_effective": 625,
+        "seat_tube_ct": 480,
+        "head_angle": 69.5,
+        "seat_angle": 74.5,
+        "head_tube": 110,
+        "chainstay": 439,
+        "wheelbase": 1161,
+        "standover": 781,
+        "bb_drop": 42,
+        "bb_height": 330.5,
+        "fork_rake": 44,
+        "rider_height_min": 1840,
+        "rider_height_max": 1930
+      }
+    },
+    {
+      "name": "XL",
+      "geometry": {
+        "reach": 480,
+        "stack": 611,
+        "top_tube_effective": 650,
+        "seat_tube_ct": 510,
+        "head_angle": 69.5,
+        "seat_angle": 74.5,
+        "head_tube": 120,
+        "chainstay": 439,
+        "wheelbase": 1187,
+        "standover": 782,
+        "bb_drop": 42,
+        "bb_height": 330.5,
+        "fork_rake": 44,
+        "rider_height_min": 1940,
+        "rider_height_max": 2050
       }
     }
   ],
@@ -124,7 +219,39 @@
         "front"
       ],
       "manufacturer": "Shimano",
-      "description": "front: Shimano Deore, BL-M6100 900mm"
+      "description": "Shimano Deore, BL-M6100 900mm"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore, BL-M6100 1800mm"
+    },
+    {
+      "type": "brake-rotor",
+      "type_detail": "Front Rotor",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano, SM-RT54, Ø180mm",
+      "dimensions": {
+        "diameter": 180
+      }
+    },
+    {
+      "type": "brake-rotor",
+      "type_detail": "Rear Rotor",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano BRAKE, SM-RT54, Ø160mm",
+      "dimensions": {
+        "diameter": 160
+      }
     },
     {
       "type": "chain",
@@ -230,7 +357,7 @@
         "rear"
       ],
       "manufacturer": "Schwalbe",
-      "description": "Schwalbe Racing Ralph Evo, Super Ground, TL-Easy, Addix Speed, black 29x2.25",
+      "description": "Schwalbe Racing Ralph Evo, Super Ground, TL-Easy, Addix Speed, black 29x2.25; Schwalbe Racing Ray Evo, Super Ground, TLE, Addix SpeedGrip, black 29x2.25",
       "dimensions": {
         "width": 57.15,
         "diameter": 622
@@ -238,8 +365,22 @@
     },
     {
       "type": "wheel",
+      "position": [
+        "front"
+      ],
       "manufacturer": "DT Swiss",
-      "description": "front: DT Swiss X 1900 Spline, 15/110mm, 29\" Boost",
+      "description": "DT Swiss X 1900 Spline, 15/110mm, 29\" Boost",
+      "dimensions": {
+        "diameter": 622
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss X 1900 Spline, 12/148mm, 29\" Boost",
       "dimensions": {
         "diameter": 622
       }

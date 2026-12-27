@@ -103,7 +103,8 @@
       "bsd": 584,
       "position": [
         "rear"
-      ]
+      ],
+      "tire_width": 66
     }
   ],
   "drivetrain": [
@@ -128,10 +129,15 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "rotor_diameter": 203
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "rear"
+      ]
     }
   ],
   "motors": [
@@ -276,10 +282,19 @@
       "position": [
         "front"
       ],
-      "description": "Front wheel: Formula Cura 4, Ø203mm left",
+      "manufacturer": "Formula",
+      "description": "Formula Cura 4, Ø203mm left",
       "dimensions": {
         "diameter": 203
       }
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Cura 4, right"
     },
     {
       "type": "chain",
@@ -297,7 +312,10 @@
     {
       "type": "crankset",
       "manufacturer": "e*thirteen",
-      "description": "e*thirteen, e*spec Base DM Chainring, 36T. steel 36T"
+      "description": "e*thirteen, e*spec Base DM Chainring, 36T. steel 36T; e*thirteen, e*spec Plus Alu Crank, 165mm, 165mm",
+      "dimensions": {
+        "length": 165
+      }
     },
     {
       "type": "derailleur",
@@ -384,7 +402,18 @@
     {
       "type": "tire",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Hans Dampf Evo, Super Trail, TLE, Addix Soft, black 29x2.35",
+      "dimensions": {
+        "width": 59.69,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
         "rear"
       ],
       "manufacturer": "Schwalbe",
@@ -396,7 +425,22 @@
     },
     {
       "type": "wheel",
-      "description": "Rear wheel: DT Swiss H 1900 Spline, 35mm, 27.5\"",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss H 1900 Spline, 30mm, 29\"",
+      "dimensions": {
+        "diameter": 622
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss H 1900 Spline, 35mm, 27.5\"",
       "dimensions": {
         "diameter": 584
       }
