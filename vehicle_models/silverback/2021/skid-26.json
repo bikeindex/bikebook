@@ -9,7 +9,7 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "mtb-trail-all-mountain",
+  "primary_activity": "mtb",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/silverback/2021/skid-26.jpg",
   "target_riders": [
@@ -41,16 +41,46 @@
       "url": "https://silverbackbikes.de/products/skid-26",
       "url_live": true
     },
-    "2021": {}
+    "2021": {
+      "original_msrp": 49900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Satin Matt Deep Blue / Gloss Cirtus Orange and Silver",
+          "colors": [
+            "blue",
+            "orange",
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/silverback/2021/skid-26.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-31/20210731003559/https://silverbackbikes.de/products/skid-26",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
     "material_detail": "6061 Aluminum",
-    "seatpost_diameter": 27.2
+    "mounts": [
+      {
+        "type": "fender",
+        "position": [
+          "rear"
+        ]
+      },
+      {
+        "type": "rack",
+        "position": [
+          "rear"
+        ]
+      }
+    ],
+    "seatpost_diameter": 30.9
   },
   "suspension": {
     "front": {
-      "travel": 50
+      "travel": 100
     }
   },
   "wheels": [
@@ -60,22 +90,26 @@
         "front",
         "rear"
       ],
-      "tire_system": "tubeless_ready"
+      "tire_width": 60,
+      "tire_system": "tubeless_ready",
+      "axle": "quick_release"
     }
   ],
   "drivetrain": [
     "1-front",
-    "7-rear"
+    "8-rear"
   ],
   "gearing": {
+    "front": [
+      32
+    ],
     "rear": [
-      14,
-      28
+      11,
+      34
     ]
   },
   "groupset": {
-    "manufacturer": "Shimano",
-    "series": "Tourney",
+    "series": "Altus",
     "electronic": false
   },
   "brakes": [
@@ -91,97 +125,96 @@
     {
       "name": "S",
       "geometry": {
-        "total_weight": 11.17
+        "total_weight": 13.63
       }
     }
   ],
   "components": [
     {
       "type": "axle-nuts",
-      "type_detail": "QUICK RELEASE WHEELS",
-      "description": "QUICK RELEASE WHEELS"
+      "type_detail": "Quick release wheels",
+      "description": "Quick release wheels"
     },
     {
       "type": "brake",
-      "type_detail": "Brake Set",
+      "type_detail": "Brake set",
       "position": [
         "front",
         "rear"
       ],
-      "description": "Mechanical Disc Brakes"
+      "manufacturer": "Silverback",
+      "description": "Silverback Juvenile levers on Promax Calipers"
     },
     {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
       ],
-      "description": "14-28t 7spd"
+      "manufacturer": "SunRace",
+      "description": "Sunrace 8spd 11-34t"
     },
     {
       "type": "crankset",
-      "description": "Steel, 152mm Crank Arm Length, w/Plastic Guard",
-      "dimensions": {
-        "length": 152
-      }
+      "description": "Surface 1 x crankset, 32t chainring"
     },
     {
       "type": "derailleur",
-      "type_detail": "Rear Der",
       "position": [
         "rear"
       ],
-      "manufacturer": "Shimano",
-      "description": "Shimano Tourney TY21-B"
+      "manufacturer": "SunRace",
+      "description": "Sunrace RDM83, 9/8 speed"
     },
     {
       "type": "fork",
-      "description": "Zoom HL 565, 50mm travel",
+      "manufacturer": "SR Suntour",
+      "description": "SR Suntour XCE DS 26 100mm Disc brake",
       "dimensions": {
-        "travel": 50
+        "travel": 100
       }
     },
     {
       "type": "handlebar",
-      "description": "Black 25.4mm, 540mm W, 20mm Rise, 6deg back sweep",
+      "description": "6061 Alloy butted, 31.8mm, 680mm W, back sweep 9deg, 5deg rise",
       "dimensions": {
-        "width": 540,
-        "diameter": 25.4,
-        "rise": 20
+        "width": 680,
+        "diameter": 31.8
       },
       "angles": {
-        "backsweep": 6
+        "backsweep": 9
       }
     },
     {
       "type": "hub",
-      "description": "Cup and Cone Steel Threaded"
+      "description": "Alloy QR, Cup and cone hubs"
     },
     {
       "type": "rim",
-      "description": "20\" Alloy Single Wall",
-      "dimensions": {
-        "diameter": 406
-      }
+      "description": "26 Surface Symmetrical Alloy, Tubeless Compatible"
     },
     {
       "type": "saddle",
-      "description": "20\" Kids Saddle"
+      "description": "Surface Kids"
     },
     {
       "type": "seatpost",
-      "description": "Alloy 27.2mm, 250mm",
+      "description": "Alloy, Dia 30,9mm, 350mm length",
       "dimensions": {
-        "length": 250,
-        "diameter": 27.2
+        "length": 350,
+        "diameter": 30.9
       }
     },
     {
       "type": "shifter",
-      "description": "Revoshift"
+      "manufacturer": "Shimano",
+      "description": "Shimano SL-M315-8R 8spd Rapidfire with Optical gear dispay"
     },
     {
       "type": "stem",
-      "description": "Alloy"
+      "description": "Alloy 50mm",
+      "dimensions": {
+        "length": 50
+      }
     },
     {
       "type": "tire",
@@ -189,16 +222,17 @@
         "front",
         "rear"
       ],
-      "description": "20x2.3",
+      "manufacturer": "CST",
+      "description": "CST 26 x 2.35",
       "dimensions": {
-        "width": 58.42,
-        "diameter": 406
+        "width": 59.69,
+        "diameter": 559
       }
     },
     {
       "type": "wheel",
-      "type_detail": "SURFACE 26\" TUBELESS READY WHEELS",
-      "description": "SURFACE 26\" TUBELESS READY WHEELS",
+      "type_detail": "Surface 26\" tubeless ready wheels",
+      "description": "Surface 26\" tubeless ready wheels",
       "dimensions": {
         "diameter": 559
       }

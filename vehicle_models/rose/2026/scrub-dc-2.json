@@ -83,7 +83,7 @@
   },
   "wheels": [
     {
-      "bsd": 584,
+      "bsd": 622,
       "position": [
         "front"
       ],
@@ -96,25 +96,9 @@
       "position": [
         "rear"
       ],
-      "tire_width": 61
-    },
-    {
-      "bsd": 622,
-      "position": [
-        "front"
-      ],
-      "configured": false,
       "tire_width": 61,
-      "axle_diameter": 20,
-      "axle_spacing": 110
-    },
-    {
-      "bsd": 622,
-      "position": [
-        "rear"
-      ],
-      "configured": false,
-      "tire_width": 61
+      "axle_diameter": 12,
+      "axle_spacing": 157
     }
   ],
   "drivetrain": [
@@ -225,7 +209,15 @@
         "front"
       ],
       "manufacturer": "SRAM",
-      "description": "front: SRAM Maven Bronze, grau/schwarz"
+      "description": "SRAM Maven Bronze, grau/schwarz"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM Maven Bronze grau/schwarz"
     },
     {
       "type": "chain",
@@ -315,7 +307,18 @@
     {
       "type": "tire",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Magic Mary/Big Betty Evo, Super Gravity, Addix Soft, 29''x2.4",
+      "dimensions": {
+        "width": 60.96,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
         "rear"
       ],
       "manufacturer": "Schwalbe",
@@ -327,7 +330,10 @@
     },
     {
       "type": "wheel",
-      "description": "Front wheel: Newmen Evolution E.G. 30 110 x 20, black 29\"",
+      "position": [
+        "front"
+      ],
+      "description": "Newmen Evolution E.G. 30 110 x 20, black 29\"",
       "dimensions": {
         "diameter": 622,
         "axle_diameter": 20,
@@ -336,10 +342,19 @@
     },
     {
       "type": "wheel",
-      "description": "VR 29, HR 27.5\"",
+      "position": [
+        "rear"
+      ],
+      "description": "Newmen Evolution E.G. 30 157 x 12, black 27.5\"",
       "dimensions": {
-        "diameter": 584
+        "diameter": 584,
+        "axle_diameter": 12,
+        "axle_spacing": 157
       }
+    },
+    {
+      "type": "wheel",
+      "description": "VR 29, HR 27.5"
     }
   ]
 }

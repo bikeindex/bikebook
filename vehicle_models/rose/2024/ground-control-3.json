@@ -2,13 +2,14 @@
   "schema_version": "2.3.0",
   "id": "m/rose/2024/ground-control-3",
   "manufacturer": "ROSE",
+  "model_group": "Ground Control",
   "model": "Ground Control 3",
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "mtb-cross-country",
+  "primary_activity": "mtb-trail-all-mountain",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/rose/2024/ground-control-3.png",
   "geometry_photo": "https://bikebook.bikeindex.org/rose/2024/ground-control-3-geometry.svg",
@@ -21,7 +22,7 @@
       "original_msrp_currency": "EUR",
       "colorways": [
         {
-          "name": "*Evil Pepper Green",
+          "name": "Evil Pepper Green",
           "colors": [
             "green"
           ],
@@ -37,7 +38,45 @@
       "url": "https://www.rosebikes.com/p/rose-ground-control-3-2709625",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 279900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Evil Pepper Green",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/ground-control-3.png",
+          "variants": [
+            {
+              "sku": "232820503",
+              "size": "L"
+            }
+          ]
+        },
+        {
+          "name": "Blue Haze",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/ground-control-3-blue-haze.png",
+          "variants": [
+            {
+              "sku": "231740102"
+            }
+          ]
+        },
+        {
+          "name": "Mocha Brown Metallic",
+          "colors": [
+            "brown"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-33/20240811183455/https://www.rosebikes.com/rose-ground-control-3-2709625",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -56,11 +95,17 @@
     {
       "bsd": 622,
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "tire_width": 60,
       "tire_system": "tubeless_ready"
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 60
     }
   ],
   "drivetrain": [
@@ -99,6 +144,47 @@
   ],
   "sizes": [
     {
+      "name": "S",
+      "geometry": {
+        "reach": 410,
+        "stack": 572,
+        "top_tube_effective": 558,
+        "seat_tube_ct": 410,
+        "head_angle": 67,
+        "seat_angle": 75,
+        "head_tube": 105,
+        "chainstay": 424.5,
+        "wheelbase": 1111,
+        "standover": 741,
+        "bb_drop": 16.5,
+        "bb_height": 340,
+        "fork_rake": 44,
+        "rider_height_min": 1550,
+        "rider_height_max": 1720
+      }
+    },
+    {
+      "name": "M",
+      "geometry": {
+        "reach": 435,
+        "stack": 606,
+        "top_tube_effective": 586,
+        "seat_tube_ct": 440,
+        "head_angle": 67,
+        "seat_angle": 75,
+        "head_tube": 105,
+        "chainstay": 441,
+        "wheelbase": 1163,
+        "standover": 771,
+        "bb_drop": 36,
+        "bb_height": 340,
+        "fork_rake": 44,
+        "total_weight": 13.7,
+        "rider_height_min": 1730,
+        "rider_height_max": 1820
+      }
+    },
+    {
       "name": "L",
       "geometry": {
         "reach": 460,
@@ -114,8 +200,29 @@
         "bb_drop": 36,
         "bb_height": 340,
         "fork_rake": 44,
+        "total_weight": 13.3,
         "rider_height_min": 1830,
         "rider_height_max": 1920
+      }
+    },
+    {
+      "name": "XL",
+      "geometry": {
+        "reach": 485,
+        "stack": 625,
+        "top_tube_effective": 641,
+        "seat_tube_ct": 500,
+        "head_angle": 67,
+        "seat_angle": 75,
+        "head_tube": 125,
+        "chainstay": 441,
+        "wheelbase": 1221,
+        "standover": 771,
+        "bb_drop": 36,
+        "bb_height": 340,
+        "fork_rake": 44,
+        "rider_height_min": 1920,
+        "rider_height_max": 2050
       }
     }
   ],
@@ -123,9 +230,18 @@
     {
       "type": "brake",
       "position": [
+        "front"
+      ],
+      "manufacturer": "Formula",
+      "description": "Formula Cura 2, 180mm, shiny black left"
+    },
+    {
+      "type": "brake",
+      "position": [
         "rear"
       ],
-      "description": "Rear wheel: Formula Cura 2, 2-piston, 180mm, shiny black right"
+      "manufacturer": "Formula",
+      "description": "Formula Cura 2, 2-piston, 180mm, shiny black right"
     },
     {
       "type": "chain",
@@ -232,7 +348,22 @@
     },
     {
       "type": "wheel",
-      "description": "Front wheel: DT Swiss XM 1700 Spline (622x30C), Boost, TLR, 29\"",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss XM 1700 Spline (622x30C), Boost, TLR, 29\"",
+      "dimensions": {
+        "diameter": 622
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss XM1700 Spline, 29\"",
       "dimensions": {
         "diameter": 622
       }

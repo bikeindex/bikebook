@@ -9,7 +9,7 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "mtb",
+  "primary_activity": "mtb-trail-all-mountain",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/rose/2024/root-miller-2.png",
   "geometry_photo": "https://bikebook.bikeindex.org/rose/2024/root-miller-2-geometry.svg",
@@ -75,7 +75,29 @@
       "url": "https://www.rosebikes.com/p/rose-root-miller-2-2713999",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 299900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Oat Milk"
+        },
+        {
+          "name": "Light Olive",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/root-miller-2-light-olive.png",
+          "variants": [
+            {
+              "sku": "231739302"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240421141149/https://www.rosebikes.com/rose-root-miller-2-2702031",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -122,9 +144,16 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
+        "front"
+      ],
+      "rotor_diameter": 203
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
         "rear"
-      ]
+      ],
+      "rotor_diameter": 180
     }
   ],
   "weight_limits": [
@@ -150,7 +179,10 @@
         "bb_drop": 28,
         "bb_height": 348,
         "fork_rake": 44,
-        "seatpost_length": 399
+        "trail": 119,
+        "seatpost_length": 399,
+        "rider_height_min": 1600,
+        "rider_height_max": 1720
       }
     },
     {
@@ -169,7 +201,11 @@
         "bb_drop": 28,
         "bb_height": 348,
         "fork_rake": 44,
-        "seatpost_length": 460
+        "trail": 119,
+        "seatpost_length": 460,
+        "total_weight": 14.8,
+        "rider_height_min": 1730,
+        "rider_height_max": 1820
       }
     },
     {
@@ -188,7 +224,10 @@
         "bb_drop": 28,
         "bb_height": 348,
         "fork_rake": 44,
-        "seatpost_length": 520
+        "trail": 119,
+        "seatpost_length": 520,
+        "rider_height_min": 1830,
+        "rider_height_max": 1920
       }
     },
     {
@@ -207,7 +246,10 @@
         "bb_drop": 28,
         "bb_height": 348,
         "fork_rake": 44,
-        "seatpost_length": 520
+        "trail": 119,
+        "seatpost_length": 520,
+        "rider_height_min": 1920,
+        "rider_height_max": 2050
       }
     }
   ],
@@ -215,7 +257,14 @@
     {
       "type": "brake",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SLX, 4-Kolben, VR BL-M7100/BR-M7120 black 800mm"
+    },
+    {
+      "type": "brake",
+      "position": [
         "rear"
       ],
       "manufacturer": "Shimano",
@@ -313,7 +362,7 @@
         "rear"
       ],
       "manufacturer": "Continental",
-      "description": "Continental Kryptotal-F Trail Endurance, schwarz/schwarz 29x2.4",
+      "description": "Continental Kryptotal-F Trail Endurance, schwarz/schwarz 29x2.4; Continental Kryptotal-R Trail Endurance, schwarz/schwarz 29x2.4",
       "dimensions": {
         "width": 60.96,
         "diameter": 622
@@ -321,7 +370,12 @@
     },
     {
       "type": "wheel",
-      "description": "Front wheel: DT Swiss M 1900 Spline (622x30C), TLR, 29\" Boost",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss M 1900 Spline (622x30C), TLR, 29\" Boost",
       "dimensions": {
         "diameter": 622
       }

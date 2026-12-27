@@ -91,10 +91,18 @@
     {
       "bsd": 622,
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "tire_width": 61
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "tire_width": 61,
+      "axle_diameter": 12,
+      "axle_spacing": 148
     }
   ],
   "drivetrain": [
@@ -247,7 +255,14 @@
     {
       "type": "brake",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano Deore, 4-Kolben, VR BL-6100/BR-M6120 800mm 800mm"
+    },
+    {
+      "type": "brake",
+      "position": [
         "rear"
       ],
       "manufacturer": "Shimano",
@@ -259,20 +274,17 @@
       "description": "Shimano Deore CN-M6100, Quick Link, 12-speed 122gl."
     },
     {
+      "type": "chainrings",
+      "manufacturer": "e*thirteen",
+      "description": "e*thirteen Direct Mount Ring Steel HPR50 black 34T [S, M], E13 Crank BOSCH Gen4-TQ-Brose, black 170mm [L, XL]; e*thirteen Helix Core e*spec, black 165mm [S, M], Direct Mount Ring Steel HPR50 black 34T [L, XL]"
+    },
+    {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
       ],
       "manufacturer": "Shimano",
       "description": "Shimano Deore, CS-M6100-12, 12-speed, 10-51"
-    },
-    {
-      "type": "crankset",
-      "manufacturer": "e*thirteen",
-      "description": "e*thirteen Direct Mount Ring Steel HPR50 black 34T [S, M], E13 Crank BOSCH Gen4-TQ-Brose, black 170mm [L, XL]",
-      "dimensions": {
-        "length": 170
-      }
     },
     {
       "type": "derailleur",
@@ -349,7 +361,7 @@
         "rear"
       ],
       "manufacturer": "Schwalbe",
-      "description": "Schwalbe NOBBY NIC Evo, Super Trail soft black 29''x2.4",
+      "description": "Schwalbe NOBBY NIC Evo, Super Trail soft black 29''x2.4; Schwalbe WICKED WILL Evo Super Trail SpeedGrip black 29''x2.4",
       "dimensions": {
         "width": 60.96,
         "diameter": 622
@@ -357,9 +369,24 @@
     },
     {
       "type": "wheel",
-      "description": "front: Newmen Performance 30 base, 29\"",
+      "position": [
+        "front"
+      ],
+      "description": "Newmen Performance 30 base, 29\"",
       "dimensions": {
         "diameter": 622
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "description": "Newmen Performance base, 29\" 12x148 29\"",
+      "dimensions": {
+        "diameter": 622,
+        "axle_diameter": 12,
+        "axle_spacing": 148
       }
     }
   ]

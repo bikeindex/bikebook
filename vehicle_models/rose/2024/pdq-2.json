@@ -71,7 +71,30 @@
       "url": "https://www.rosebikes.com/p/rose-pdq-2-2701985",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 379900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Borealis Green",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/pdq-2-2024-borealis-green.png",
+          "variants": [
+            {
+              "sku": "231732902"
+            }
+          ]
+        },
+        {
+          "name": "Oat Milk",
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/pdq-2.png"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-10/20240221010725/https://www.rosebikes.com/rose-pdq-2-2701985",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "composite",
@@ -118,9 +141,16 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
     }
   ],
   "weight_limits": [
@@ -142,6 +172,7 @@
         "head_tube": 90,
         "chainstay": 430,
         "wheelbase": 1130,
+        "front_center": 703,
         "standover": 753,
         "bb_drop": 66,
         "bb_height": 310,
@@ -149,6 +180,8 @@
         "fork_length_a2c": 531,
         "crank_length": 170,
         "dropper_travel": 120,
+        "rider_height_min": 1550,
+        "rider_height_max": 1700,
         "rider_inseam_max": 750,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_1_2": 720
@@ -167,6 +200,7 @@
         "head_tube": 90,
         "chainstay": 430,
         "wheelbase": 1160,
+        "front_center": 733,
         "standover": 767,
         "bb_drop": 63,
         "bb_height": 313,
@@ -174,6 +208,9 @@
         "fork_length_a2c": 531,
         "crank_length": 175,
         "dropper_travel": 150,
+        "total_weight": 10.8,
+        "rider_height_min": 1710,
+        "rider_height_max": 1810,
         "rider_inseam_max": 800,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_1_2": 800
@@ -192,6 +229,7 @@
         "head_tube": 102,
         "chainstay": 430,
         "wheelbase": 1189,
+        "front_center": 762,
         "standover": 794,
         "bb_drop": 63,
         "bb_height": 313,
@@ -199,6 +237,8 @@
         "fork_length_a2c": 531,
         "crank_length": 175,
         "dropper_travel": 150,
+        "rider_height_min": 1820,
+        "rider_height_max": 1920,
         "rider_inseam_max": 840,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_1_2": 840
@@ -217,12 +257,15 @@
         "head_tube": 110,
         "chainstay": 430,
         "wheelbase": 1218,
+        "front_center": 790,
         "standover": 821,
         "bb_drop": 63,
         "bb_height": 313,
         "fork_rake": 44,
         "fork_length_a2c": 531,
         "crank_length": 175,
+        "rider_height_min": 1920,
+        "rider_height_max": 2050,
         "rider_inseam_max": 890,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_1_2": 940
@@ -234,9 +277,11 @@
     {
       "type": "brake",
       "position": [
-        "front"
+        "front",
+        "rear"
       ],
-      "description": "Front wheel: SRAM Level Silver, anodized black"
+      "manufacturer": "SRAM",
+      "description": "SRAM Level Silver, anodized black"
     },
     {
       "type": "chain",
@@ -262,11 +307,11 @@
         "rear"
       ],
       "manufacturer": "SRAM",
-      "description": "SRAM EC AXS POD RGHT DISCRETE CLAMP black"
+      "description": "SRAM GX Eagle AXS, Eagle Transmission"
     },
     {
       "type": "electronic-shifting-part",
-      "type_detail": "Battery",
+      "type_detail": "Derailleur Battery",
       "manufacturer": "SRAM",
       "description": "SRAM eTap Powerpack, 1 battery incl. charger and USB cable"
     },
@@ -314,6 +359,11 @@
       }
     },
     {
+      "type": "shifter",
+      "manufacturer": "SRAM",
+      "description": "SRAM EC AXS POD RGHT DISCRETE CLAMP black"
+    },
+    {
       "type": "stem",
       "manufacturer": "ROSE",
       "description": "Rose ALR Stem, black sand 60mm",
@@ -336,7 +386,11 @@
     },
     {
       "type": "wheel",
-      "description": "Front wheel: Newmen Evolution A 30 29\"",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Newmen Evolution A 30 29\"",
       "dimensions": {
         "diameter": 622
       }

@@ -89,21 +89,25 @@
   },
   "wheels": [
     {
-      "bsd": 584,
-      "position": [
-        "front",
-        "rear"
-      ],
-      "tire_width": 61
-    },
-    {
       "bsd": 622,
       "position": [
-        "front",
+        "front"
+      ],
+      "tire_width": 61,
+      "axle_diameter": 15,
+      "axle_spacing": 110
+    },
+    {
+      "bsd": 584,
+      "position": [
         "rear"
       ],
-      "configured": false,
-      "tire_width": 61
+      "tire_width": 61,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 157,
+      "axle_thread_pitch": 1,
+      "axle_standard": "Syntace X-12"
     }
   ],
   "drivetrain": [
@@ -211,9 +215,11 @@
     {
       "type": "brake",
       "position": [
-        "front"
+        "front",
+        "rear"
       ],
-      "description": "Front wheel: SRAM DB8, 4-piston, black matt"
+      "manufacturer": "SRAM",
+      "description": "SRAM DB8, 4-piston, black matt"
     },
     {
       "type": "chain",
@@ -309,7 +315,18 @@
     {
       "type": "tire",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "Schwalbe",
+      "description": "Schwalbe Big Betty, Perf. Bikepark, 29''x2.4",
+      "dimensions": {
+        "width": 60.96,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
         "rear"
       ],
       "manufacturer": "Schwalbe",
@@ -321,7 +338,11 @@
     },
     {
       "type": "wheel",
-      "description": "FW: Sunringlé Duroc SD37 Comp 110 x 15, black 29\"",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "SUNringlé",
+      "description": "Sunringlé Duroc SD37 Comp 110 x 15, black 29\"",
       "dimensions": {
         "diameter": 622,
         "axle_diameter": 15,
@@ -330,10 +351,20 @@
     },
     {
       "type": "wheel",
-      "description": "VR 29, HR 27.5\"",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "SUNringlé",
+      "description": "Sunringlé Duroc SD37 Comp 157 x12, black 27.5\"",
       "dimensions": {
-        "diameter": 584
+        "diameter": 584,
+        "axle_diameter": 12,
+        "axle_spacing": 157
       }
+    },
+    {
+      "type": "wheel",
+      "description": "VR 29, HR 27.5"
     }
   ]
 }

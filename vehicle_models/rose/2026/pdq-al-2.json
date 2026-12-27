@@ -97,7 +97,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "rotor_diameter": 180
     }
   ],
   "weight_limits": [
@@ -206,11 +207,30 @@
     {
       "type": "brake",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano, BL-M4100, 900mm"
+    },
+    {
+      "type": "brake",
+      "position": [
         "rear"
       ],
       "manufacturer": "Shimano",
       "description": "Shimano BL-M4100 1800mm"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SM-RT10, 180mm Ø180mm",
+      "dimensions": {
+        "diameter": 180
+      }
     },
     {
       "type": "chain",
@@ -300,12 +320,26 @@
     },
     {
       "type": "wheel",
+      "position": [
+        "front"
+      ],
       "manufacturer": "ROSE",
-      "description": "Front: Rose XC27 15x110, 27.5\"",
+      "description": "Rose XC27 15x110, 27.5\"",
       "dimensions": {
         "diameter": 584,
         "axle_diameter": 15,
         "axle_spacing": 110
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "ROSE",
+      "description": "Rose XC2712x148 Boost, 27.5\"",
+      "dimensions": {
+        "diameter": 584
       }
     }
   ]

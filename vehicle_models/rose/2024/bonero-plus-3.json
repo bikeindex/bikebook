@@ -102,7 +102,9 @@
       "position": [
         "rear"
       ],
-      "tire_width": 61
+      "tire_width": 61,
+      "axle_diameter": 12,
+      "axle_spacing": 148
     }
   ],
   "drivetrain": [
@@ -180,6 +182,7 @@
         "bb_drop": 60,
         "bb_height": 318,
         "fork_rake": 44,
+        "crank_length": 165,
         "seatpost_length": 460
       }
     },
@@ -199,6 +202,7 @@
         "bb_drop": 60,
         "bb_height": 318,
         "fork_rake": 44,
+        "crank_length": 165,
         "seatpost_length": 520
       }
     },
@@ -218,6 +222,7 @@
         "bb_drop": 60,
         "bb_height": 318,
         "fork_rake": 44,
+        "crank_length": 170,
         "seatpost_length": 520
       }
     },
@@ -236,7 +241,8 @@
         "standover": 817,
         "bb_drop": 60,
         "bb_height": 318,
-        "fork_rake": 44
+        "fork_rake": 44,
+        "crank_length": 170
       }
     }
   ],
@@ -255,7 +261,14 @@
     {
       "type": "brake",
       "position": [
-        "front",
+        "front"
+      ],
+      "manufacturer": "SRAM",
+      "description": "SRAM Code Bronze, 4-Kolben, VR 800mm anodized black"
+    },
+    {
+      "type": "brake",
+      "position": [
         "rear"
       ],
       "manufacturer": "SRAM",
@@ -267,6 +280,10 @@
       "description": "SRAM GX Transmission Flattop 118 L [S, M, XL], 118 [L]"
     },
     {
+      "type": "chainrings",
+      "description": "Chainring SRAM Eagle Transmission 104BCD 34T. black"
+    },
+    {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
@@ -276,7 +293,8 @@
     },
     {
       "type": "crankset",
-      "description": "Chainring SRAM Eagle Transmission 104BCD 34T. black"
+      "manufacturer": "SRAM",
+      "description": "SRAM GX Eagle ISIS, grey 165mm [S, M], GX Eagle, grey 170mm [L, XL]"
     },
     {
       "type": "derailleur",
@@ -289,6 +307,12 @@
     {
       "type": "ebike-battery",
       "description": "360 Wh"
+    },
+    {
+      "type": "electronic-shifting-part",
+      "type_detail": "Derailleur Battery",
+      "manufacturer": "SRAM",
+      "description": "SRAM eTap Powerpack, 1 battery incl. charger and USB cable"
     },
     {
       "type": "fork",
@@ -319,6 +343,12 @@
       "type_detail": "Spacers",
       "manufacturer": "ROSE",
       "description": "Rose, black 11/8\"x5mm"
+    },
+    {
+      "type": "included-not-installed",
+      "type_detail": "SRAM AXS Charger",
+      "manufacturer": "SRAM",
+      "description": "SRAM eTap Powerpack, 1 battery incl. charger and USB cable"
     },
     {
       "type": "light",
@@ -354,7 +384,7 @@
         "rear"
       ],
       "manufacturer": "Schwalbe",
-      "description": "Schwalbe NOBBY NIC Evo, Super Trail soft black 29''x2.4",
+      "description": "Schwalbe NOBBY NIC Evo, Super Trail soft black 29''x2.4; Schwalbe WICKED WILL Evo Super Trail SpeedGrip black 29''x2.4",
       "dimensions": {
         "width": 60.96,
         "diameter": 622
@@ -362,11 +392,26 @@
     },
     {
       "type": "wheel",
-      "description": "front: Newmen Beskar 30 light, 29\" 15x110 29\"",
+      "position": [
+        "front"
+      ],
+      "description": "Newmen Beskar 30 light, 29\" 15x110 29\"",
       "dimensions": {
         "diameter": 622,
         "axle_diameter": 15,
         "axle_spacing": 110
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "description": "Newmen Beskar 30 base, 29\" 12x148 29\"",
+      "dimensions": {
+        "diameter": 622,
+        "axle_diameter": 12,
+        "axle_spacing": 148
       }
     }
   ]

@@ -102,7 +102,9 @@
       "position": [
         "rear"
       ],
-      "tire_width": 61
+      "tire_width": 61,
+      "axle_diameter": 12,
+      "axle_spacing": 148
     }
   ],
   "drivetrain": [
@@ -255,16 +257,28 @@
     {
       "type": "brake",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "manufacturer": "Shimano",
       "description": "Shimano SLX, 4-Kolben, VR BL-M7100/BR-M7120 black 800mm"
     },
     {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano SLX, 4-piston, BL-M7100, BR-M7120 black 1700mm"
+    },
+    {
       "type": "chain",
       "manufacturer": "Shimano",
       "description": "Shimano SLX, CN-M7100, 12-speed with Quick-Link, 122gl."
+    },
+    {
+      "type": "chainrings",
+      "manufacturer": "e*thirteen",
+      "description": "e*thirteen Direct Mount Ring Steel HPR50 black 34T [S, M], E13 Crank BOSCH Gen4-TQ-Brose, black 170mm [L, XL]; e*thirteen Helix Core e*spec, black 165mm [S, M], Direct Mount Ring Steel HPR50 black 34T [L, XL]"
     },
     {
       "type": "cogcassettefreewheel",
@@ -273,14 +287,6 @@
       ],
       "manufacturer": "Shimano",
       "description": "Shimano Deore XT, CS-M8100-12, 12-speed, 10-51"
-    },
-    {
-      "type": "crankset",
-      "manufacturer": "e*thirteen",
-      "description": "e*thirteen Direct Mount Ring Steel HPR50 black 34T [S, M], E13 Crank BOSCH Gen4-TQ-Brose, black 170mm [L, XL]",
-      "dimensions": {
-        "length": 170
-      }
     },
     {
       "type": "derailleur",
@@ -358,7 +364,7 @@
         "rear"
       ],
       "manufacturer": "Schwalbe",
-      "description": "Schwalbe NOBBY NIC Evo, Super Trail soft black 29''x2.4",
+      "description": "Schwalbe NOBBY NIC Evo, Super Trail soft black 29''x2.4; Schwalbe WICKED WILL Evo Super Trail SpeedGrip black 29''x2.4",
       "dimensions": {
         "width": 60.96,
         "diameter": 622
@@ -366,12 +372,28 @@
     },
     {
       "type": "wheel",
+      "position": [
+        "front"
+      ],
       "manufacturer": "DT Swiss",
-      "description": "front: DT Swiss HX1700 Spline, 15x110 29\"",
+      "description": "DT Swiss HX1700 Spline, 15x110 29\"",
       "dimensions": {
         "diameter": 622,
         "axle_diameter": 15,
         "axle_spacing": 110
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "DT Swiss",
+      "description": "DT Swiss HX1700 Spline, 12x148mm 29\"",
+      "dimensions": {
+        "diameter": 622,
+        "axle_diameter": 12,
+        "axle_spacing": 148
       }
     }
   ]
