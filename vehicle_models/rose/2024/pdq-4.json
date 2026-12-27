@@ -71,7 +71,30 @@
       "url": "https://www.rosebikes.com/p/rose-pdq-4-2701993",
       "url_live": true
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 579900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Stealth Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/pdq-4-stealth-black.png"
+        },
+        {
+          "name": "Oat Milk",
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/pdq-4-2024-oat-milk.png",
+          "variants": [
+            {
+              "sku": "231733802"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-38/20240917020004/https://www.rosebikes.com/rose-pdq-4-2701993",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "composite",
@@ -115,10 +138,15 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "rotor_diameter": 160
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "rear"
+      ]
     }
   ],
   "weight_limits": [
@@ -167,6 +195,7 @@
         "bb_height": 313,
         "fork_rake": 44,
         "fork_length_a2c": 531,
+        "total_weight": 9.5,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_4": 800
         }
@@ -219,14 +248,13 @@
   ],
   "components": [
     {
-      "type": "brake",
+      "type": "brake-rotor",
+      "type_detail": "Front Rotor",
       "position": [
         "front"
       ],
-      "description": "Front wheel: SRAM Centerline X Centerlock, Ø 160mm, anodized black [S], 180mm, shiny black [M, L, XL]",
-      "dimensions": {
-        "diameter": 160
-      }
+      "manufacturer": "SRAM",
+      "description": "SRAM Centerline X Centerlock, Ø 160mm, anodized black [S], 180mm, shiny black [M, L, XL]; SRAM Centerline X Centerlock, Ø 180mm, shiny black"
     },
     {
       "type": "chain",
@@ -311,7 +339,11 @@
     },
     {
       "type": "wheel",
-      "description": "Front wheel: Newmen Advanced SL X.A.30, black 29\"",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Newmen Advanced SL X.A.30, black 29\"",
       "dimensions": {
         "diameter": 622
       }

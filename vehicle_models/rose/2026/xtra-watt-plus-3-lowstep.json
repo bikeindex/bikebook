@@ -105,7 +105,7 @@
   ],
   "drivetrain": [
     "1-front",
-    "1-rear",
+    "continuously-variable",
     "belt-drive"
   ],
   "gearing": {
@@ -117,7 +117,13 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
         "rear"
       ]
     }
@@ -221,11 +227,29 @@
     {
       "type": "brake",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "manufacturer": "Shimano",
       "description": "Shimano BL-MT402 / BR-MT410 black 1000mm"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano BL-MT402 / BR-MT410, black 1700mm"
+    },
+    {
+      "type": "brake-rotor",
+      "position": [
+        "front"
+      ],
+      "manufacturer": "Shimano",
+      "description": "front: Shimano, SM-RT54, Ø180mm",
+      "dimensions": {
+        "diameter": 180
+      }
     },
     {
       "type": "crankset",
@@ -308,7 +332,18 @@
     },
     {
       "type": "wheel",
-      "description": "Front: Performance 25 32h/HB-M6010, black 32 hole"
+      "position": [
+        "front"
+      ],
+      "description": "Performance 25 32h/HB-M6010, black 32 hole"
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "ROSE",
+      "description": "Rose HR Newmen Performance 25/ enviolo-CVP black 32 hole"
     }
   ]
 }

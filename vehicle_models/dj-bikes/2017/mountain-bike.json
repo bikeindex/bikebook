@@ -2,8 +2,13 @@
   "schema_version": "2.3.0",
   "id": "m/dj-bikes/2017/mountain-bike",
   "manufacturer": "DJ Bikes",
+  "model_group": "Mountain Bike",
   "model": "Mountain Bike",
   "model_configuration": "complete",
+  "markets": [
+    "CA",
+    "US"
+  ],
   "type": "bike",
   "propulsion": [
     "pedal-assist",
@@ -12,36 +17,25 @@
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/dj-bikes/2017/mountain-bike.jpg",
-  "description": "Electric Mountain Bike - DJ Mountain Bike\nThe DJ Mountain Bike is an Amazon's Choice awarded electric mountain bike that’s built to last with high-quality components and comes equipped with everything you need for a great ride around town or off-road – an integrated front headlight, adjustable front suspension and front and rear mud guards are included. Ride with confidence on all-purpose tires that give the comfortable ride you want in town and the performance you need on the trail.\nThis mountain ebike from DJ Bikes Canada is powered by a 500W 48V motor and features 5 levels of pedal assist that puts the power of the motor right in your pedal stroke, and the easy-to-access thumb throttle provides power on-demand. The long-lasting 48V LG battery can be dismounted and charged anywhere on the go. The charger has a safety design to prevent over-charged.\nThe DJ Mountain Bike is designed in Canada to be affordable, powerful and tons of fun - the best electric mountain bike for hills, trails or the city. Whether you are a commuter, casual rider or sports fan, this electric mountain bike is built for everyone. This is the best value buy in the range of 500W 48V mountain ebikes.",
+  "description": "DJ Mountain Bike is a strong, lightweight, sporty aluminum framed, 7-speed entry level electric bicycle built with high quality mainstream components. It’s economical, fast, silent, and fun to ride. Whether you’re trekking down country roads, riding on light trails or commuting in the city, the bike will get you there in a flash.",
   "first_year": 2017,
+  "final_year": 2018,
   "years": {
-    "2026": {
-      "original_msrp": 189900,
-      "original_msrp_currency": "CAD",
-      "colorways": [
-        {
-          "stock_photo": "https://bikebook.bikeindex.org/dj-bikes/2017/mountain-bike.jpg",
-          "variants": [
-            {
-              "sku": "TX-YYZF-CAWZ",
-              "size": "One Size"
-            }
-          ]
-        }
-      ],
-      "url": "https://dj-ebikes.ca/products/dj-mountain-bike",
-      "url_live": true
+    "2018": {
+      "original_msrp": 169900,
+      "original_msrp_currency": "USD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-51/20181216210407/https://dj-ebikes.com/collections/electric-bikes/products/dj-mountain-bike",
+      "url_live": false
     },
-    "2017": {}
+    "2017": {
+      "original_msrp": 170000,
+      "original_msrp_currency": "USD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-47/20171120053117/https://dj-ebikes.com/collections/ebikes/products/dj-mountain-bike",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "aluminum",
-    "material_detail": "6061-Grade Aluminum",
-    "mounts": [
-      {
-        "type": "fender"
-      }
-    ]
+    "material": "aluminum"
   },
   "suspension": {
     "front": {}
@@ -90,25 +84,24 @@
   "motors": [
     {
       "drive_wheel": "rear",
+      "manufacturer": "Bafang",
       "kind": "hub-drive",
       "battery": {
         "capacity": 624,
         "voltage": 48,
         "chemistry": "li-ion",
-        "cells": "LG",
-        "charging_time": 480
+        "charging_time": 420
       },
       "rated_power": 500,
-      "max_torque": 80,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 32,
-          "range_claimed": 80,
-          "levels": 5,
+          "range_claimed": 75,
           "e_vehicle_classifications": [
-            "evc/ca/power-assisted-bicycle"
+            "evc/ca/power-assisted-bicycle",
+            "evc/us/class-2"
           ]
         },
         {
@@ -116,6 +109,7 @@
           "availability": "stock",
           "throttle_type": "Thumb",
           "e_vehicle_classifications": [
+            "evc/us/class-2",
             "evc/ca/power-assisted-bicycle"
           ]
         }
@@ -125,59 +119,48 @@
   "weight_limits": [
     {
       "load": "payload",
-      "weight": 125
+      "weight": 100
     }
   ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "top_tube_effective": 533.4,
-        "seat_tube_ct": 482.6,
         "wheelbase": 1200,
-        "standover": 812.8,
-        "seat_height_min": 910,
-        "seat_height_max": 1020,
+        "seat_height_min": 914,
+        "seat_height_max": 1028,
         "dimensions": {
           "length": 1850,
           "width": 620,
           "height": 1000
         },
-        "total_weight": 31,
-        "rider_height_min": 1626,
-        "rider_height_max": 1930,
-        "extra_measurements": {
-          "saddle_to_handlebar": 482.6
-        }
+        "total_weight": 26.12
       }
     }
   ],
   "components": [
     {
       "type": "brake",
-      "type_detail": "Disc Brakes",
       "position": [
         "front",
         "rear"
       ],
       "manufacturer": "Tektro",
-      "description": "Tektro brand (Tektro disc MD-M280 or Nutt S-5; Tektro pads MD-M300)"
+      "description": "Tektro Novela disc breaks (front and rear)"
     },
     {
       "type": "brake-lever",
       "type_detail": "Brake Handles",
-      "description": "Soft grip, Alloy material"
+      "description": "Alloy linear pull with built-in motor inhibitor switches"
     },
     {
       "type": "cogcassettefreewheel",
-      "type_detail": "Gears",
+      "type_detail": "Casette",
+      "position": [
+        "rear"
+      ],
       "manufacturer": "Shimano",
-      "description": "Shimano® Freewheel, 7 Gear, 14-34T"
-    },
-    {
-      "type": "crankset",
-      "type_detail": "Cranks",
-      "description": "Aluminum, Prowheel"
+      "description": "Shimano® Mega Range Freewheel, 7 Gear super low 14-34T cluster"
     },
     {
       "type": "derailleur",
@@ -185,52 +168,40 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano® Tourney Seven speed"
+      "description": "Shimano® Tourney Seven Index"
     },
     {
       "type": "ebike-battery",
-      "description": "LG brand cells Lithium-ion 48V 13Ah, 624Wh, removable battery pack with battery lock, under seat"
+      "description": "625W 48V 13Ah lithium battery, center rack mounted, removable battery pack with battery lock, easy access charger port"
     },
     {
       "type": "ebike-charger",
-      "description": "Charging System: 120-240V with LED light status display, UL approved for North America"
+      "description": "Charging System: Safe, Smart Charger® 120-240V with LED status display for lithium ion, C-UL-US approved for North America"
     },
     {
       "type": "ebike-displayremote",
-      "description": "King Meter® J - LCD display with 5 speed pedals assist function, speed indicator, backlight, local time, top riding speed, riding distance"
+      "description": "Battery ignition key, King Meter® Km LCD display with 5 speed pass function, speed indicator, backlight, local time, top riding speed, motor power, riding distance, walk function (metric/imperial) battery gauge, thumb throttle, bike bell"
     },
     {
       "type": "ebike-motor",
-      "description": "Powerful, Bafang 48V 500W brushless rear hub motor"
-    },
-    {
-      "type": "fender",
-      "description": "Black plastics, half cover style"
+      "description": "Quiet, powerful, 8-Fun® 500W brushless rear hub motor, 48V DC"
     },
     {
       "type": "fork",
-      "description": "Alloy aluminum with suspension, MOZO brand, adjustable pressure"
+      "description": "Alloy Top Gun suspension with fender eyelets"
     },
     {
       "type": "gripstape",
       "type_detail": "Hand Grips",
-      "description": "high quality hand grips, double colours"
-    },
-    {
-      "type": "light",
-      "type_detail": "Headlight",
-      "position": [
-        "front"
-      ],
-      "description": "LED, waterproof plug"
+      "description": "Molded soft feel hand grips"
     },
     {
       "type": "pedals",
-      "description": "Aluminum alloy, Wellgo brand"
+      "description": "Full metal, light-weight"
     },
     {
       "type": "rim",
-      "description": "Durable alloy rims, 26 inch",
+      "description": "Heavy duty alloy rims, 66cm (26”)",
       "dimensions": {
         "diameter": 559
       }
@@ -238,15 +209,15 @@
     {
       "type": "saddle",
       "type_detail": "Seat",
-      "description": "High quality cushion saddle, double colours"
+      "description": "Extra comfortable cushion saddle, spring loaded GS-900, 3-way adjustable"
     },
     {
       "type": "seatpost",
-      "description": "Alloy aluminum, with shock absorber, more comfortable on the way"
+      "description": "Alloy, with shock absorber, Pro-Max Quick Release"
     },
     {
       "type": "spokes",
-      "description": "Stainless steel, black, 13g for front wheel, 12g for rear wheel"
+      "description": "Stainless steel"
     },
     {
       "type": "throttle",
@@ -259,7 +230,7 @@
         "rear"
       ],
       "manufacturer": "CST",
-      "description": "26”x 1.95”, CST brand",
+      "description": "CST all-purpose 26”x 1.95”, debris inhibitor tread with side knobs for superior grip",
       "dimensions": {
         "width": 49.53,
         "diameter": 559
@@ -268,12 +239,7 @@
     {
       "type": "unknown",
       "type_detail": "Controller",
-      "description": "48V 20A, waterproof plug"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Package Size",
-      "description": "1550 x 250 x780mm (61 x 9.8 x 30.7in)"
+      "description": "48V fully potted, with power gauge function"
     },
     {
       "type": "wheel",

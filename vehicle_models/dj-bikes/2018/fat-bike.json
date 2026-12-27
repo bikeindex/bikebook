@@ -5,6 +5,10 @@
   "model_group": "Fat Bike",
   "model": "Fat Bike",
   "model_configuration": "complete",
+  "markets": [
+    "CA",
+    "US"
+  ],
   "type": "bike",
   "propulsion": [
     "pedal-assist",
@@ -13,27 +17,16 @@
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/dj-bikes/2018/fat-bike.jpg",
-  "description": "Electric Fat Bike – Fat Tire Funtastic\nThe DJ Fat Bike is a durable fat tire electric bike that's fast and fully equipped for fun and function in the city, through the sand and on trails. Ride with confidence on 26” puncture resistant fat tires and a powerful 500W motor. And enjoy 5 levels of pedal assist and throttle power on demand to explore more places in more seasons. It’s long-lasting 48V LG battery can be dismounted and charged anywhere on the go. The charger has a safety design to prevent over-charged.\nEnjoy the great outdoors on an electric fat bike and save money too. The DJ Fat Bike is designed by DJ Bikes Canada to be durable and affordable. We’ve loaded it with high quality components & accessories to make it the best value in this class of 500W fat tire electric bikes.",
+  "description": "DJ Fat Bike is an all-purpose powerful electric bike built with high-quality mainstream components. The bike is powerful, affordable, durable, quiet, clean looking, easy to use and can bring you tons of fun! This performs perfectly through the city or on light off-road trails with an integrated front headlight and suspension to absorb shocks. Whether you are a commuter, senior, casual rider or sports fan, this is the bike built for everyone.",
   "first_year": 2018,
+  "final_year": 2018,
   "years": {
-    "2026": {
-      "original_msrp": 189900,
-      "original_msrp_currency": "CAD",
-      "colorways": [
-        {
-          "stock_photo": "https://bikebook.bikeindex.org/dj-bikes/2018/fat-bike.jpg",
-          "variants": [
-            {
-              "sku": "XD-8IIU-9ZWK",
-              "size": "One Size"
-            }
-          ]
-        }
-      ],
-      "url": "https://dj-ebikes.ca/products/dj-fat-bike",
-      "url_live": true
-    },
-    "2018": {}
+    "2018": {
+      "original_msrp": 159900,
+      "original_msrp_currency": "USD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-34/20180816030515/https://dj-ebikes.com/collections/electric-bikes/products/dj-fat-bike",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -81,7 +74,7 @@
   },
   "brakes": [
     {
-      "type": "disc-mechanical",
+      "type": "disc-hydraulic",
       "position": [
         "front",
         "rear"
@@ -96,20 +89,20 @@
         "capacity": 624,
         "voltage": 48,
         "chemistry": "li-ion",
-        "cells": "LG",
+        "cells": "Samsung",
         "charging_time": 240
       },
-      "rated_power": 500,
-      "max_torque": 80,
+      "rated_power": 750,
+      "peak_power": 1000,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 32,
-          "range_claimed": 80,
-          "levels": 5,
+          "range_claimed": 60,
           "e_vehicle_classifications": [
-            "evc/ca/power-assisted-bicycle"
+            "evc/us/class-2",
+            "evc/pedal-moped"
           ]
         },
         {
@@ -117,7 +110,8 @@
           "availability": "stock",
           "throttle_type": "Thumb",
           "e_vehicle_classifications": [
-            "evc/ca/power-assisted-bicycle"
+            "evc/pedal-moped",
+            "evc/us/class-2"
           ]
         }
       ]
@@ -126,25 +120,17 @@
   "weight_limits": [
     {
       "load": "payload",
-      "weight": 125
+      "weight": 100
     }
   ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "top_tube_effective": 596.9,
-        "seat_tube_ct": 482.6,
         "wheelbase": 1155,
-        "standover": 914.4,
         "seat_height_min": 910,
-        "seat_height_max": 1080,
-        "total_weight": 33.5,
-        "rider_height_min": 1650,
-        "rider_height_max": 2000,
-        "extra_measurements": {
-          "saddle_to_handlebar": 482.6
-        }
+        "total_weight": 28.5,
+        "rider_height_min": 1650
       }
     }
   ],
@@ -157,7 +143,7 @@
         "rear"
       ],
       "manufacturer": "Tektro",
-      "description": "Tektro brand (Tektro disc MD-M280 or Nutt S-5; Tektro pads MD-M300)"
+      "description": "Tektro brand"
     },
     {
       "type": "brake-lever",
@@ -185,7 +171,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "LG brand cells Lithium-ion 48V 13Ah, 624Wh, removable battery pack with battery lock"
+      "description": "Samsung brand cells Lithium-ion 48V 13Ah, 624Wh, removable battery pack with battery lock"
     },
     {
       "type": "ebike-charger",
@@ -197,7 +183,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "Powerful, Bafang 48V 500W brushless rear hub motor"
+      "description": "Powerful, Bafang 48V 750W brushless rear hub motor"
     },
     {
       "type": "fender",
@@ -210,7 +196,7 @@
     {
       "type": "gripstape",
       "type_detail": "Hand Grips",
-      "description": "High quality hand grips, double colours"
+      "description": "high quality hand grips, double colours"
     },
     {
       "type": "light",
@@ -238,7 +224,7 @@
     },
     {
       "type": "seatpost",
-      "description": "Alloy aluminum"
+      "description": "Alloy aluminum, with shock absorber, more comfortable on the way"
     },
     {
       "type": "spokes",
@@ -254,7 +240,7 @@
         "front",
         "rear"
       ],
-      "description": "Fat tire 26”x 4.0”, puncture resistant, Kenda brand",
+      "description": "Fat tire 26”x 4.0”, Kenda brand",
       "dimensions": {
         "width": 101.6,
         "diameter": 559

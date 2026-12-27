@@ -2,37 +2,40 @@
   "schema_version": "2.3.0",
   "id": "m/iscooter/2025/ix3",
   "manufacturer": "iScooter",
+  "model_group": "iX3",
   "model": "iX3",
   "model_configuration": "complete",
+  "markets": [
+    "EU"
+  ],
   "type": "e-scooter",
   "propulsion": [
     "throttle"
   ],
   "primary_activity": "dirt-travel",
   "handlebar_type": "horizontal",
-  "stock_photo": "https://bikebook.bikeindex.org/iscooter/2025/ix3.jpg",
-  "description": "48V Peak 800W Brushless Motor\n\n25 Miles Max Range\n\nFront and Rear Dual Shock Absorbers\n\n10″ Off Road Pneumatic Tire\n\n3-Step Folding Design",
+  "stock_photo": "https://bikebook.bikeindex.org/iscooter/2025/ix3-eu.jpg",
+  "description": "The iScooter off-road electric scooter is designed for the ultimate riding experience. Its premium battery, widened deck, ergonomic handlebars, honeycomb all-terrain tires, and integrated lighting system make everyday commuting effortless.",
   "first_year": 2025,
+  "final_year": 2025,
   "years": {
-    "2026": {
-      "original_msrp": 69900,
-      "original_msrp_currency": "USD",
+    "2025": {
+      "original_msrp": 47599,
+      "original_msrp_currency": "EUR",
       "colorways": [
         {
-          "stock_photo": "https://bikebook.bikeindex.org/iscooter/2025/ix3.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/iscooter/2025/ix3-eu.jpg",
           "variants": [
             {
-              "sku": "5406520",
-              "gtin": "662667494143",
+              "sku": "3775559",
               "size": "One Size"
             }
           ]
         }
       ],
-      "url": "https://iscooter.com/products/ix3-off-road-scooter",
-      "url_live": true
-    },
-    "2025": {}
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-08/20250207150127/https://www.iscooterglobal.eu/products/iscooter-ix3-off-road-electric-scooter",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -48,8 +51,7 @@
       "position": [
         "front",
         "rear"
-      ],
-      "tire_system": "tubeless"
+      ]
     }
   ],
   "brakes": [
@@ -63,17 +65,18 @@
     {
       "type": "motor-brake",
       "position": [
-        "motor"
+        "rear"
       ]
     }
   ],
   "motors": [
     {
       "drive_wheel": "rear",
-      "water_rating": "IPX4",
+      "water_rating": "IP54",
       "battery": {
         "capacity": 480,
         "voltage": 48,
+        "chemistry": "li-ion",
         "charging_time": 420
       },
       "peak_power": 800,
@@ -81,8 +84,9 @@
         {
           "mode": "throttle",
           "availability": "stock",
-          "max_speed": 40,
-          "range_claimed": 40
+          "max_speed": 39,
+          "range_claimed": 40,
+          "max_slope": 11
         }
       ]
     }
@@ -114,61 +118,58 @@
   ],
   "components": [
     {
+      "type": "bellnoisemaker",
+      "type_detail": "Bell"
+    },
+    {
       "type": "brake",
       "position": [
-        "front",
+        "front"
+      ],
+      "description": "Mechanical disc brake"
+    },
+    {
+      "type": "brake",
+      "position": [
         "rear"
       ],
-      "description": "Front & Rear Mechanical Disc + Electronic Brake"
+      "description": "Mechanical disc brake + E-ABS Electronic Brake"
     },
     {
       "type": "ebike-battery",
-      "description": "Battery Capacity: 48V 10Ah"
+      "description": "Battery capacity: 48V 10Ah 480Wh"
     },
     {
-      "type": "ebike-charger",
-      "description": "DC 54.6V 1.5A"
+      "type": "ebike-battery"
     },
     {
       "type": "ebike-charger",
       "description": "AC 100-240 V, 50-60 Hz, 2.5A"
     },
     {
+      "type": "ebike-charger",
+      "description": "DC 54.6V 1.5A"
+    },
+    {
       "type": "ebike-displayremote",
-      "description": "Current Speed, Battery Level, Cruise Control, Headlight Status, Riding Mode, Maintenance Alerts, Temperature, Turn Signal Indicator, Trip Distance."
-    },
-    {
-      "type": "ebike-motor",
-      "description": "Peak 800W"
-    },
-    {
-      "type": "ebike-motor",
-      "description": "800W"
+      "description": "Full coloured info dashboard display"
     },
     {
       "type": "light",
-      "type_detail": "Lighting System",
-      "description": "Front & Rear LED Lights, Brake Light (Flashing Red), Turn Signals & Ambient Lighting"
+      "description": "Front LED + Rear LED lights"
     },
     {
-      "type": "rear-suspension",
-      "type_detail": "Shock Absorption",
-      "position": [
-        "rear"
-      ],
-      "description": "Front & Rear Dual Suspension"
+      "type": "light",
+      "type_detail": "Brake lights",
+      "description": "Yes, Red LED (Flashing)"
     },
     {
-      "type": "tire",
-      "type_detail": "Pneumatic Tire",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "10″ Off Road",
-      "dimensions": {
-        "diameter": 152
-      }
+      "type": "light",
+      "type_detail": "Turn lights"
+    },
+    {
+      "type": "light",
+      "type_detail": "Ambient lights"
     },
     {
       "type": "tire",
@@ -176,31 +177,180 @@
         "front",
         "rear"
       ],
-      "description": "10\" Off-Road Tubeless Pneumatic Tyres",
+      "description": "Pneumatic off-road tires"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "10 inches/25.4cm",
       "dimensions": {
         "diameter": 152
       }
     },
     {
       "type": "unknown",
-      "type_detail": "Max Gradient",
-      "description": "20–25%"
+      "type_detail": "Information on LED Screen",
+      "description": "Current Speed, Battery level, Cruise control, Headlight, which mode is activated, maintenance, Temperature, turn signal indicator headlight on/off, Trip distance, etc"
     },
     {
       "type": "unknown",
-      "type_detail": "Riding Modes",
-      "description": "3 Riding modes; Eco-10km/h, Drive-18km/h and Sport modes-25km/h"
+      "type_detail": "Riding modes",
+      "description": "(Comfort mode: 10km/h, 15km/h, 25km/h, Off-road mode: 15km/h, 30km/h, 40km/h)"
     },
     {
       "type": "unknown",
-      "type_detail": "App",
-      "manufacturer": "iScooter",
-      "description": "iScooter Club (iOS/Android)"
+      "type_detail": "Cruise Control",
+      "description": "Yes"
     },
     {
       "type": "unknown",
-      "type_detail": "Note",
-      "description": "Manual measurements may result in a deviation of 1–3 cm."
+      "type_detail": "Reflectors"
     }
-  ]
+  ],
+  "market_variants": {
+    "GB": {
+      "markets": [
+        "GB"
+      ],
+      "description": "Powered by a 800W motor, it reaches speeds up to 40 km/h and conquers all terrains – from muddy trails to rocky paths. With a durable aluminum alloy frame, it’s designed for tough conditions, while the high-capacity lithium battery delivers up to 40 km of range on a single charge. The front and rear shock absorption system ensures a smooth, comfortable ride no matter where you go. Ride with power, comfort, and freedom – the iScooter iX3 is your ultimate off-road companion.",
+      "years": {
+        "2025": {
+          "original_msrp": 68899,
+          "original_msrp_currency": "GBP",
+          "colorways": {
+            "": {
+              "variants": [
+                {
+                  "sku": "ix3-uk",
+                  "gtin": "6938651156989",
+                  "size": "One Size"
+                }
+              ]
+            }
+          },
+          "url": "https://index.commoncrawl.org/CC-MAIN-2025-13/20250321204728/https://www.iscooterglobal.co.uk/products/iscooter-ix3-800w-off-road-electric-scooter"
+        }
+      },
+      "motors": {
+        "0": {
+          "operating_modes": {
+            "throttle stock": {
+              "max_speed": 40
+            }
+          }
+        }
+      },
+      "components": [
+        {
+          "type": "bellnoisemaker",
+          "type_detail": "Bell"
+        },
+        {
+          "type": "brake",
+          "position": [
+            "front"
+          ],
+          "description": "Mechanical disc brake"
+        },
+        {
+          "type": "brake",
+          "position": [
+            "rear"
+          ],
+          "description": "Mechanical disc brake + E-ABS Electronic Brake"
+        },
+        {
+          "type": "ebike-battery",
+          "description": "Battery capacity: 48V 10Ah 480Wh"
+        },
+        {
+          "type": "ebike-battery"
+        },
+        {
+          "type": "ebike-charger",
+          "description": "AC 100-240 V, 50-60 Hz, 2.5A"
+        },
+        {
+          "type": "ebike-charger",
+          "description": "DC 54.6V 1.5A"
+        },
+        {
+          "type": "ebike-displayremote",
+          "description": "Full coloured info dashboard display"
+        },
+        {
+          "type": "ebike-motor",
+          "description": "Maximum power; 800 W; Wheel drive; Rear wheel"
+        },
+        {
+          "type": "light",
+          "description": "Front LED + Rear LED lights"
+        },
+        {
+          "type": "light",
+          "type_detail": "Brake lights",
+          "description": "Yes, Red LED (Flashing)"
+        },
+        {
+          "type": "light",
+          "type_detail": "Turn lights"
+        },
+        {
+          "type": "light",
+          "type_detail": "Ambient lights"
+        },
+        {
+          "type": "tire",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "description": "Pneumatic off-road tires"
+        },
+        {
+          "type": "tire",
+          "position": [
+            "front",
+            "rear"
+          ],
+          "description": "10 inches/25.4cm",
+          "dimensions": {
+            "diameter": 152
+          }
+        },
+        {
+          "type": "unknown",
+          "type_detail": "Information on LED Screen",
+          "description": "Current Speed, Battery level, Cruise control, Headlight, which mode is activated, maintenance, Temperature, turn signal indicator headlight on/off, Trip distance, etc"
+        },
+        {
+          "type": "unknown",
+          "type_detail": "Riding modes",
+          "description": "(Comfort mode: 10km/h, 15km/h, 25km/h, Off-road mode: 15km/h, 30km/h, 40km/h)"
+        },
+        {
+          "type": "unknown",
+          "type_detail": "Cruise Control",
+          "description": "Yes"
+        },
+        {
+          "type": "unknown",
+          "type_detail": "Reflectors"
+        },
+        {
+          "type": "unknown",
+          "type_detail": "Connectivity",
+          "description": "App monitor; Yes, Minirobot APP(Bluetooth Connectivity); Bluetooth; Yes"
+        },
+        {
+          "type": "unknown",
+          "type_detail": "Disclaimer",
+          "description": "Test results are based on rides by a 75kg rider on flat roads at 32°C. All product data is derived from both laboratory and real-world road tests. Actual performance may vary depending on individual usage and environmental conditions. Factors such as terrain, rider weight, wind, temperature, and tire pressure can affect the real-world range, which may be longer or shorter than test results.; For full details, please refer to the iScooter UK Electric Scooter Performance and Usage Report."
+        }
+      ]
+    }
+  }
 }

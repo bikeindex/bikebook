@@ -71,7 +71,30 @@
       "url": "https://www.rosebikes.com/p/rose-pdq-3-2701987",
       "url_live": false
     },
-    "2024": {}
+    "2024": {
+      "original_msrp": 549900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Oat Milk",
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/pdq-3-2024-oat-milk.png",
+          "variants": [
+            {
+              "sku": "231733102"
+            }
+          ]
+        },
+        {
+          "name": "Stealth Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/rose/2024/pdq-3-stealth-black.png"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-10/20240221005739/https://www.rosebikes.com/rose-pdq-3-2701987",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "composite",
@@ -115,9 +138,16 @@
     {
       "type": "disc-hydraulic",
       "position": [
-        "front",
+        "front"
+      ],
+      "rotor_diameter": 180
+    },
+    {
+      "type": "disc-hydraulic",
+      "position": [
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
     }
   ],
   "weight_limits": [
@@ -139,12 +169,15 @@
         "head_tube": 90,
         "chainstay": 430,
         "wheelbase": 1130,
+        "front_center": 703,
         "standover": 753,
         "bb_drop": 66,
         "bb_height": 310,
         "fork_rake": 44,
         "fork_length_a2c": 531,
         "crank_length": 170,
+        "rider_height_min": 1550,
+        "rider_height_max": 1700,
         "rider_inseam_max": 750,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_3": 745
@@ -163,12 +196,16 @@
         "head_tube": 90,
         "chainstay": 430,
         "wheelbase": 1160,
+        "front_center": 733,
         "standover": 767,
         "bb_drop": 63,
         "bb_height": 313,
         "fork_rake": 44,
         "fork_length_a2c": 531,
         "crank_length": 175,
+        "total_weight": 8.9,
+        "rider_height_min": 1710,
+        "rider_height_max": 1810,
         "rider_inseam_max": 800,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_3": 775
@@ -187,12 +224,15 @@
         "head_tube": 102,
         "chainstay": 430,
         "wheelbase": 1189,
+        "front_center": 762,
         "standover": 794,
         "bb_drop": 63,
         "bb_height": 313,
         "fork_rake": 44,
         "fork_length_a2c": 531,
         "crank_length": 175,
+        "rider_height_min": 1820,
+        "rider_height_max": 1920,
         "rider_inseam_max": 840,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_3": 817
@@ -211,12 +251,15 @@
         "head_tube": 110,
         "chainstay": 430,
         "wheelbase": 1218,
+        "front_center": 790,
         "standover": 821,
         "bb_drop": 63,
         "bb_height": 313,
         "fork_rake": 44,
         "fork_length_a2c": 531,
         "crank_length": 175,
+        "rider_height_min": 1920,
+        "rider_height_max": 2050,
         "rider_inseam_max": 890,
         "extra_measurements": {
           "max_seat_height_limited_by_s_p_length_pdq_3": 855
@@ -230,7 +273,16 @@
       "position": [
         "front"
       ],
-      "description": "Front wheel: SHIMANO XTR M9100 800mm"
+      "manufacturer": "Shimano",
+      "description": "SHIMANO XTR M9100 800mm"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO XTR M9110 1650mm"
     },
     {
       "type": "chain",
@@ -311,7 +363,20 @@
     },
     {
       "type": "wheel",
-      "description": "Front wheel: Newmen Advanced SL X.A.30, black 29\"",
+      "position": [
+        "front"
+      ],
+      "description": "Newmen Advanced SL X.A.30, black 29\"",
+      "dimensions": {
+        "diameter": 622
+      }
+    },
+    {
+      "type": "wheel",
+      "position": [
+        "rear"
+      ],
+      "description": "Newmen Advanced SL X.A.30, 29\"",
       "dimensions": {
         "diameter": 622
       }

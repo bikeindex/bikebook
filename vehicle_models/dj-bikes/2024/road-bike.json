@@ -4,6 +4,9 @@
   "manufacturer": "DJ Bikes",
   "model": "Road Bike",
   "model_configuration": "complete",
+  "markets": [
+    "CA"
+  ],
   "type": "bike",
   "propulsion": [
     "pedal-assist",
@@ -21,25 +24,71 @@
       "url": "https://dj-ebikes.ca/products/dj-road-bike",
       "url_live": true
     },
-    "2024": {}
+    "2025": {
+      "original_msrp": 249900,
+      "original_msrp_currency": "CAD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-30/20250712102506/https://dj-ebikes.ca/products/dj-road-bike",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 289900,
+      "original_msrp_currency": "CAD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-22/20240524141510/https://dj-ebikes.ca/products/dj-road-bike",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "steel"
+    "material": "aluminum",
+    "material_detail": "6061-Grade Aluminum",
+    "mounts": [
+      {
+        "type": "fender"
+      }
+    ],
+    "seatpost_diameter": 27.2
   },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front",
+        "rear"
+      ],
+      "tire_width": 40
+    }
+  ],
   "drivetrain": [
+    "1-front",
+    "1-rear",
     "belt-drive"
+  ],
+  "brakes": [
+    {
+      "type": "disc-hydraulic",
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
+      "kind": "hub-drive",
+      "sensor_torque": "bottom_bracket_spindle",
       "battery": {
+        "capacity": 360,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "charging_time": 480
       },
+      "rated_power": 250,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 32,
+          "max_speed": 25,
+          "range_claimed": 80,
           "levels": 3,
           "e_vehicle_classifications": [
             "evc/ca/power-assisted-bicycle"
@@ -56,30 +105,165 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 100
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
-        "total_weight": 17.2
+        "wheelbase": 1137,
+        "seat_height_min": 835,
+        "seat_height_max": 980,
+        "dimensions": {
+          "length": 2000,
+          "width": 715,
+          "height": 1245
+        },
+        "total_weight": 19,
+        "rider_height_min": 1650,
+        "rider_height_max": 2000
       }
     }
   ],
   "components": [
     {
+      "type": "brake",
+      "type_detail": "Disc Brakes",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "manufacturer": "Tektro",
+      "description": "TEKTRO brand, hydraulic bakes"
+    },
+    {
+      "type": "brake-lever",
+      "type_detail": "Brake Handles",
+      "manufacturer": "Tektro",
+      "description": "TEKTRO Alloy material, black"
+    },
+    {
+      "type": "crankset",
+      "type_detail": "Cranks",
+      "description": "Aluminum, Prowheel"
+    },
+    {
       "type": "drive-belt",
-      "description": "belt drive"
+      "description": "USA gates Belt"
     },
     {
       "type": "ebike-battery",
-      "description": "The long-lasting 36V Samsung battery can be dismounted and charged anywhere on the go"
+      "description": "SUMSUNG brand cells Lithium-ion 36V 10Ah, 360Wh, removable battery pack with battery lock, mounted inside of the frame"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "Charging System: 36V 2A,120-240V with LED light status display, with UL approved for North America"
+    },
+    {
+      "type": "ebike-displayremote",
+      "description": "KINGMETER K5248 colourful display with 3 speed pedals assist function, APP function, Battery power indication,Max Speed and Average Speed, single trip distance and ODO, Walk assist & Headlight indication, Error code indication"
     },
     {
       "type": "ebike-motor",
-      "description": "This electric road bike from DJ Bikes Canada is powered by a motor and features 3 levels of pedal assist that puts the power right in your pedal stroke, and the easy-to-access thumb throttle provides power on-demand"
+      "description": "MIVICE brand rated watt 36V 250W brushless rear hub motor"
+    },
+    {
+      "type": "fender",
+      "description": "Alloy, with painting"
+    },
+    {
+      "type": "fork",
+      "description": "Alloy aluminum"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Hand Grips",
+      "description": "high quality hand grips, double colours"
+    },
+    {
+      "type": "light",
+      "type_detail": "Headlight",
+      "position": [
+        "front"
+      ],
+      "description": "LED, mounted in frame head tube"
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "LED, mounted in rear rack"
+    },
+    {
+      "type": "pedals",
+      "description": "Aluminum alloy"
+    },
+    {
+      "type": "rack",
+      "position": [
+        "rear"
+      ],
+      "description": "Alloy, black"
+    },
+    {
+      "type": "rim",
+      "description": "Durable alloy rims, 700c",
+      "dimensions": {
+        "diameter": 622
+      }
+    },
+    {
+      "type": "saddle",
+      "type_detail": "Seat",
+      "description": "High quality cushion saddle"
+    },
+    {
+      "type": "seatpost",
+      "description": "Alloy aluminum, 27.2x300mm",
+      "dimensions": {
+        "length": 300,
+        "diameter": 27.2
+      }
+    },
+    {
+      "type": "sensor",
+      "type_detail": "PAS",
+      "description": "Double side torque sensor assisted"
+    },
+    {
+      "type": "spokes",
+      "description": "Stainless steel, black, 13g for front wheel, 13g for rear wheel"
     },
     {
       "type": "throttle",
       "description": "thumb throttle"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "700C x 40, CHAOYANG high level road tires",
+      "dimensions": {
+        "width": 40,
+        "diameter": 622
+      }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Controller",
+      "description": "36V, waterproof plug"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Package Size",
+      "description": "1490 x 295 x 920mm (58.66 x 11.61 x 36.22in)"
     }
   ]
 }
