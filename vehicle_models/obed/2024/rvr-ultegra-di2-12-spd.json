@@ -12,14 +12,17 @@
   "primary_activity": "road-endurance-sportive",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/obed/2024/rvr-ultegra-di2-12-spd.png",
-  "description": "Speed made to endure Those who will take on any road, go any distance, and ride in any weather need a bike as strong and dependable as they are. With a high-performance carbon frame and telepathic handling, the RVR will satisfy the most discriminating endurance riders. There are no gimmicks, just efficiency, simplicity, and comfort. Ride as long as you wish. The RVR will never hold you back. Aerodynamic Design To make one of the most aerodynamic endurance bikes ever designed, the carbon frame was shaped through extensive CFD work and testing in the A2 wind tunnel by an engineering team that has developed record-breaking aero designs. Endurance Geometry Fine-tuned geometry puts riders in a more upright and relaxed position. This keeps you feeling fast and comfy during your longest rides and on imperfect road surfaces, letting you step on the gas harder and dig deeper late into every ride. Increased Comfort Suffer less during all-day adventures with a carbon frame lay-up engineered for increased vertical compliance that absorbs vibration and dampens impacts without sacrificing pedaling efficiency. Add extra squish with clearance for wider tires. Frame Material High Modulus Carbon Blend Frame Characteristic High Strength Frame Weight 1020 Grams (Size M) Max Tire 700 x 34+ Headset Spec 52mm Internal Front Spacing 100mm Rear Spacing 142mm Front Axle Specs M12 x 1.5 120-125mm Rear Axle Specs M12 x 1.0 164-167mm Seatpost Proprietary Aero Carbon Seatpost Binder Internal BB Standard T47 Max Chainring Size 54T Rotor Max Size (Front) 160mm Rotor Max Size (Rear) 160mm Front Derailleur Mount Braze-on Derailleur Hanger UDH Water Bottle Mounts Downtube, Seattube Cable Routing Internal Cable Routing",
   "first_year": 2024,
+  "final_year": 2025,
   "years": {
-    "2026": {
-      "url": "https://obedbikes.com/products/rvr",
-      "url_live": true
+    "2025": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-08/20250214052544/https://obedbikes.com/products/rvr",
+      "url_live": false
     },
-    "2024": {}
+    "2024": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-26/20240615011916/https://obedbikes.com/products/rvr",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "composite",
@@ -34,11 +37,11 @@
         "location": "seat_tube"
       }
     ],
-    "cable_routing": "stealth",
+    "cable_routing": "internal",
     "bottom_bracket": {
       "shell": "T47"
     },
-    "front_derailleur_mount": "Bolt-on",
+    "front_derailleur_mount": "Braze-on",
     "derailleur_hanger": "UDH",
     "max_chainring": 54
   },
@@ -48,26 +51,26 @@
       "position": [
         "front"
       ],
-      "tire_width": 30,
+      "tire_system": "tubeless",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 100,
       "axle_length": 120,
       "axle_thread_pitch": 1.5,
-      "tire_width_max": 34
+      "tire_width_max": 35
     },
     {
       "bsd": 622,
       "position": [
         "rear"
       ],
-      "tire_width": 32,
+      "tire_system": "tubeless",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 142,
       "axle_length": 164,
       "axle_thread_pitch": 1,
-      "tire_width_max": 34
+      "tire_width_max": 35
     }
   ],
   "drivetrain": [
@@ -87,7 +90,6 @@
   "groupset": {
     "manufacturer": "Shimano",
     "series": "Ultegra",
-    "description": "Ultegra Di2 12 Spd",
     "electronic": true
   },
   "brakes": [
@@ -118,8 +120,8 @@
         "standover": 739,
         "bb_drop": 74,
         "fork_rake": 47,
-        "trail": 76.3,
-        "fork_length_a2c": 381
+        "rider_height_min": 1524,
+        "rider_height_max": 1626
       }
     },
     {
@@ -138,8 +140,8 @@
         "standover": 765,
         "bb_drop": 74,
         "fork_rake": 47,
-        "trail": 69.8,
-        "fork_length_a2c": 381
+        "rider_height_min": 1600,
+        "rider_height_max": 1702
       }
     },
     {
@@ -158,9 +160,9 @@
         "standover": 792,
         "bb_drop": 72,
         "fork_rake": 47,
-        "trail": 63.3,
-        "fork_length_a2c": 381,
-        "frame_weight": 1.02
+        "frame_weight": 1.02,
+        "rider_height_min": 1676,
+        "rider_height_max": 1778
       }
     },
     {
@@ -179,8 +181,8 @@
         "standover": 820,
         "bb_drop": 70,
         "fork_rake": 47,
-        "trail": 60.1,
-        "fork_length_a2c": 381
+        "rider_height_min": 1753,
+        "rider_height_max": 1854
       }
     },
     {
@@ -199,8 +201,8 @@
         "standover": 835,
         "bb_drop": 70,
         "fork_rake": 47,
-        "trail": 56.9,
-        "fork_length_a2c": 381
+        "rider_height_min": 1829,
+        "rider_height_max": 1930
       }
     }
   ],
@@ -223,7 +225,7 @@
     },
     {
       "type": "bottom-bracket",
-      "description": "T47"
+      "description": "T47 Outboard"
     },
     {
       "type": "brake",
@@ -232,8 +234,7 @@
         "front",
         "rear"
       ],
-      "manufacturer": "Shimano",
-      "description": "Shimano Ultegra 8170"
+      "description": "Ultegra 8170"
     },
     {
       "type": "brake-rotor",
@@ -242,7 +243,7 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano CL800 160mm",
+      "description": "Shimano MT800 160mm",
       "dimensions": {
         "diameter": 160
       }
@@ -250,15 +251,14 @@
     {
       "type": "chain",
       "manufacturer": "Shimano",
-      "description": "Shimano M8100"
+      "description": "Shimano M8100 12 spd"
     },
     {
       "type": "cogcassettefreewheel",
       "position": [
         "rear"
       ],
-      "manufacturer": "Shimano",
-      "description": "Shimano Ultegra R8100 11-34 12 spd"
+      "description": "Ultegra R8100 11-34 12 spd"
     },
     {
       "type": "crankset",
@@ -274,33 +274,36 @@
     },
     {
       "type": "fork",
-      "manufacturer": "Obed",
-      "description": "OBED Carbon"
+      "description": "RVR Fork"
     },
     {
-      "type": "gripstape",
-      "type_detail": "Bartape",
-      "description": "Arundel Cork Bar Tape Black"
-    },
-    {
-      "type": "handlebar",
-      "manufacturer": "FSA",
-      "description": "FSA K-WING AGX Carbon Bar"
+      "type": "headset",
+      "description": "52mm Internal"
     },
     {
       "type": "headset",
       "manufacturer": "FSA",
-      "description": "FSA No 55R"
+      "description": "FSA 55R ACR"
+    },
+    {
+      "type": "included-not-installed",
+      "type_detail": "Tubeless Sealant",
+      "manufacturer": "Stan's No Tubes",
+      "description": "Stan’s No Tubes"
     },
     {
       "type": "saddle",
       "manufacturer": "Fizik",
-      "description": "Fizik Vento Argo R5 S-Alloy 140 Black"
+      "description": "Fizik Vento Argo R5"
     },
     {
       "type": "seatpost",
-      "manufacturer": "Obed",
-      "description": "OBED Carbon Seatpost"
+      "description": "Proprietary Aero Carbon"
+    },
+    {
+      "type": "seatpost",
+      "type_detail": "Seatpost Binder",
+      "description": "Internal"
     },
     {
       "type": "shifter",
@@ -310,24 +313,6 @@
       "type": "stem",
       "manufacturer": "FSA",
       "description": "FSA SMR"
-    },
-    {
-      "type": "tire",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "manufacturer": "Continental",
-      "description": "Continental GP5000 30c Front/32c Rear Black/Transparent",
-      "dimensions": {
-        "diameter": 622
-      }
-    },
-    {
-      "type": "wheel",
-      "type_detail": "Wheelset",
-      "manufacturer": "DT Swiss",
-      "description": "DT Swiss E1800 Spline Disc"
     }
   ]
 }

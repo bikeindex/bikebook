@@ -10,38 +10,56 @@
     "foot-pedal"
   ],
   "primary_activity": "mtb-freeride",
-  "stock_photo": "https://bikebook.bikeindex.org/canfield/2011/one-frameset.jpg",
-  "description": "Build Specs",
+  "description": "Redesigned to be the “ONE” bike for the Aggressive rider. 6.5″ front and rear for the All Mountain rider. 7″ front and rear for the perfect do all Freeride. 8″ front and rear setting for the best pedaling and cornering Light Downhill race machine on the market.\n\nTuned with the “ONE” suspension; the black magic of pedaling perfection in all gears – up or downhill – standing or seating. Nothing but 100 percent power to the rear wheel. Canfield Brothers has spent 11 years perfecting parallel link suspension technology – longer than any current parallel link suspension on the market – Giving you the pedaling performance you never dreamed was possible.",
   "first_year": 2011,
-  "final_year": 2013,
+  "final_year": 2011,
   "years": {
-    "2013": {
-      "url": "https://canfieldbikes.com/pages/2011-2013-canfield-the-one",
-      "url_live": true
-    },
-    "2012": {
-      "url": "https://canfieldbikes.com/pages/2011-2013-canfield-the-one",
-      "url_live": true
-    },
     "2011": {
-      "url": "https://canfieldbikes.com/pages/2011-2013-canfield-the-one",
-      "url_live": true
+      "original_msrp": 255000,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Anodized Black",
+          "colors": [
+            "black"
+          ]
+        },
+        {
+          "name": "Raw",
+          "colors": [
+            "silver"
+          ]
+        },
+        {
+          "name": "Titanium Gray Anodize",
+          "colors": [
+            "silver"
+          ]
+        },
+        {
+          "name": "Semi-Polished",
+          "colors": [
+            "silver"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20110510165026/http://www.canfieldbrothers.com:80/products-page/canfield-brothers-frames/one-frame-and-shock-only",
+      "url_live": false
     }
   },
   "frame": {
     "material": "aluminum",
     "material_detail": "7005 Aluminum",
-    "bottom_bracket": {
-      "width": 73
-    },
-    "seatpost_diameter": 30.9,
+    "seatpost_diameter": 31.6,
     "seatpost_clamp_diameter": 35,
-    "chainguide_mount": "ISCG"
+    "front_derailleur_mount": "Direct Mount",
+    "derailleur_hanger": "Replaceable rear derailleur hanger",
+    "chainguide_mount": "ISCG",
+    "max_fork_travel": 203
   },
   "suspension": {
     "rear": {
-      "travel": 178,
-      "shock_length": 222,
+      "travel": 203,
       "shock_stroke": 70
     }
   },
@@ -49,101 +67,46 @@
     {
       "bsd": 559,
       "position": [
+        "front"
+      ]
+    },
+    {
+      "bsd": 559,
+      "position": [
+        "rear"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 135
+    }
+  ],
+  "brakes": [
+    {
+      "position": [
         "front",
         "rear"
-      ]
+      ],
+      "caliper_mount": "Disc IS"
     }
   ],
   "sizes": [
     {
-      "name": "Small",
-      "geometry": {
-        "reach": 391,
-        "top_tube_effective": 559,
-        "seat_tube_ct": 381,
-        "head_angle": 65,
-        "seat_angle": 73.6,
-        "seat_angle_actual": 72.2,
-        "head_tube": 100,
-        "chainstay": 442,
-        "wheelbase": 1153,
-        "standover": 718,
-        "bb_height": 349.25,
-        "extra_measurements": {
-          "fork_length_a2c_max": 200
-        }
-      }
+      "name": "Small"
     },
     {
-      "name": "Medium",
-      "geometry": {
-        "reach": 415,
-        "top_tube_effective": 584,
-        "seat_tube_ct": 431.8,
-        "head_angle": 65,
-        "seat_angle": 73.6,
-        "seat_angle_actual": 72.3,
-        "head_tube": 105,
-        "chainstay": 442,
-        "wheelbase": 1179,
-        "standover": 731,
-        "bb_height": 349.25,
-        "extra_measurements": {
-          "fork_length_a2c_max": 200
-        }
-      }
+      "name": "Medium"
     },
     {
-      "name": "Large",
-      "geometry": {
-        "reach": 439,
-        "top_tube_effective": 610,
-        "seat_tube_ct": 483,
-        "head_angle": 65,
-        "seat_angle": 73.6,
-        "seat_angle_actual": 72.3,
-        "head_tube": 110,
-        "chainstay": 442,
-        "wheelbase": 1205,
-        "standover": 731,
-        "bb_height": 349.25,
-        "extra_measurements": {
-          "fork_length_a2c_max": 200
-        }
-      }
+      "name": "Large"
     },
     {
-      "name": "X-Large",
-      "geometry": {
-        "reach": 457,
-        "top_tube_effective": 629,
-        "seat_tube_ct": 508,
-        "head_angle": 65,
-        "seat_angle": 73.6,
-        "seat_angle_actual": 72.2,
-        "head_tube": 115,
-        "chainstay": 442,
-        "wheelbase": 1225,
-        "standover": 743,
-        "bb_height": 349.25,
-        "extra_measurements": {
-          "fork_length_a2c_max": 200
-        }
-      }
+      "name": "X-Large"
     }
   ],
   "components": [
     {
-      "type": "derailleur",
-      "position": [
-        "front"
-      ],
-      "manufacturer": "Shimano",
-      "description": "Shimano direct mount – top pull/single bolt, or Sram HO series"
-    },
-    {
       "type": "headset",
-      "description": "1.5” (49.6mm)"
+      "description": "1.5”"
     }
   ]
 }

@@ -2,7 +2,6 @@
   "schema_version": "2.3.0",
   "id": "m/daymak/2027/paris-solar",
   "manufacturer": "Daymak",
-  "model_group": "Paris",
   "model": "Paris Solar",
   "model_configuration": "complete",
   "type": "bike",
@@ -85,6 +84,10 @@
     "1-front",
     "7-rear"
   ],
+  "groupset": {
+    "manufacturer": "Shimano",
+    "electronic": false
+  },
   "brakes": [
     {
       "type": "disc-mechanical",
@@ -213,6 +216,11 @@
       "description": "LED"
     },
     {
+      "type": "shifter",
+      "manufacturer": "Shimano",
+      "description": "7 Speed Shimano"
+    },
+    {
       "type": "throttle",
       "description": "Full Twist"
     },
@@ -237,12 +245,6 @@
       "type": "unknown",
       "type_detail": "Ignition",
       "description": "Yes"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Speed Levels",
-      "manufacturer": "Shimano",
-      "description": "7 Speed Shimano"
     }
   ]
 }

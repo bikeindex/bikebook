@@ -7,7 +7,7 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -19,11 +19,27 @@
       "original_msrp_currency": "JPY",
       "colorways": [
         {
+          "name": "Pure Black",
+          "colors": [
+            "black"
+          ],
           "variants": [
             {
               "sku": "BE-ENL755",
               "size": "27\""
             }
+          ]
+        },
+        {
+          "name": "Matte Tough Green",
+          "colors": [
+            "green"
+          ]
+        },
+        {
+          "name": "ST Titanium Silver",
+          "colors": [
+            "silver"
           ]
         }
       ],
@@ -31,13 +47,17 @@
       "url_live": false
     }
   },
+  "frame": {
+    "material": "steel"
+  },
   "wheels": [
     {
       "bsd": 630,
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 35
     }
   ],
   "drivetrain": [
@@ -50,23 +70,63 @@
       "position": [
         "front"
       ]
+    },
+    {
+      "type": "roller-brake",
+      "position": [
+        "rear"
+      ]
+    }
+  ],
+  "motors": [
+    {
+      "drive_wheel": "rear",
+      "kind": "mid-drive",
+      "battery": {
+        "capacity": 333,
+        "voltage": 25.2,
+        "chemistry": "li-ion",
+        "weight": 2.8,
+        "charging_time": 270
+      },
+      "rated_power": 250,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 24,
+          "range_claimed": 50,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
+        }
+      ]
     }
   ],
   "sizes": [
     {
       "name": "27\"",
       "geometry": {
+        "wheelbase": 1170,
         "seat_height_min": 775,
         "seat_height_max": 930,
+        "dimensions": {
+          "length": 1878,
+          "width": 590
+        },
         "total_weight": 28.6,
-        "rider_height_min": 1470
+        "rider_height_min": 1470,
+        "extra_measurements": {
+          "handlebar_height_max": 1090,
+          "handlebar_height_min": 1045
+        }
       }
     }
   ],
   "components": [
     {
       "type": "basket",
-      "description": "tough stainless basket 2"
+      "description": "standard"
     },
     {
       "type": "bellnoisemaker",
@@ -78,7 +138,14 @@
       "position": [
         "front"
       ],
-      "description": "dual-pivot caliper"
+      "description": "side-pull caliper brake (dual-pivot caliper)"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "description": "roller brake"
     },
     {
       "type": "brake",
@@ -89,14 +156,34 @@
       "description": "Silent Shoe quiet brake shoes"
     },
     {
+      "type": "ebike-battery",
+      "description": "lithium-ion battery, 25.2V-13.2Ah (56 cells), NKY452B02"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "NKJ048 (fast charger)"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "brushless DC motor, 250W, crank-axle mid-drive, pedal-force proportional control"
+    },
+    {
       "type": "gripstape",
       "type_detail": "Grips",
       "description": "cushion grips"
     },
     {
+      "type": "handlebar",
+      "description": "all-rounder"
+    },
+    {
       "type": "hub",
       "type_detail": "Gears",
-      "description": "5-speed internal hub"
+      "description": "5-speed internal hub shift"
+    },
+    {
+      "type": "kickstand",
+      "description": "single-leg kickstand"
     },
     {
       "type": "light",
@@ -104,7 +191,7 @@
       "position": [
         "front"
       ],
-      "description": "wide 6LED beam lamp"
+      "description": "battery-powered headlight"
     },
     {
       "type": "light",
@@ -116,7 +203,14 @@
     },
     {
       "type": "lock",
-      "description": "dimple key"
+      "description": "rear wheel ring lock"
+    },
+    {
+      "type": "rack",
+      "position": [
+        "rear"
+      ],
+      "description": "standard (class 25)"
     },
     {
       "type": "rim",
@@ -133,10 +227,16 @@
         "front",
         "rear"
       ],
-      "description": "27\", Punk Guardman puncture-resistant",
+      "description": "27 x 1 3/8 WO, Punk Guardman puncture-resistant",
       "dimensions": {
+        "width": 34.93,
         "diameter": 630
       }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Reflectors",
+      "description": "under the basket / rear fender / front and rear wheels / pedals mounted"
     },
     {
       "type": "unknown",

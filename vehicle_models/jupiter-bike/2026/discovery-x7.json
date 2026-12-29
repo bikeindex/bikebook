@@ -25,7 +25,7 @@
           "colors": [
             "white"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/discovery-x7-white.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/discovery-x7.jpg",
           "variants": [
             {
               "sku": "X7350",
@@ -38,7 +38,7 @@
           "colors": [
             "silver"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/discovery-x7.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/discovery-x7-gray.jpg",
           "variants": [
             {
               "sku": "X7350GR",
@@ -52,7 +52,7 @@
     }
   },
   "frame": {
-    "material": "steel",
+    "material": "magnesium",
     "folding": "half-fold"
   },
   "suspension": {
@@ -64,7 +64,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 51
     }
   ],
   "drivetrain": [
@@ -80,20 +81,27 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "rotor_diameter": 160
     }
   ],
   "motors": [
     {
       "kind": "hub-drive",
+      "certifications": [
+        "UL 2849"
+      ],
       "water_rating": "IP54",
       "battery": {
         "capacity": 281,
         "voltage": 36,
         "chemistry": "li-ion",
+        "removable": true,
         "charging_time": 300
       },
       "rated_power": 350,
+      "peak_power": 525,
+      "max_torque": 45,
       "operating_modes": [
         {
           "mode": "assist",
@@ -141,6 +149,8 @@
           "height": 635
         },
         "total_weight": 21.8,
+        "rider_height_min": 1524,
+        "rider_height_max": 1880,
         "extra_measurements": {
           "step_over_height": 597
         }
@@ -176,7 +186,7 @@
     },
     {
       "type": "ebike-motor",
-      "description": "350 Watt Geared Hub"
+      "description": "350W (525W peak) Geared Hub Motor"
     },
     {
       "type": "fender",
@@ -211,16 +221,22 @@
       "description": "Twist Throttle Grip"
     },
     {
+      "type": "tire",
+      "type_detail": "Wheels",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "20\" x 2\" Inflatable (40-60 psi)",
+      "dimensions": {
+        "width": 50.8,
+        "diameter": 406
+      }
+    },
+    {
       "type": "unknown",
       "type_detail": "Warranty",
       "description": "3 Year Limited"
-    },
-    {
-      "type": "wheel",
-      "description": "20\" Inflatable (40-60 psi)",
-      "dimensions": {
-        "diameter": 406
-      }
     }
   ]
 }

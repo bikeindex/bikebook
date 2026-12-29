@@ -12,14 +12,16 @@
   "primary_activity": "atb-gravel",
   "handlebar_type": "drop_bar",
   "stock_photo": "https://bikebook.bikeindex.org/obed/2025/boundary-shimano-grx-825-di2-12-spd.png",
-  "description": "The Boundary is the quintessential adventure gravel bike—rugged, dependable, and ready to kick up some dust as you redefine what’s rideable. It has the right geometry, handling, features, and comfort to confidently conquer all kinds of mixed terrain.",
+  "description": "The Boundary is the quintessential adventure gravel bike—rugged, dependable, and ready to kick up some dust as you redefine what’s rideable. It has the right geometry, handling, features, and comfort to confidently conquer all kinds of mixed terrain.\nAccording to reports, there are 1.4 million miles of unpaved roads in the U.S. just waiting to be explored—and we haven’t even looked up the international mileage. So go ahead, take the road less traveled, or one that doesn’t even show up on the map. Are you ready to expand your boundaries?\nThis Bike Is For You If...\nYou're looking for a carbon-fiber gravel bike that is ready for epic adventures but won't break the bank. You'll be able to run 700c or 650b wheels and tires with plenty of clearance, install up to three water bottle cages, and mount racks in the front and rear.\nTake your riding to the next level and conquer multi-day bikepacking adventures. It can even race! In 2019, the Boundary made its fast debut by placing 3rd at the Unbound Gravel 100.",
   "first_year": 2025,
+  "final_year": 2025,
   "years": {
-    "2026": {
-      "url": "https://obedbikes.com/products/boundary",
-      "url_live": true
-    },
-    "2025": {}
+    "2025": {
+      "original_msrp": 409500,
+      "original_msrp_currency": "USD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-08/20250211105825/https://obedbikes.com/products/boundary-grx-825-di2",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "composite",
@@ -31,17 +33,17 @@
         "type": "rack"
       },
       {
+        "type": "bottle",
+        "location": "downtube",
+        "holes": 3
+      },
+      {
         "type": "top-tube-bag",
         "location": "top_tube"
       },
       {
         "type": "accessory",
         "location": "downtube"
-      },
-      {
-        "type": "bottle",
-        "location": "downtube",
-        "holes": 3
       }
     ],
     "bottom_bracket": {
@@ -61,39 +63,28 @@
       "position": [
         "front"
       ],
-      "tire_width": 50,
+      "tire_width": 45,
+      "tire_system": "tubeless",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 100,
       "axle_length": 120,
       "axle_thread_pitch": 1.5,
-      "tire_width_max": 50
+      "tire_width_max": 45
     },
     {
       "bsd": 622,
       "position": [
         "rear"
       ],
-      "tire_width": 50,
+      "tire_width": 45,
+      "tire_system": "tubeless",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 142,
       "axle_length": 172,
       "axle_thread_pitch": 1.5,
-      "tire_width_max": 50
-    },
-    {
-      "bsd": 584,
-      "position": [
-        "rear"
-      ],
-      "configured": false,
-      "axle": "thru_axle",
-      "axle_diameter": 12,
-      "axle_spacing": 142,
-      "axle_length": 172,
-      "axle_thread_pitch": 1.5,
-      "tire_width_max": 53
+      "tire_width_max": 45
     },
     {
       "bsd": 584,
@@ -101,10 +92,27 @@
         "front"
       ],
       "configured": false,
+      "tire_width": 48,
+      "tire_system": "tubeless",
       "axle": "thru_axle",
       "axle_diameter": 12,
       "axle_spacing": 100,
       "axle_length": 120,
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 53
+    },
+    {
+      "bsd": 584,
+      "position": [
+        "rear"
+      ],
+      "configured": false,
+      "tire_width": 48,
+      "tire_system": "tubeless",
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "axle_length": 172,
       "axle_thread_pitch": 1.5,
       "tire_width_max": 53
     }
@@ -147,6 +155,16 @@
       "rotor_diameter_max": 160
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 127
+    },
+    {
+      "load": "gross",
+      "weight": 136
+    }
+  ],
   "sizes": [
     {
       "name": "XS",
@@ -164,10 +182,12 @@
         "standover": 759,
         "bb_drop": 67,
         "fork_rake": 50,
-        "trail": 74.4,
         "fork_length_a2c": 395,
         "handlebar_width": 420,
-        "stem_length": 90
+        "stem_length": 90,
+        "crank_length": 170,
+        "rider_height_min": 1549,
+        "rider_height_max": 1676
       }
     },
     {
@@ -186,10 +206,12 @@
         "standover": 786,
         "bb_drop": 67,
         "fork_rake": 50,
-        "trail": 71.1,
         "fork_length_a2c": 395,
         "handlebar_width": 420,
-        "stem_length": 90
+        "stem_length": 90,
+        "crank_length": 170,
+        "rider_height_min": 1626,
+        "rider_height_max": 1753
       }
     },
     {
@@ -208,10 +230,13 @@
         "standover": 803,
         "bb_drop": 67,
         "fork_rake": 50,
-        "trail": 67.7,
         "fork_length_a2c": 395,
         "handlebar_width": 440,
-        "stem_length": 100
+        "stem_length": 100,
+        "crank_length": 172.5,
+        "total_weight": 8.7,
+        "rider_height_min": 1702,
+        "rider_height_max": 1803
       }
     },
     {
@@ -230,10 +255,12 @@
         "standover": 823,
         "bb_drop": 67,
         "fork_rake": 50,
-        "trail": 64.4,
         "fork_length_a2c": 395,
-        "handlebar_width": 440,
-        "stem_length": 110
+        "handlebar_width": 460,
+        "stem_length": 110,
+        "crank_length": 175,
+        "rider_height_min": 1778,
+        "rider_height_max": 1880
       }
     },
     {
@@ -252,10 +279,12 @@
         "standover": 843,
         "bb_drop": 67,
         "fork_rake": 50,
-        "trail": 64.4,
         "fork_length_a2c": 395,
         "handlebar_width": 460,
-        "stem_length": 110
+        "stem_length": 110,
+        "crank_length": 175,
+        "rider_height_min": 1854,
+        "rider_height_max": 1956
       }
     }
   ],
@@ -278,7 +307,8 @@
     },
     {
       "type": "bottom-bracket",
-      "description": "BB86 Press-Fit"
+      "manufacturer": "Praxis",
+      "description": "Praxis"
     },
     {
       "type": "brake",
@@ -317,8 +347,7 @@
     },
     {
       "type": "crankset",
-      "manufacturer": "Shimano",
-      "description": "Shimano GRX RX820 48/31"
+      "description": "GRX RX820 48/31"
     },
     {
       "type": "derailleur",
@@ -331,13 +360,7 @@
     },
     {
       "type": "fork",
-      "manufacturer": "Obed",
-      "description": "OBED Boundary Carbon Fork"
-    },
-    {
-      "type": "gripstape",
-      "type_detail": "Bartape",
-      "description": "Arundel Cork Bar Tape Black"
+      "description": "Boundary Carbon, Multiple Rack/Fender/Cargo Mounts"
     },
     {
       "type": "handlebar",
@@ -347,20 +370,23 @@
     {
       "type": "headset",
       "manufacturer": "Cane Creek",
-      "description": "Cane Creek"
+      "description": "Cane Creek 40 Series"
+    },
+    {
+      "type": "included-not-installed",
+      "type_detail": "Tubeless Sealant",
+      "manufacturer": "Stan's No Tubes",
+      "description": "Stan’s No Tubes"
     },
     {
       "type": "saddle",
-      "manufacturer": "Prologo",
-      "description": "Prologo Dimension R2 AGX"
+      "manufacturer": "WTB",
+      "description": "WTB Volt Medium Cromoly"
     },
     {
       "type": "seatpost",
       "manufacturer": "FSA",
-      "description": "FSA Gossamer Alloy 27.2",
-      "dimensions": {
-        "diameter": 27.2
-      }
+      "description": "FSA SL-K Carbon"
     },
     {
       "type": "shifter",
@@ -379,18 +405,9 @@
         "rear"
       ],
       "manufacturer": "Panaracer",
-      "description": "Panaracer X1 - 50c Black",
+      "description": "Panaracer X1 700x45c Brown or Panaracer Gravel King SK 650Bx1.9 Tubeless",
       "dimensions": {
-        "diameter": 622
-      }
-    },
-    {
-      "type": "wheel",
-      "type_detail": "Wheelset",
-      "manufacturer": "SUNringlé",
-      "description": "SUNringle Duroc 30 Comp 700c",
-      "dimensions": {
-        "diameter": 622
+        "width": 45
       }
     }
   ]

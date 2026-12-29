@@ -24,7 +24,7 @@
   },
   "frame": {
     "material": "steel",
-    "material_detail": "Steel - Columbus Spirit",
+    "material_detail": "Columbus Spirit Steel",
     "bottom_bracket": {
       "shell": "BSA"
     },
@@ -46,6 +46,9 @@
     "fixed"
   ],
   "gearing": {
+    "front": [
+      50
+    ],
     "rear": [
       13,
       18
@@ -64,22 +67,82 @@
   ],
   "sizes": [
     {
+      "name": "XS",
+      "geometry": {
+        "reach": 389,
+        "stack": 488,
+        "top_tube_ctc": 520,
+        "seat_tube_ctc": 480,
+        "seat_tube_ct": 510,
+        "head_angle": 72.7,
+        "seat_angle": 75,
+        "head_tube": 81,
+        "chainstay": 390,
+        "front_center": 561,
+        "fork_rake": 35,
+        "trail": 74,
+        "extra_measurements": {
+          "effective_size": 480
+        }
+      }
+    },
+    {
+      "name": "S",
+      "geometry": {
+        "reach": 396,
+        "stack": 501,
+        "top_tube_ctc": 530,
+        "seat_tube_ctc": 500,
+        "seat_tube_ct": 530,
+        "head_angle": 73.3,
+        "seat_angle": 75,
+        "head_tube": 100,
+        "chainstay": 390,
+        "front_center": 569,
+        "fork_rake": 35,
+        "trail": 70,
+        "extra_measurements": {
+          "effective_size": 500
+        }
+      }
+    },
+    {
       "name": "M",
       "geometry": {
         "reach": 396,
         "stack": 520,
         "top_tube_ctc": 540,
+        "seat_tube_ctc": 520,
+        "seat_tube_ct": 550,
         "head_angle": 73.7,
         "seat_angle": 74.5,
         "head_tube": 117,
         "chainstay": 390,
+        "front_center": 573,
         "fork_rake": 35,
         "trail": 67,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 573,
-          "effective_size": 520,
-          "size_c_c": 520,
-          "size_c_t": 550
+          "effective_size": 520
+        }
+      }
+    },
+    {
+      "name": "M-L",
+      "geometry": {
+        "reach": 401,
+        "stack": 539,
+        "top_tube_ctc": 550,
+        "seat_tube_ctc": 540,
+        "seat_tube_ct": 570,
+        "head_angle": 74,
+        "seat_angle": 74.5,
+        "head_tube": 136,
+        "chainstay": 390,
+        "front_center": 579,
+        "fork_rake": 35,
+        "trail": 65,
+        "extra_measurements": {
+          "effective_size": 540
         }
       }
     },
@@ -89,17 +152,55 @@
         "reach": 400,
         "stack": 556,
         "top_tube_ctc": 560,
+        "seat_tube_ctc": 560,
+        "seat_tube_ct": 590,
         "head_angle": 74.5,
         "seat_angle": 74,
         "head_tube": 153,
         "chainstay": 390,
+        "front_center": 580,
         "fork_rake": 35,
         "trail": 62,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 580,
-          "effective_size": 560,
-          "size_c_c": 560,
-          "size_c_t": 590
+          "effective_size": 560
+        }
+      }
+    },
+    {
+      "name": "XL",
+      "geometry": {
+        "reach": 405,
+        "stack": 575,
+        "top_tube_ctc": 570,
+        "seat_tube_ctc": 580,
+        "seat_tube_ct": 610,
+        "head_angle": 74.7,
+        "seat_angle": 74,
+        "head_tube": 172,
+        "chainstay": 390,
+        "front_center": 591,
+        "fork_rake": 35,
+        "trail": 61,
+        "extra_measurements": {
+          "effective_size": 580
+        }
+      }
+    },
+    {
+      "name": "XXL",
+      "geometry": {
+        "top_tube_ctc": 580,
+        "seat_tube_ctc": 600,
+        "seat_tube_ct": 630,
+        "head_angle": 74.7,
+        "seat_angle": 74,
+        "head_tube": 192,
+        "chainstay": 390,
+        "front_center": 603,
+        "fork_rake": 35,
+        "trail": 61,
+        "extra_measurements": {
+          "effective_size": 600
         }
       }
     }
@@ -127,7 +228,7 @@
     {
       "type": "crankset",
       "manufacturer": "Miche",
-      "description": "MICHE PISTARD 2.0 50 165/167.5/170/172.5/175"
+      "description": "MICHE PISTARD 2.0 50T 165/167.5/170/172.5/175"
     },
     {
       "type": "fork",

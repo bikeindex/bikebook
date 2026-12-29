@@ -12,29 +12,112 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9.jpg",
+  "description": "De Puch E-Rock dames is een moderne elektrische transportfiets met een robuust, sterk en degelijk uiterlijk en dat alles tegen een uiterst scherpe prijs. Deze stevige transportfiets is ideaal voor naar school, naar het werk of voor een boodschap. De op maat ontworpen voordrager is daarbij super handig voor een zware tas, zodat je altijd alles mee kunt nemen. Daarnaast kun je de fiets ook personaliseren met een mooie mand of stoere fietskrat. Door zijn Ananda stille voorwielmotor brengt deze fiets je razendsnel en geruisloos van A, naar B.",
   "first_year": 2022,
+  "final_year": 2025,
   "years": {
-    "2026": {
+    "2025": {
       "colorways": [
         {
-          "name": "Military Green Matt",
+          "name": "Coal Black Matt",
           "colors": [
-            "green"
+            "black"
           ],
           "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9.jpg"
         },
         {
-          "name": "Black Matt",
+          "name": "Pandarosa Green Matt",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9-pandarosa-green-matt.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-13/20250328093749/https://www.puch-bikes.com/bike/c-2-9/",
+      "url_live": false
+    },
+    "2024": {
+      "colorways": [
+        {
+          "name": "Coal Black Matt",
           "colors": [
             "black"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9-black-matt.jpg"
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9.jpg"
+        },
+        {
+          "name": "Pandarosa Green Matt",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9-pandarosa-green-matt.jpg"
         }
       ],
-      "url": "https://www.puch-bikes.com/bike/c-2-9/",
-      "url_live": true
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-22/20240530225220/https://www.puch-bikes.com/bike/c-2-9/",
+      "url_live": false
     },
-    "2022": {}
+    "2023": {
+      "colorways": [
+        {
+          "name": "Coal Black Matt",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9.jpg"
+        },
+        {
+          "name": "Pandarosa Green Matt",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9-pandarosa-green-matt.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-14/20230323114909/https://www.puch-bikes.com/bike/c-2-9/",
+      "url_live": false
+    },
+    "2022": {
+      "original_msrp": 159900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Coal Black Matt",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9-2022-coal-black-matt.jpg",
+          "variants": [
+            {
+              "gtin": "7434636555550",
+              "size": "55 cm"
+            },
+            {
+              "gtin": "7434650760718",
+              "size": "50 cm"
+            }
+          ]
+        },
+        {
+          "name": "Pandarosa Green Matt",
+          "colors": [
+            "green"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-9-2022-pandarosa-green-matt.jpg",
+          "variants": [
+            {
+              "gtin": "7434646687630",
+              "size": "55 cm"
+            },
+            {
+              "gtin": "7434630530584",
+              "size": "50 cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-21/20220521034438/https://puch-fietsen.nl/shop/elektrische-fietsen/puch-e-rock-n7/",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel"
@@ -50,7 +133,7 @@
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "roller-brake",
       "position": [
         "front",
         "rear"
@@ -61,21 +144,29 @@
     {
       "drive_wheel": "front",
       "manufacturer": "Ananda",
-      "model": "FM 400",
       "kind": "hub-drive",
       "battery": {
-        "capacity": 626
+        "capacity": 468
       },
-      "max_torque": 45,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 120,
+          "levels": 5,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
         }
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "50 cm"
+    },
+    {
+      "name": "55 cm"
     }
   ],
   "components": [
@@ -85,27 +176,38 @@
         "front",
         "rear"
       ],
-      "description": "2 x Shimano MT 200"
+      "description": "2 x Roller brake 3010"
     },
     {
       "type": "ebike-battery",
-      "description": "Veken 626 Wh"
+      "description": "Greenway 468 Wh"
     },
     {
       "type": "ebike-displayremote",
-      "manufacturer": "Ananda",
-      "description": "Ananda D16 TFT 5 bluetooth"
+      "description": "D13 LCD 5"
     },
     {
       "type": "ebike-motor",
       "manufacturer": "Ananda",
-      "description": "Ananda FM 400 (45Nm), Frontmotor"
+      "description": "Ananda, Frontmotor"
+    },
+    {
+      "type": "fork",
+      "description": "rigid fork"
     },
     {
       "type": "hub",
       "type_detail": "Gear system",
       "manufacturer": "Shimano",
       "description": "Shimano Nexus 7 speed"
+    },
+    {
+      "type": "seatpost",
+      "description": "rigid"
+    },
+    {
+      "type": "stem",
+      "description": "fixed"
     }
   ]
 }

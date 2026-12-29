@@ -81,6 +81,7 @@
   "motors": [
     {
       "manufacturer": "AIKEMA",
+      "sensor_speed": "spoke_magnet",
       "battery": {
         "capacity": 720,
         "voltage": 48,
@@ -114,10 +115,17 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 125
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
+        "total_weight": 26.8,
         "rider_height_min": 1575,
         "rider_height_max": 1829,
         "extra_measurements": {

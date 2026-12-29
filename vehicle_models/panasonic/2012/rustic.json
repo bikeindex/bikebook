@@ -6,7 +6,7 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -49,31 +49,109 @@
       "url_live": false
     }
   },
+  "frame": {
+    "material": "steel"
+  },
   "wheels": [
     {
       "bsd": 559,
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 38
     }
   ],
   "drivetrain": [
     "1-front",
     "3-internal-rear"
   ],
+  "brakes": [
+    {
+      "type": "linear-pull",
+      "position": [
+        "front"
+      ],
+      "caliper_mount": "Brake Bosses"
+    },
+    {
+      "type": "roller-brake",
+      "position": [
+        "rear"
+      ]
+    }
+  ],
+  "motors": [
+    {
+      "sensor_torque": "bottom_bracket_spindle",
+      "battery": {
+        "capacity": 202,
+        "voltage": 25.2,
+        "chemistry": "li-ion",
+        "weight": 2.1,
+        "charging_time": 270
+      },
+      "rated_power": 250,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 24,
+          "range_claimed": 31,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "26\"",
       "geometry": {
+        "wheelbase": 1110,
         "seat_height_min": 760,
         "seat_height_max": 920,
+        "dimensions": {
+          "length": 1780,
+          "width": 575
+        },
         "total_weight": 21,
-        "rider_height_min": 1430
+        "rider_height_min": 1430,
+        "extra_measurements": {
+          "handlebar_height_max": 945,
+          "handlebar_height_min": 930
+        }
       }
     }
   ],
   "components": [
+    {
+      "type": "brake",
+      "position": [
+        "front"
+      ],
+      "description": "V-brake"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "description": "roller brake"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "lithium-ion battery (NKY380B02), 25.2V-8Ah"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "stand-type (NKJ033B)"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "brushless DC motor, 250W, torque sensor (pedal-force proportional control)"
+    },
     {
       "type": "gripstape",
       "type_detail": "Grips",
@@ -82,7 +160,19 @@
     {
       "type": "hub",
       "type_detail": "Gears",
-      "description": "3-speed internal hub"
+      "description": "3-speed internal hub shift"
+    },
+    {
+      "type": "light",
+      "type_detail": "Headlight",
+      "position": [
+        "front"
+      ],
+      "description": "battery-powered headlight"
+    },
+    {
+      "type": "lock",
+      "description": "rear wheel ring lock"
     },
     {
       "type": "rim",
@@ -94,8 +184,9 @@
         "front",
         "rear"
       ],
-      "description": "26\"",
+      "description": "26 x 1.5 HE",
       "dimensions": {
+        "width": 38.1,
         "diameter": 559
       }
     },
