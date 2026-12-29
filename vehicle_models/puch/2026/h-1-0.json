@@ -36,8 +36,18 @@
     }
   },
   "frame": {
-    "material": "steel"
+    "material": "aluminum",
+    "folding": "half-fold"
   },
+  "wheels": [
+    {
+      "bsd": 406,
+      "position": [
+        "front",
+        "rear"
+      ]
+    }
+  ],
   "drivetrain": [
     "1-front",
     "7-rear"
@@ -71,11 +81,24 @@
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 70,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
         }
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "dimensions_folded": {
+          "length": 900,
+          "width": 670,
+          "height": 400
+        }
+      }
     }
   ],
   "components": [

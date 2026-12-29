@@ -2,7 +2,7 @@
   "schema_version": "2.3.0",
   "id": "m/civia/2013/twin-city-step-through-single-speed",
   "manufacturer": "Civia",
-  "model": "Twin City Step Through Single Speed",
+  "model": "Twin City Step-Through Single Speed",
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
@@ -11,14 +11,20 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/civia/2013/twin-city-step-through-single-speed.jpg",
-  "description": "Twin City Step-Through, 4130 CroMoly steel with hi-tensile steel top tubes. TIG-welded. Rear rack bosses.",
+  "description": "Beauty is all around you. Find it on a Civia.\n4130 chromoly down tube, chain stays and fork\nKickstand and chainguard included\n700c x 38mm maximum tire clearance; 35mm with fenders\nComplete bike weighs approximately 30 lbs.",
   "first_year": 2013,
-  "final_year": 2014,
+  "final_year": 2015,
   "years": {
+    "2015": {
+      "original_msrp": 54500,
+      "original_msrp_currency": "USD",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2015-18/20150426192431/http://civiacycles.com/bikes/twin_city_step_through_single_speed/",
+      "url_live": false
+    },
     "2014": {
       "original_msrp": 54500,
       "original_msrp_currency": "USD",
-      "url": "https://github.com/bikeindex/bikebook/blob/0898412f69d1c83f3aa448b68792d89c7dd9f77a/bike_data/civia/2014/twin_city_step_through_single_speed.json",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2014-23/20140724104008/http://civiacycles.com/bikes/twin_city_step_through_single_speed/",
       "url_live": false
     },
     "2013": {
@@ -38,6 +44,9 @@
         "position": [
           "rear"
         ]
+      },
+      {
+        "type": "fender"
       }
     ],
     "bottom_bracket": {
@@ -55,14 +64,16 @@
         "front"
       ],
       "tire_width": 35,
-      "axle_spacing": 100
+      "axle_spacing": 100,
+      "tire_width_max": 38
     },
     {
       "bsd": 622,
       "position": [
         "rear"
       ],
-      "tire_width": 35
+      "tire_width": 35,
+      "tire_width_max": 38
     }
   ],
   "drivetrain": [
@@ -81,6 +92,36 @@
       "position": [
         "rear"
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "Small",
+      "geometry": {
+        "top_tube_effective": 540,
+        "seat_tube_ct": 490,
+        "head_angle": 67.5,
+        "seat_angle": 70,
+        "head_tube": 170,
+        "chainstay": 470,
+        "wheelbase": 1061.8,
+        "bb_drop": 75,
+        "fork_length_a2c": 395
+      }
+    },
+    {
+      "name": "Medium",
+      "geometry": {
+        "top_tube_effective": 570,
+        "seat_tube_ct": 540,
+        "head_angle": 68,
+        "seat_angle": 70,
+        "head_tube": 170,
+        "chainstay": 470,
+        "wheelbase": 1086.5,
+        "bb_drop": 75,
+        "fork_length_a2c": 395
+      }
     }
   ],
   "components": [
@@ -136,6 +177,15 @@
       "description": "Civia 128mm, white",
       "dimensions": {
         "length": 128
+      }
+    },
+    {
+      "type": "handlebar",
+      "manufacturer": "Civia",
+      "description": "Civia 25.4mm diameter, 560mm width",
+      "dimensions": {
+        "width": 560,
+        "diameter": 25.4
       }
     },
     {
@@ -210,16 +260,6 @@
       "dimensions": {
         "width": 35,
         "diameter": 622
-      }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Civia 128mm, White",
-      "manufacturer": "Civia",
-      "description": "Civia 25.4mm diameter, 560mm width",
-      "dimensions": {
-        "width": 560,
-        "diameter": 25.4
       }
     }
   ]

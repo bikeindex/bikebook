@@ -12,6 +12,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-4-0.jpg",
+  "description": "De PUCH E-Symphony is een zeer comfortabele ebike met motor in het midden. Deze ebike is voorzien van een BOSCH middenmotor, namelijk de Active Line 3. Hij is standaard voorzien van een 400Wh accu, wat u tussen de 70 en 100 km aan bereik biedt. Er is een luxe LCD display voorzien van Bosch, namelijk de Intuvia, met 5 ondersteuningsstanden. De E-Symphony heeft 7 versnellingen en zowel voor als achter voorzien van Shimano MT200 hydraulische schijfremmen. Verder is de ebike zowel voor op de voorvork als op de zadelpen geveerd. Hij is te bestellen in een 49 cm en 53 cm framemaat, dit in de kleuren Matt Black en Stormey Grey Glossy.",
   "first_year": 2022,
   "years": {
     "2026": {
@@ -34,13 +35,143 @@
       "url": "https://www.puch-bikes.com/bike/c-4-0/",
       "url_live": true
     },
-    "2022": {}
+    "2025": {
+      "colorways": [
+        {
+          "name": "Black Matt",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-4-0-black-matt.jpg"
+        },
+        {
+          "name": "Stormey Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-4-0.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-08/20250210103434/https://www.puch-bikes.com/bike/c-4-0/",
+      "url_live": false
+    },
+    "2024": {
+      "colorways": [
+        {
+          "name": "Black Matt",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-4-0-black-matt.jpg"
+        },
+        {
+          "name": "Stormey Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-4-0.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-22/20240530230521/https://www.puch-bikes.com/bike/c-4-0/",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 244900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Black Matt",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "gtin": "7434634228289",
+              "size": "53 cm"
+            },
+            {
+              "gtin": "7434645493416",
+              "size": "49 cm"
+            }
+          ]
+        },
+        {
+          "name": "Stormey Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "variants": [
+            {
+              "gtin": "7434637412425",
+              "size": "53 cm"
+            },
+            {
+              "gtin": "7434635265238",
+              "size": "49 cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-14/20230330205153/https://puch-fietsen.nl/shop/elektrische-fietsen/puch-e-symphony-active-400-n7/",
+      "url_live": false
+    },
+    "2022": {
+      "original_msrp": 249900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Zinq Grey Glossy",
+          "colors": [
+            "silver"
+          ]
+        },
+        {
+          "name": "Black Matt",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-4-0-black-matt.jpg",
+          "variants": [
+            {
+              "gtin": "7434634228289",
+              "size": "53 cm"
+            },
+            {
+              "gtin": "7434645493416",
+              "size": "49 cm"
+            }
+          ]
+        },
+        {
+          "name": "Stormey Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-4-0.jpg",
+          "variants": [
+            {
+              "gtin": "7434637412425",
+              "size": "53 cm"
+            },
+            {
+              "gtin": "7434635265238",
+              "size": "49 cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-43/20211026042354/https://www.puch-fietsen.nl/puch-esymphony-active-400-n7/90/4067/",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "steel",
+    "material": "aluminum",
     "bottom_bracket": {
       "spindle": "BNI"
     }
+  },
+  "suspension": {
+    "front": {}
   },
   "drivetrain": [
     "1-front",
@@ -84,11 +215,27 @@
           "mode": "assist",
           "availability": "stock",
           "max_speed": 25,
+          "range_claimed": 120,
+          "levels": 5,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
         }
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "48 cm",
+      "geometry": {
+        "total_weight": 25
+      }
+    },
+    {
+      "name": "49 cm"
+    },
+    {
+      "name": "53 cm"
     }
   ],
   "components": [
@@ -115,10 +262,28 @@
       "description": "Bosch Active Line Gen 3, Centermotor"
     },
     {
+      "type": "fender",
+      "manufacturer": "SKS",
+      "description": "SKS plastic"
+    },
+    {
       "type": "hub",
       "type_detail": "Gear system",
       "manufacturer": "Shimano",
       "description": "Shimano Nexus 7 speed"
+    },
+    {
+      "type": "lock",
+      "manufacturer": "AXA",
+      "description": "Axa"
+    },
+    {
+      "type": "seatpost",
+      "description": "suspension"
+    },
+    {
+      "type": "stem",
+      "description": "adjustable"
     }
   ]
 }

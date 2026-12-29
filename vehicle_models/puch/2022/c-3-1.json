@@ -12,6 +12,7 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-3-1.jpg",
+  "description": "De Puch E-Dance Extern is een zeer geschikt instap model voor de middenmotoren. Deze e-bike is voorzien van een Ananda M80 (80Nm) Middenmotor. Hij wordt standaard geleverd met een 504Wh accu wat u tussen de 110 en 140 km aan bereik biedt. Door het luxe Ananda display kunt u alle benodigde informatie aflezen tijdens het fietsen.",
   "first_year": 2022,
   "years": {
     "2026": {
@@ -34,10 +35,90 @@
       "url": "https://www.puch-bikes.com/bike/c-3-1/",
       "url_live": true
     },
-    "2022": {}
+    "2025": {
+      "colorways": [
+        {
+          "name": "Silk Grey Matt",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-3-1.jpg"
+        },
+        {
+          "name": "Cool Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-3-1-cool-grey-glossy.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-18/20250430233624/https://www.puch-bikes.com/bike/c-3-1/",
+      "url_live": false
+    },
+    "2024": {
+      "colorways": [
+        {
+          "name": "Silk Grey Matt",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-3-1.jpg"
+        },
+        {
+          "name": "Cool Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-3-1-cool-grey-glossy.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240420231536/https://www.puch-bikes.com/bike/c-3-1/",
+      "url_live": false
+    },
+    "2023": {
+      "colorways": [
+        {
+          "name": "Cool Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-3-1-cool-grey-glossy.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-14/20230323112150/https://www.puch-bikes.com/bike/c-3-1/",
+      "url_live": false
+    },
+    "2022": {
+      "original_msrp": 214900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Cool Grey Glossy",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-3-1-cool-grey-glossy.jpg",
+          "variants": [
+            {
+              "gtin": "7434630517547",
+              "size": "53 cm"
+            },
+            {
+              "gtin": "7434642748755",
+              "size": "48 cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-40/20220930083100/https://puch-fietsen.nl/shop/elektrische-fietsen/puch-e-dance-extern/",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel"
+  },
+  "suspension": {
+    "front": {}
   },
   "drivetrain": [
     "1-front",
@@ -65,17 +146,31 @@
       "model": "M80",
       "kind": "mid-drive",
       "battery": {
-        "capacity": 630
+        "capacity": 630,
+        "capacity_options": [
+          504
+        ]
       },
+      "max_torque": 80,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 140,
+          "levels": 5,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
         }
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "48 cm"
+    },
+    {
+      "name": "53 cm"
     }
   ],
   "components": [
@@ -99,6 +194,20 @@
       "type": "ebike-motor",
       "manufacturer": "Ananda",
       "description": "Ananda M80, Centermotor"
+    },
+    {
+      "type": "seatpost",
+      "description": "suspension"
+    },
+    {
+      "type": "shifter",
+      "type_detail": "Gear system",
+      "manufacturer": "Shimano",
+      "description": "Shimano Shifter 8 speed"
+    },
+    {
+      "type": "stem",
+      "description": "adjustable"
     }
   ]
 }

@@ -12,9 +12,11 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2.jpg",
+  "description": "Heerlijk ontspannen rijden met de Puch E-Folk N7 elektrische stadsfiets. De krachtige en stille voorwielmotor in combinatie met de Shimano Nexus 7 versnellingen, fiets je moeiteloos door iedere weersomstandigheid. Doordat deze e-bike is uitgerust met een gesloten kettingkast, heeft deze fiets weinig onderhoud nodig.",
   "first_year": 2022,
+  "final_year": 2025,
   "years": {
-    "2026": {
+    "2025": {
       "colorways": [
         {
           "name": "White Glossy",
@@ -24,20 +26,95 @@
           "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2.jpg"
         },
         {
-          "name": "Black Glossy",
+          "name": "Black Matt",
           "colors": [
             "black"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2-black-glossy.jpg"
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2-black-matt.jpg"
         }
       ],
-      "url": "https://www.puch-bikes.com/bike/c-2-2-glossy/",
-      "url_live": true
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-05/20250126124758/https://www.puch-bikes.com/bike/c-2-2-glossy/",
+      "url_live": false
     },
-    "2022": {}
+    "2024": {
+      "colorways": [
+        {
+          "name": "White Glossy",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2.jpg"
+        },
+        {
+          "name": "Black Matt",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2-black-matt.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240420235253/https://www.puch-bikes.com/bike/c-2-2-glossy/",
+      "url_live": false
+    },
+    "2023": {
+      "colorways": [
+        {
+          "name": "Black Matt",
+          "colors": [
+            "black"
+          ]
+        },
+        {
+          "name": "White Glossy",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2.jpg"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-23/20230604181917/https://www.puch-bikes.com/bike/c-2-2-glossy/",
+      "url_live": false
+    },
+    "2022": {
+      "original_msrp": 139900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "name": "Black Matt",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2-2022-black-matt.jpg",
+          "variants": [
+            {
+              "gtin": "7434627152164",
+              "size": "50 cm"
+            }
+          ]
+        },
+        {
+          "name": "White Glossy",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/c-2-2-2022-white-glossy.jpg",
+          "variants": [
+            {
+              "gtin": "7434643269297",
+              "size": "50 cm"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-40/20220930100829/https://puch-fietsen.nl/shop/elektrische-fietsen/puch-e-folk-n7/",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel"
+  },
+  "suspension": {
+    "front": {}
   },
   "drivetrain": [
     "1-front",
@@ -62,21 +139,26 @@
     {
       "drive_wheel": "front",
       "manufacturer": "Ananda",
-      "model": "FM 400",
       "kind": "hub-drive",
       "battery": {
-        "capacity": 626
+        "capacity": 468
       },
-      "max_torque": 45,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 120,
+          "levels": 5,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
         }
       ]
+    }
+  ],
+  "sizes": [
+    {
+      "name": "50 cm"
     }
   ],
   "components": [
@@ -90,23 +172,30 @@
     },
     {
       "type": "ebike-battery",
-      "description": "Veken 626 Wh"
+      "description": "Greenway 468 Wh"
     },
     {
       "type": "ebike-displayremote",
-      "manufacturer": "Ananda",
-      "description": "Ananda D16 TFT 5 bluetooth"
+      "description": "D13 LCD 5"
     },
     {
       "type": "ebike-motor",
       "manufacturer": "Ananda",
-      "description": "Ananda FM 400 (45Nm), Frontmotor"
+      "description": "Ananda, Frontmotor"
     },
     {
       "type": "hub",
       "type_detail": "Gear system",
       "manufacturer": "Shimano",
       "description": "Shimano Nexus 7 speed"
+    },
+    {
+      "type": "seatpost",
+      "description": "suspension"
+    },
+    {
+      "type": "stem",
+      "description": "adjustable"
     }
   ]
 }

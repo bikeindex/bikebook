@@ -7,7 +7,8 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "pedal-assist"
+    "pedal-assist",
+    "throttle"
   ],
   "primary_activity": "mtb",
   "handlebar_type": "horizontal",
@@ -27,7 +28,8 @@
           "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/defiant-st.jpg",
           "variants": [
             {
-              "sku": "ST20WHITE"
+              "sku": "ST20WHITE",
+              "size": "One Size"
             }
           ]
         },
@@ -39,7 +41,8 @@
           "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/defiant-st-black.jpg",
           "variants": [
             {
-              "sku": "ST20BLACK"
+              "sku": "ST20BLACK",
+              "size": "One Size"
             }
           ]
         }
@@ -49,7 +52,7 @@
     }
   },
   "frame": {
-    "material": "steel",
+    "material": "aluminum",
     "top_tube": "step_through",
     "folding": "half-fold"
   },
@@ -75,6 +78,7 @@
   ],
   "groupset": {
     "manufacturer": "Shimano",
+    "series": "Altus",
     "electronic": false
   },
   "brakes": [
@@ -89,6 +93,9 @@
   "motors": [
     {
       "kind": "hub-drive",
+      "certifications": [
+        "UL 2849"
+      ],
       "battery": {
         "capacity": 634,
         "voltage": 48,
@@ -98,6 +105,7 @@
       },
       "rated_power": 750,
       "peak_power": 1130,
+      "max_torque": 70,
       "operating_modes": [
         {
           "mode": "assist",
@@ -106,7 +114,16 @@
           "range_claimed": 80,
           "levels": 5,
           "e_vehicle_classifications": [
-            "evc/us/class-1"
+            "evc/us/class-2"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 32,
+          "throttle_type": "Thumb",
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
           ]
         },
         {
@@ -120,6 +137,25 @@
       ]
     }
   ],
+  "sizes": [
+    {
+      "name": "One Size",
+      "geometry": {
+        "wheelbase": 1067,
+        "dimensions_folded": {
+          "length": 965,
+          "width": 559,
+          "height": 711
+        },
+        "total_weight": 31.8,
+        "rider_height_min": 1524,
+        "rider_height_max": 1956,
+        "extra_measurements": {
+          "step_over_height": 356
+        }
+      }
+    }
+  ],
   "components": [
     {
       "type": "brake",
@@ -128,6 +164,11 @@
         "rear"
       ],
       "description": "Front and Rear Mechanical Disc"
+    },
+    {
+      "type": "derailleur",
+      "manufacturer": "Shimano",
+      "description": "Shimano Altus w/ Paddle Shifter"
     },
     {
       "type": "ebike-battery",
@@ -157,6 +198,15 @@
       }
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Leather"
+    },
+    {
+      "type": "light",
+      "description": "Integrated Head & Tail Lights"
+    },
+    {
       "type": "rack",
       "position": [
         "rear"
@@ -168,6 +218,10 @@
       "type_detail": "Drivetrain",
       "manufacturer": "Shimano",
       "description": "Shimano 7-Speed w/ Thumb Shifter"
+    },
+    {
+      "type": "throttle",
+      "description": "Thumb"
     },
     {
       "type": "tire",

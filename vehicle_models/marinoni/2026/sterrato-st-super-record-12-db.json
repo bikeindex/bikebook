@@ -24,6 +24,7 @@
   },
   "frame": {
     "material": "steel",
+    "material_detail": "Columbus Spirit & Columbus Zona Rear Steel",
     "mounts": [
       {
         "type": "fender",
@@ -43,10 +44,23 @@
     {
       "bsd": 622,
       "position": [
-        "front",
+        "front"
+      ],
+      "tire_width": 38,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_thread_pitch": 1.5
+    },
+    {
+      "bsd": 622,
+      "position": [
         "rear"
       ],
-      "tire_width": 38
+      "tire_width": 38,
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142
     }
   ],
   "drivetrain": [
@@ -84,23 +98,65 @@
   ],
   "sizes": [
     {
+      "name": "XS",
+      "geometry": {
+        "reach": 374,
+        "stack": 518,
+        "top_tube_ctc": 515,
+        "seat_tube_ctc": 380,
+        "seat_tube_ct": 420,
+        "head_angle": 70.5,
+        "seat_angle": 75,
+        "head_tube": 89,
+        "chainstay": 430,
+        "front_center": 590,
+        "fork_rake": 52,
+        "trail": 67,
+        "extra_measurements": {
+          "effective_size": 480,
+          "head_tube_extension": 0
+        }
+      }
+    },
+    {
       "name": "S",
       "geometry": {
         "reach": 379,
         "stack": 519,
         "top_tube_ctc": 525,
+        "seat_tube_ctc": 430,
+        "seat_tube_ct": 470,
         "head_angle": 70.8,
         "seat_angle": 74.5,
         "head_tube": 89,
         "chainstay": 430,
+        "front_center": 592,
         "fork_rake": 52,
         "trail": 65,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 592,
           "effective_size": 495,
-          "head_tube_extension": 0,
-          "size_c_c": 430,
-          "size_c_t": 470
+          "head_tube_extension": 0
+        }
+      }
+    },
+    {
+      "name": "S-M",
+      "geometry": {
+        "reach": 386,
+        "stack": 529,
+        "top_tube_ctc": 535,
+        "seat_tube_ctc": 460,
+        "seat_tube_ct": 500,
+        "head_angle": 71.1,
+        "seat_angle": 74.5,
+        "head_tube": 89,
+        "chainstay": 430,
+        "front_center": 600,
+        "fork_rake": 52,
+        "trail": 63,
+        "extra_measurements": {
+          "effective_size": 515,
+          "head_tube_extension": 10
         }
       }
     },
@@ -110,18 +166,60 @@
         "reach": 389,
         "stack": 557,
         "top_tube_ctc": 550,
+        "seat_tube_ctc": 490,
+        "seat_tube_ct": 530,
         "head_angle": 71.6,
         "seat_angle": 74,
         "head_tube": 116,
         "chainstay": 430,
+        "front_center": 607,
         "fork_rake": 52,
         "trail": 60,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 607,
           "effective_size": 545,
-          "head_tube_extension": 10,
-          "size_c_c": 490,
-          "size_c_t": 530
+          "head_tube_extension": 10
+        }
+      }
+    },
+    {
+      "name": "L",
+      "geometry": {
+        "reach": 396,
+        "stack": 586,
+        "top_tube_ctc": 565,
+        "seat_tube_ctc": 520,
+        "seat_tube_ct": 560,
+        "head_angle": 71.9,
+        "seat_angle": 74,
+        "head_tube": 145,
+        "chainstay": 430,
+        "front_center": 621,
+        "fork_rake": 52,
+        "trail": 58,
+        "extra_measurements": {
+          "effective_size": 575,
+          "head_tube_extension": 10
+        }
+      }
+    },
+    {
+      "name": "XL",
+      "geometry": {
+        "reach": 398,
+        "stack": 614,
+        "top_tube_ctc": 580,
+        "seat_tube_ctc": 550,
+        "seat_tube_ct": 590,
+        "head_angle": 72.7,
+        "seat_angle": 73.5,
+        "head_tube": 169,
+        "chainstay": 430,
+        "front_center": 618,
+        "fork_rake": 47,
+        "trail": 58,
+        "extra_measurements": {
+          "effective_size": 605,
+          "head_tube_extension": 10
         }
       }
     }
@@ -129,10 +227,9 @@
   "components": [
     {
       "type": "axle-nuts",
-      "description": "Thru Axle 12 x 100/142 mm",
+      "description": "Front 12x100 mm thru axle, rear 12x142 mm thru axle",
       "dimensions": {
-        "axle_diameter": 12,
-        "axle_spacing": 100
+        "axle_diameter": 12
       }
     },
     {
@@ -146,7 +243,7 @@
         "rear"
       ],
       "manufacturer": "Campagnolo",
-      "description": "Campagnolo SUPER RECORD (FLAT MOUNT) - Disc - Flat Mount - 160 mm front & rear"
+      "description": "Campagnolo SUPER RECORD - Disc - Flat Mount - 160 mm front & rear"
     },
     {
       "type": "cogcassettefreewheel",
@@ -154,7 +251,7 @@
         "rear"
       ],
       "manufacturer": "Campagnolo",
-      "description": "Campagnolo SUPER RECORD 12"
+      "description": "Campagnolo SUPER RECORD 12s."
     },
     {
       "type": "crankset",
@@ -193,7 +290,7 @@
     {
       "type": "shift-and-brake-lever",
       "manufacturer": "Campagnolo",
-      "description": "Campagnolo SUPER RECORD DB"
+      "description": "Campagnolo SUPER RECORD"
     },
     {
       "type": "stem",
@@ -215,7 +312,7 @@
     {
       "type": "unknown",
       "type_detail": "EPS/Di2 compatibility",
-      "description": "Compatible (option), internal battery & cables"
+      "description": "Compatible, internal battery & cables (optional)"
     },
     {
       "type": "unknown",

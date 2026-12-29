@@ -24,7 +24,7 @@
           "colors": [
             "blue"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/riptide-blue.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/jupiter-bike/2026/riptide.jpg",
           "variants": [
             {
               "sku": "CSR16-BL",
@@ -55,8 +55,13 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 64
     }
+  ],
+  "drivetrain": [
+    "1-front",
+    "1-rear"
   ],
   "brakes": [
     {
@@ -69,16 +74,20 @@
   ],
   "motors": [
     {
+      "kind": "hub-drive",
       "certifications": [
         "UL 2849"
       ],
       "battery": {
         "capacity": 281,
         "voltage": 36,
-        "chemistry": "li-ion"
+        "chemistry": "li-ion",
+        "cells": "EVE",
+        "removable": true
       },
       "rated_power": 350,
       "peak_power": 525,
+      "max_torque": 40,
       "operating_modes": [
         {
           "mode": "assist",
@@ -92,6 +101,7 @@
         {
           "mode": "throttle",
           "availability": "stock",
+          "max_speed": 32,
           "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/us/class-2"
@@ -108,7 +118,21 @@
   ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "wheelbase": 978,
+        "dimensions_folded": {
+          "length": 787,
+          "width": 457,
+          "height": 686
+        },
+        "total_weight": 22.7,
+        "rider_height_min": 1473,
+        "rider_height_max": 1829,
+        "extra_measurements": {
+          "step_over_height": 521
+        }
+      }
     }
   ],
   "components": [
@@ -125,12 +149,37 @@
       "description": "36V 7.8Ah lithium-ion"
     },
     {
+      "type": "ebike-displayremote",
+      "description": "LED Handlebar Display"
+    },
+    {
       "type": "ebike-motor",
       "description": "350W brushless, 525W peak"
     },
     {
       "type": "fender",
-      "type_detail": "Rear Rack & Fenders",
+      "description": "Fenders"
+    },
+    {
+      "type": "handlebar",
+      "description": "22\" swoop"
+    },
+    {
+      "type": "light",
+      "position": [
+        "front"
+      ],
+      "description": "Integrated Front Light"
+    },
+    {
+      "type": "light",
+      "position": [
+        "rear"
+      ],
+      "description": "Brake‑Activated Rear Light"
+    },
+    {
+      "type": "rack",
       "position": [
         "rear"
       ],
@@ -144,6 +193,10 @@
       "description": "Absorbs road vibration and bumps for a noticeably smoother ride—especially on rough pavement, gravel, or boardwalks."
     },
     {
+      "type": "saddle",
+      "description": "Comfortable Saddle"
+    },
+    {
       "type": "throttle",
       "type_detail": "Twist Throttle",
       "description": "Instant electric assist at your fingertips—no pedaling required. Twist and go for effortless acceleration whenever you need it."
@@ -154,8 +207,9 @@
         "front",
         "rear"
       ],
-      "description": "16\" pneumatic",
+      "description": "16\" x 2.5\" pneumatic",
       "dimensions": {
+        "width": 63.5,
         "diameter": 305
       }
     },

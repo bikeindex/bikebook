@@ -24,6 +24,7 @@
   },
   "frame": {
     "material": "composite",
+    "material_detail": "Monocoque Carbon",
     "cable_routing": "internal",
     "bottom_bracket": {
       "shell": "T47",
@@ -34,9 +35,22 @@
     {
       "bsd": 622,
       "position": [
-        "front",
+        "front"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 100,
+      "axle_thread_pitch": 1.5,
+      "tire_width_max": 32
+    },
+    {
+      "bsd": 622,
+      "position": [
         "rear"
       ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
       "tire_width_max": 32
     }
   ],
@@ -87,16 +101,16 @@
         "reach": 380,
         "stack": 505,
         "top_tube_ctc": 520,
+        "seat_tube_ctc": 440,
+        "seat_tube_ct": 450,
         "head_angle": 70.5,
         "seat_angle": 74.5,
         "head_tube": 103,
         "chainstay": 410,
+        "front_center": 586,
         "fork_rake": 45,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 586,
-          "effective_size": 480,
-          "size_c_c": 440,
-          "size_c_t": 450
+          "effective_size": 480
         }
       }
     },
@@ -106,16 +120,16 @@
         "reach": 388,
         "stack": 511,
         "top_tube_ctc": 530,
+        "seat_tube_ctc": 476,
+        "seat_tube_ct": 486,
         "head_angle": 71,
         "seat_angle": 74.5,
         "head_tube": 108,
         "chainstay": 410,
+        "front_center": 592,
         "fork_rake": 45,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 592,
-          "effective_size": 490,
-          "size_c_c": 476,
-          "size_c_t": 486
+          "effective_size": 490
         }
       }
     },
@@ -125,16 +139,16 @@
         "reach": 389,
         "stack": 527,
         "top_tube_ctc": 540,
+        "seat_tube_ctc": 490,
+        "seat_tube_ct": 500,
         "head_angle": 72,
         "seat_angle": 74,
         "head_tube": 121,
         "chainstay": 410,
+        "front_center": 589,
         "fork_rake": 45,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 589,
-          "effective_size": 525,
-          "size_c_c": 490,
-          "size_c_t": 500
+          "effective_size": 525
         }
       }
     },
@@ -144,16 +158,16 @@
         "reach": 389,
         "stack": 548,
         "top_tube_ctc": 550,
+        "seat_tube_ctc": 509,
+        "seat_tube_ct": 519,
         "head_angle": 72.5,
         "seat_angle": 73.6,
         "head_tube": 141,
         "chainstay": 410,
+        "front_center": 591,
         "fork_rake": 45,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 591,
-          "effective_size": 545,
-          "size_c_c": 509,
-          "size_c_t": 519
+          "effective_size": 545
         }
       }
     },
@@ -163,16 +177,16 @@
         "reach": 395,
         "stack": 568,
         "top_tube_ctc": 565,
+        "seat_tube_ctc": 529,
+        "seat_tube_ct": 539,
         "head_angle": 73,
         "seat_angle": 73.3,
         "head_tube": 160,
         "chainstay": 410,
+        "front_center": 598,
         "fork_rake": 45,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 598,
-          "effective_size": 565,
-          "size_c_c": 529,
-          "size_c_t": 539
+          "effective_size": 565
         }
       }
     },
@@ -182,16 +196,16 @@
         "reach": 400,
         "stack": 589,
         "top_tube_ctc": 580,
+        "seat_tube_ctc": 546,
+        "seat_tube_ct": 556,
         "head_angle": 73.3,
         "seat_angle": 73,
         "head_tube": 181,
         "chainstay": 410,
+        "front_center": 607,
         "fork_rake": 45,
         "extra_measurements": {
-          "b_b_center_to_front_hub_axle": 607,
-          "effective_size": 595,
-          "size_c_c": 546,
-          "size_c_t": 556
+          "effective_size": 595
         }
       }
     }
@@ -199,10 +213,9 @@
   "components": [
     {
       "type": "axle-nuts",
-      "description": "Thru Axle 12 x 100/142 mm",
+      "description": "Front 12x100 mm thru axle, rear 12x142 mm thru axle",
       "dimensions": {
-        "axle_diameter": 12,
-        "axle_spacing": 100
+        "axle_diameter": 12
       }
     },
     {
@@ -216,7 +229,7 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano ULTEGRA R8170 (FLAT MOUNT) - Disc - Flat Mount - 160 mm front / 140 mm rear*"
+      "description": "Shimano ULTEGRA R8170 - Disc - Flat Mount - 160 mm front / 140 mm rear"
     },
     {
       "type": "cogcassettefreewheel",
@@ -224,7 +237,7 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "Shimano ULTEGRA R8100 12"
+      "description": "Shimano ULTEGRA R8100 12s."
     },
     {
       "type": "crankset",

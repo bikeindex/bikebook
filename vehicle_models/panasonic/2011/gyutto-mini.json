@@ -19,11 +19,47 @@
       "original_msrp_currency": "JPY",
       "colorways": [
         {
+          "name": "Pure Black",
+          "colors": [
+            "black"
+          ],
           "variants": [
             {
               "sku": "BE-ENMM033",
               "size": "20\""
             }
+          ]
+        },
+        {
+          "name": "Active White",
+          "colors": [
+            "white"
+          ]
+        },
+        {
+          "name": "Fresh Green",
+          "colors": [
+            "green"
+          ]
+        },
+        {
+          "name": "Cream Green",
+          "colors": [
+            "white",
+            "green"
+          ]
+        },
+        {
+          "name": "Happy Pink",
+          "colors": [
+            "pink"
+          ]
+        },
+        {
+          "name": "Greyish Purple",
+          "colors": [
+            "silver",
+            "purple"
           ]
         }
       ],
@@ -40,19 +76,44 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 44
     }
   ],
   "drivetrain": [
     "1-front",
     "3-internal-rear"
   ],
+  "brakes": [
+    {
+      "type": "caliper",
+      "position": [
+        "front"
+      ]
+    },
+    {
+      "type": "roller-brake",
+      "position": [
+        "rear"
+      ]
+    }
+  ],
   "motors": [
     {
+      "sensor_torque": "bottom_bracket_spindle",
+      "battery": {
+        "capacity": 202,
+        "voltage": 25.2,
+        "chemistry": "li-ion",
+        "weight": 2.1,
+        "charging_time": 270
+      },
+      "rated_power": 250,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 24,
           "range_claimed": 24,
           "e_vehicle_classifications": [
             "evc/jp/electrically-assisted-bicycle"
@@ -65,15 +126,64 @@
     {
       "name": "20\"",
       "geometry": {
-        "total_weight": 32.3
+        "wheelbase": 1242,
+        "seat_height_min": 740,
+        "seat_height_max": 890,
+        "dimensions": {
+          "length": 1803,
+          "width": 565
+        },
+        "total_weight": 32.3,
+        "rider_height_min": 1420,
+        "extra_measurements": {
+          "handlebar_height": 1034
+        }
       }
     }
   ],
   "components": [
     {
+      "type": "brake",
+      "position": [
+        "front"
+      ],
+      "description": "side-pull caliper brake"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "description": "roller brake"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "lithium-ion battery (NKY325B02), 25.2V-8Ah"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "stand-type (NKJ033)"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "brushless DC motor, 250W, torque sensor (pedal-force proportional control)"
+    },
+    {
       "type": "hub",
       "type_detail": "Gears",
-      "description": "3-speed internal hub"
+      "description": "3-speed internal hub shift"
+    },
+    {
+      "type": "light",
+      "type_detail": "Headlight",
+      "position": [
+        "front"
+      ],
+      "description": "battery-powered headlight"
+    },
+    {
+      "type": "lock",
+      "description": "rear wheel ring lock"
     },
     {
       "type": "tire",
@@ -81,8 +191,9 @@
         "front",
         "rear"
       ],
-      "description": "20\"",
+      "description": "front: 20 x 1 3/4 WO rear: 20 x 1 3/4 WO",
       "dimensions": {
+        "width": 44.45,
         "diameter": 406
       }
     }

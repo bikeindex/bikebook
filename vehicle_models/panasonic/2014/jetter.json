@@ -6,7 +6,7 @@
   "model_configuration": "complete",
   "type": "bike",
   "propulsion": [
-    "foot-pedal"
+    "pedal-assist"
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
@@ -19,6 +19,7 @@
       "original_msrp_currency": "JPY",
       "colorways": [
         {
+          "name": "Matte Night",
           "variants": [
             {
               "sku": "BE-ENHC644",
@@ -29,6 +30,12 @@
               "size": "490mm"
             }
           ]
+        },
+        {
+          "name": "Navy Blue",
+          "colors": [
+            "blue"
+          ]
         }
       ],
       "url": "https://web.archive.org/web/20140219220252/http://cycle.panasonic.jp/products/electric/ENHC6/index.html",
@@ -36,6 +43,7 @@
     }
   },
   "frame": {
+    "material": "steel",
     "material_detail": "HSC aluminum alloy"
   },
   "wheels": [
@@ -52,15 +60,68 @@
     "1-front",
     "10-rear"
   ],
+  "gearing": {
+    "rear": [
+      13,
+      25
+    ]
+  },
+  "groupset": {
+    "manufacturer": "Shimano",
+    "series": "Tiagra",
+    "electronic": false
+  },
+  "brakes": [
+    {
+      "type": "linear-pull",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "caliper_mount": "Brake Bosses"
+    }
+  ],
+  "motors": [
+    {
+      "sensor_torque": "bottom_bracket_spindle",
+      "battery": {
+        "capacity": 333,
+        "voltage": 25.2,
+        "chemistry": "li-ion",
+        "weight": 2.8,
+        "charging_time": 270
+      },
+      "rated_power": 250,
+      "operating_modes": [
+        {
+          "mode": "assist",
+          "availability": "stock",
+          "max_speed": 24,
+          "range_claimed": 54,
+          "e_vehicle_classifications": [
+            "evc/jp/electrically-assisted-bicycle"
+          ]
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "440mm",
       "geometry": {
         "seat_height_min": 785,
         "seat_height_max": 945,
+        "dimensions": {
+          "length": 1825,
+          "width": 580
+        },
         "total_weight": 20.5,
         "rider_height_min": 1460,
-        "rider_height_max": 1830
+        "rider_height_max": 1830,
+        "extra_measurements": {
+          "handlebar_height_max": 980,
+          "handlebar_height_min": 955
+        }
       }
     },
     {
@@ -68,17 +129,84 @@
       "geometry": {
         "seat_height_min": 830,
         "seat_height_max": 990,
+        "dimensions": {
+          "length": 1835,
+          "width": 580
+        },
         "total_weight": 21,
         "rider_height_min": 1560,
-        "rider_height_max": 1920
+        "rider_height_max": 1920,
+        "extra_measurements": {
+          "handlebar_height_max": 1000,
+          "handlebar_height_min": 975
+        }
       }
     }
   ],
   "components": [
     {
+      "type": "brake",
+      "position": [
+        "front"
+      ],
+      "description": "V-brake (with power modulator)"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "rear"
+      ],
+      "description": "V-brake"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "type_detail": "Freewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano ULTEGRA 13-25T 10-speed"
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "Shimano TIAGRA"
+    },
+    {
+      "type": "ebike-battery",
+      "description": "lithium-ion battery, 25.2V-13.2Ah (42cells), NKY452B02"
+    },
+    {
+      "type": "ebike-charger",
+      "description": "NKJ061(fast charger)"
+    },
+    {
+      "type": "ebike-motor",
+      "description": "brushless DC motor, 250W, torque sensor (pedal-force proportional control)"
+    },
+    {
       "type": "gripstape",
       "type_detail": "Grips",
       "description": "cushion grips"
+    },
+    {
+      "type": "handlebar",
+      "description": "flat bar"
+    },
+    {
+      "type": "kickstand",
+      "description": "single-leg kickstand"
+    },
+    {
+      "type": "light",
+      "type_detail": "Headlight",
+      "position": [
+        "front"
+      ],
+      "description": "battery-powered headlight"
     },
     {
       "type": "light",
@@ -86,7 +214,7 @@
     },
     {
       "type": "lock",
-      "description": "dimple key, cable lock"
+      "description": "cable lock"
     },
     {
       "type": "rim",
@@ -102,11 +230,16 @@
         "front",
         "rear"
       ],
-      "description": "700C x 32C",
+      "description": "tire marked:32-622(28 x 1 5/8 x 1 1/4) nominal:700 x 32C",
       "dimensions": {
         "width": 32,
         "diameter": 622
       }
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Reflectors",
+      "description": "seat stay, under the battery light / front and rear wheels / pedals"
     },
     {
       "type": "unknown",

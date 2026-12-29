@@ -12,9 +12,13 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/puch/2022/h-1-1.jpg",
+  "description": "De Puch E-Easy is een elektrische vouwfiets die u mee kan nemen in alle mogelijke situaties. Door de 20 Inch wielen is de E-Easy ingeklapt een klein pakketje. De fiets is makkelijk op te vouwen waardoor het ingeklapt een afmeting heeft van 85x40 cm breed en 65 cm hoog. Deze vouwfiets is ideaal voor ritten door de stad maar ook makkelijk mee te nemen achterin de kofferbak van je auto voor bijvoorbeeld naar het strand of op vakantie.",
   "first_year": 2022,
+  "final_year": 2022,
   "years": {
-    "2026": {
+    "2022": {
+      "original_msrp": 149900,
+      "original_msrp_currency": "EUR",
       "colorways": [
         {
           "name": "Dark Blue Glossy",
@@ -35,13 +39,23 @@
           "colors": [
             "silver"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/h-1-1-basalt-grey-glossy.jpg"
+          "stock_photo": "https://bikebook.bikeindex.org/puch/2022/h-1-1-basalt-grey-glossy.jpg",
+          "variants": [
+            {
+              "gtin": "7434646791702"
+            }
+          ]
+        },
+        {
+          "name": "Dark Blue Metallic",
+          "colors": [
+            "blue"
+          ]
         }
       ],
-      "url": "https://www.puch-bikes.com/bike/h-1-2/",
-      "url_live": true
-    },
-    "2022": {}
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-21/20220521020026/https://puch-fietsen.nl/shop/elektrische-fietsen/puch-e-easy/",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel"
@@ -68,17 +82,22 @@
   ],
   "motors": [
     {
-      "drive_wheel": "rear",
+      "drive_wheel": "front",
       "manufacturer": "Ananda",
       "model": "RM M129",
       "kind": "hub-drive",
       "battery": {
-        "capacity": 360
+        "capacity": 360,
+        "capacity_options": [
+          418
+        ]
       },
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
+          "range_claimed": 70,
+          "levels": 5,
           "e_vehicle_classifications": [
             "evc/eu/epac"
           ]
@@ -106,7 +125,19 @@
     {
       "type": "ebike-motor",
       "manufacturer": "Ananda",
-      "description": "Ananda RM M129, Rearmotor"
+      "description": "Ananda RM M129, Frontmotor"
+    },
+    {
+      "type": "fork",
+      "description": "rigid fork"
+    },
+    {
+      "type": "seatpost",
+      "description": "rigid"
+    },
+    {
+      "type": "stem",
+      "description": "adjustable"
     }
   ]
 }
