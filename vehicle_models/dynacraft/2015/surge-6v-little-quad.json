@@ -10,13 +10,84 @@
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
+  "stock_photo": "https://bikebook.bikeindex.org/dynacraft/2015/surge-6v-little-quad.jpg",
   "target_riders": [
-    "kid"
+    "kid",
+    "woman"
   ],
   "description": "Battery powered 6-volt Surge Quad with contoured seat and push button accelerator",
   "first_year": 2015,
-  "final_year": 2015,
+  "final_year": 2019,
   "years": {
+    "2019": {
+      "original_msrp": 5999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Green",
+          "colors": [
+            "green"
+          ],
+          "variants": [
+            {
+              "sku": "8801-44",
+              "gtin": "087876801443",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-13/20190327004638/https://www.dynacraftwheels.com/surge-6v-quad-green-087876801443",
+      "url_live": false
+    },
+    "2018": {
+      "original_msrp": 6999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Pink",
+          "colors": [
+            "pink"
+          ],
+          "variants": [
+            {
+              "sku": "8801-46",
+              "gtin": "087876801467",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2018-13/20180322000901/https://www.dynacraftwheels.com/surge-6v-quad-pink-087876801467",
+      "url_live": false
+    },
+    "2017": {
+      "original_msrp": 6999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Green",
+          "colors": [
+            "green"
+          ],
+          "variants": [
+            {
+              "sku": "8801-46",
+              "gtin": "087876801467",
+              "size": "One Size"
+            },
+            {
+              "sku": "8801-44",
+              "gtin": "087876801443",
+              "size": "One Size",
+              "original_msrp": 5999
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-13/20170331003358/http://www.dynacraftwheels.com/6v-surge-little-girls-quad",
+      "url_live": false
+    },
     "2015": {
       "colorways": [
         {
@@ -25,6 +96,7 @@
             "green",
             "black"
           ],
+          "stock_photo": "https://bikebook.bikeindex.org/dynacraft/2015/surge-6v-little-quad.jpg",
           "variants": [
             {
               "sku": "8801-44",
@@ -50,10 +122,37 @@
       "url_live": false
     }
   },
+  "frame": {
+    "material": "steel"
+  },
+  "motors": [
+    {
+      "battery": {
+        "voltage": 6,
+        "charging_time": 480
+      },
+      "operating_modes": [
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 4,
+          "e_vehicle_classifications": [
+            "evc/us/ca/off-highway-motor-vehicle"
+          ]
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
+        "dimensions": {
+          "length": 711,
+          "width": 381,
+          "height": 406
+        },
+        "total_weight": 4.5,
         "rider_age_min": 1,
         "rider_age_max": 3
       }
@@ -61,9 +160,18 @@
   ],
   "components": [
     {
+      "type": "ebike-battery",
+      "description": "6V"
+    },
+    {
       "type": "unknown",
-      "type_detail": "Speeds",
-      "description": "2 MPH"
+      "type_detail": "Run Time",
+      "description": "45 minutes"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Speed Settings",
+      "description": "1 Speed"
     }
   ]
 }

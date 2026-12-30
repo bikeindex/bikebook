@@ -25,7 +25,7 @@
           "colors": [
             "orange"
           ],
-          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/volcano-orange.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/volcano.jpg",
           "variants": [
             {
               "sku": "VOLCANO-ORANGE",
@@ -50,10 +50,120 @@
       "url": "https://www.totemusa.com/products/totem-volcano-electric-mountain-bike",
       "url_live": true
     },
-    "2023": {}
+    "2025": {
+      "original_msrp": 69900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/volcano.jpg",
+          "variants": [
+            {
+              "sku": "VOLCANO-ORANGE",
+              "gtin": "0614161272192",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "variants": [
+            {
+              "sku": "VOLCANO-BLUE",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-05/20250122201231/https://www.totemusa.com/products/totem-volcano-electric-mountain-bike",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 94900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/volcano.jpg",
+          "variants": [
+            {
+              "sku": "VOLCANO-ORANGE",
+              "gtin": "0614161272192",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/volcano-blue.jpg",
+          "variants": [
+            {
+              "sku": "VOLCANO-BLUE",
+              "gtin": "0614161272208",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-10/20240228181008/https://www.totemusa.com/products/totem-volcano-electric-mountain-bike",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 139900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/volcano-2023-orange.jpg",
+          "variants": [
+            {
+              "sku": "VOLCANO-ORANGE",
+              "gtin": "0614161272192",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/volcano-2023-blue.jpg",
+          "variants": [
+            {
+              "sku": "VOLCANO-BLUE",
+              "gtin": "0614161272208",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-23/20230604194236/https://www.totemusa.com/products/totem-volcano-electric-mountain-bike",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "material_detail": "6061 Aluminum",
+    "bottom_bracket": {
+      "spindle": "square taper"
+    },
+    "seatpost_diameter": 30.4
   },
   "suspension": {
     "front": {
@@ -66,19 +176,32 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 53
     }
   ],
   "drivetrain": [
     "3-front",
     "7-rear"
   ],
+  "gearing": {
+    "front": [
+      24,
+      34,
+      42
+    ],
+    "rear": [
+      14,
+      28
+    ]
+  },
   "groupset": {
+    "manufacturer": "Shimano",
     "electronic": false
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "disc-mechanical",
       "position": [
         "front",
         "rear"
@@ -89,10 +212,16 @@
     {
       "drive_wheel": "rear",
       "kind": "hub-drive",
+      "sensor_cadence": true,
+      "sensor_speed": "spoke_magnet",
       "battery": {
         "capacity": 557,
+        "capacity_options": [
+          499
+        ],
         "voltage": 48,
         "chemistry": "li-ion",
+        "cells": "18650",
         "charging_time": 240
       },
       "rated_power": 500,
@@ -118,12 +247,35 @@
       ]
     }
   ],
+  "weight_limits": [
+    {
+      "load": "payload",
+      "weight": 136
+    }
+  ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "seat_tube_ctc": 400,
+        "wheelbase": 1130,
+        "standover": 680,
+        "dimensions": {
+          "length": 1800
+        },
+        "total_weight": 25.9,
+        "extra_measurements": {
+          "handlebar_height": 1120,
+          "reach_saddle_to_handlebar": 549.9
+        }
+      }
     }
   ],
   "components": [
+    {
+      "type": "bottom-bracket",
+      "description": "Square Taper, Sealed"
+    },
     {
       "type": "brake",
       "type_detail": "Dual Disc Brakes",
@@ -134,8 +286,40 @@
       "description": "The dual disc brakes ensure safe and reliable stopping power in any conditions, providing improved riding safety and maneuverability on bumpy and muddy surfaces."
     },
     {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 7-SPEED"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO 14-28T 7-SPEED"
+    },
+    {
+      "type": "crankset",
+      "description": "1/2* 3/32\" * 24T*34T*42T*170mm",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO 21-SPEED"
+    },
+    {
       "type": "ebike-battery",
       "description": "The removable 48V 11.6AH Lithium-ion battery provides up to 40+ miles of range and can be fully charged in just 2-4 hours with the included 3A fast charger."
+    },
+    {
+      "type": "ebike-charger",
+      "description": "48V 3 Amp Charger"
     },
     {
       "type": "ebike-displayremote",
@@ -154,14 +338,73 @@
       "description": "Experience a smooth ride on rough terrain with our suspension fork with MLO, or manual lock out, technology, providing improved traction control and shock absorption."
     },
     {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Ergonomic Comfort"
+    },
+    {
+      "type": "handlebar",
+      "description": "22.2mm*1.8T*620mm, H=30mm, Alloy",
+      "dimensions": {
+        "width": 620,
+        "diameter": 22.2
+      }
+    },
+    {
+      "type": "headset",
+      "description": "Sealed Bearing Headset"
+    },
+    {
+      "type": "hub",
+      "description": "36H Disc Front & Rear"
+    },
+    {
       "type": "kickstand",
       "type_detail": "Strong Kickstand",
       "description": "Keep your Volcano e-bike stable and secure with the strong and reliable aluminum kickstand."
     },
     {
+      "type": "pedals",
+      "description": "9/16\""
+    },
+    {
+      "type": "rim",
+      "description": "Double Wall Aluminum 36h Front & Rear"
+    },
+    {
+      "type": "saddle",
+      "manufacturer": "Totem",
+      "description": "TOTEM"
+    },
+    {
+      "type": "seatpost",
+      "description": "Alloy, ∮30.4mm* 300mm",
+      "dimensions": {
+        "length": 300,
+        "diameter": 30.4
+      }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Quick Release"
+    },
+    {
       "type": "shifter",
-      "type_detail": "21-Speed Shimano Gearing",
-      "description": "Tackle any terrain with ease using the 3x7 Shimano gearing system. Easily switch between gears to optimize the balance between speed and effort."
+      "type_detail": "SHIFT LEVER",
+      "manufacturer": "Shimano",
+      "description": "SHIMANO 21-SPEED"
+    },
+    {
+      "type": "spokes",
+      "description": "Black Stainless 13 Gauge Front/Rear"
+    },
+    {
+      "type": "stem",
+      "description": "28.6mm, Alloy",
+      "dimensions": {
+        "diameter": 28.6
+      }
     },
     {
       "type": "throttle",
@@ -170,12 +413,20 @@
     },
     {
       "type": "tire",
-      "type_detail": "All-terrain Tires",
       "position": [
         "front",
         "rear"
       ],
-      "description": "The puncture-resistant all-terrain tires provide exceptional durability and grip for a smooth and reliable ride on any adventure."
+      "manufacturer": "CST",
+      "description": "CST 27.5*2.1, Ebike Rated",
+      "dimensions": {
+        "width": 53.34,
+        "diameter": 584
+      }
+    },
+    {
+      "type": "tube",
+      "description": "27.5*2.125"
     }
   ]
 }

@@ -15,51 +15,53 @@
   "target_riders": [
     "kid"
   ],
-  "description": "The 14-inch Hot Wheels BMX Boy's Bike by Dynacraft is a perfect ride for young Hot Wheels enthusiasts who want to make a statement. With authentic Hot Wheels graphics covering the handlebar shield, top tube pad, seat, and chain guard, your little one will feel like they are on the track. The sturdy steel frame features an eye-catching red paint finish, making this bike both stylish and durable. The Hot Wheels Rev Grip produces realistic motor sounds when cranked, which adds to the riding experience. This bike also comes with a front hand brake and rear coaster brakes, making it easy to stop. Additionally, the adjustable and removable training wheels provide an extra level of security and allow the child to grow with the bike. Let your child lead the way on the 14-inch Hot Wheels Bike and watch them zoom around in style!",
+  "description": "Learning to ride has never been cooler than with the 14\" Dynacraft Hot Wheels bike with turbospoke. Featuring turbospoke, a bicycle exhaust system, which makes this bike look and sound like a real motorbike. A sturdy steel BMX frame with a high gloss finish and exciting flame graphics, this custom Hot Wheels bike earns first place in style! Sized perfectly for a young rider, the 14\" Dynacraft Hot Wheels boys' bike with turbospoke features adjustable, removable training wheels for young racers who are just learning to ride. Equipped with a rear coaster brake, riders can safely stop.",
   "first_year": 2017,
+  "final_year": 2019,
   "years": {
-    "2026": {
-      "original_msrp": 9999,
+    "2019": {
+      "original_msrp": 8999,
       "original_msrp_currency": "USD",
       "colorways": [
         {
-          "name": "Red",
+          "name": "Blue",
           "colors": [
-            "red"
+            "blue"
+          ],
+          "variants": [
+            {
+              "sku": "8048-21",
+              "gtin": "087876048213",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-13/20190322021844/https://www.dynacraftwheels.com/hot-wheels-14-bike-blue-087876048213",
+      "url_live": false
+    },
+    "2017": {
+      "original_msrp": 8999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
           ],
           "stock_photo": "https://bikebook.bikeindex.org/dynacraft/2017/hot-wheels-14.jpg",
           "variants": [
             {
-              "sku": "8514-22",
-              "gtin": "087876514220",
+              "sku": "8048-21",
+              "gtin": "087876048213",
               "size": "One Size"
             }
           ]
         }
       ],
-      "url": "https://dynacraftwheels.com/products/hotwheels-bike-14-red",
-      "url_live": true
-    },
-    "2023": {
-      "colorways": [
-        {
-          "name": "Red",
-          "colors": [
-            "red"
-          ],
-          "variants": [
-            {
-              "sku": "8514-22",
-              "gtin": "087876514220",
-              "size": "One Size"
-            }
-          ]
-        }
-      ],
-      "url": "https://index.commoncrawl.org/CC-MAIN-2023-23/20230606215749/https://dynacraftwheels.com/products/087876514220",
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-26/20170629084818/http://www.dynacraftwheels.com/Hot-Wheels-14-Bike-Blue-087876048213",
       "url_live": false
-    },
-    "2017": {}
+    }
   },
   "frame": {
     "material": "steel"
@@ -70,7 +72,8 @@
       "position": [
         "front",
         "rear"
-      ]
+      ],
+      "tire_width": 54
     }
   ],
   "drivetrain": [
@@ -79,22 +82,10 @@
   ],
   "brakes": [
     {
-      "type": "caliper",
-      "position": [
-        "front"
-      ]
-    },
-    {
       "type": "coaster-brake",
       "position": [
         "rear"
       ]
-    }
-  ],
-  "weight_limits": [
-    {
-      "load": "payload",
-      "weight": 31
     }
   ],
   "sizes": [
@@ -102,36 +93,64 @@
       "name": "One Size",
       "geometry": {
         "dimensions": {
-          "length": 432,
-          "width": 889,
-          "height": 191
+          "length": 1105,
+          "width": 572,
+          "height": 800
         },
-        "total_weight": 10.2,
-        "rider_height_min": 889,
-        "rider_height_max": 1118,
+        "total_weight": 8.6,
         "rider_age_min": 4,
-        "rider_age_max": 6
+        "rider_age_max": 7
       }
     }
   ],
   "components": [
     {
-      "type": "brake",
-      "position": [
-        "front"
-      ],
-      "description": "Caliper Brake"
+      "type": "bellnoisemaker",
+      "type_detail": "Noisemaker",
+      "description": "Turbospoke"
     },
     {
       "type": "brake",
       "position": [
         "rear"
       ],
-      "description": "Coaster Brake"
+      "description": "Coaster brake"
+    },
+    {
+      "type": "pedals",
+      "description": "Resin pedals"
+    },
+    {
+      "type": "saddle",
+      "description": "Padded Saddle"
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "14\" x 2.125\"",
+      "dimensions": {
+        "width": 53.98,
+        "diameter": 254
+      }
+    },
+    {
+      "type": "training-wheels",
+      "description": "training wheels"
+    },
+    {
+      "type": "unknown",
+      "type_detail": "Front Shield",
+      "position": [
+        "front"
+      ],
+      "description": "Handlebar Shield"
     },
     {
       "type": "wheel",
-      "description": "Alloy"
+      "description": "Steel wheels"
     }
   ]
 }

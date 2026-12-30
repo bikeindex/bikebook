@@ -23,11 +23,149 @@
       "url": "https://nakto.com/products/camel-step-thru",
       "url_live": true
     },
+    "2025": {
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-08/20250215193629/https://nakto.com/products/camel-step-thru",
+      "url_live": false
+    },
+    "2024": {
+      "colorways": [
+        {
+          "name": "White/Black",
+          "colors": [
+            "white",
+            "black"
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240420162234/https://nakto.com/products/camel-step-thru",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 74900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "White/Black",
+          "colors": [
+            "white",
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "A020100005S",
+              "gtin": "749749577519",
+              "size": "One Size"
+            },
+            {
+              "sku": "603803254665",
+              "gtin": "749749577502",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "A020100004S",
+              "gtin": "603803254665",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-40/20230926192700/https://nakto.com/products/camel-step-thru",
+      "url_live": false
+    },
+    "2022": {
+      "original_msrp": 73900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "603803254665",
+              "gtin": "603803254665",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "601948130455",
+              "gtin": "601948130455",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-21/20220525233637/https://www.nakto.com/products/camel",
+      "url_live": false
+    },
+    "2021": {
+      "original_msrp": 73900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "603803254665",
+              "gtin": "603803254665",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "601948130455",
+              "gtin": "601948130455",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-49/20211128092248/https://www.nakto.com/products/camel",
+      "url_live": false
+    },
     "2016": {}
   },
   "frame": {
     "material": "steel",
-    "top_tube": "step_through"
+    "top_tube": "step_through",
+    "mounts": [
+      {
+        "type": "fender"
+      },
+      {
+        "type": "rack"
+      }
+    ]
+  },
+  "suspension": {
+    "front": {
+      "travel": 60
+    }
   },
   "wheels": [
     {
@@ -51,10 +189,15 @@
     {
       "type": "linear-pull",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "caliper_mount": "Brake Bosses"
+    },
+    {
+      "type": "drum-brake",
+      "position": [
+        "rear"
+      ]
     }
   ],
   "motors": [
@@ -68,15 +211,18 @@
         "charging_time": 360
       },
       "rated_power": 250,
+      "max_torque": 35,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 40
+          "range_claimed": 40,
+          "levels": 1
         },
         {
           "mode": "throttle",
           "availability": "stock",
+          "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -94,8 +240,21 @@
     {
       "name": "One Size",
       "geometry": {
+        "seat_tube_ct": 480,
+        "handlebar_width": 610,
+        "crank_length": 180,
+        "seat_height_min": 838,
+        "seat_height_max": 965,
+        "dimensions": {
+          "length": 1727,
+          "height": 1092
+        },
+        "total_weight": 32.7,
         "rider_height_min": 1626,
-        "rider_height_max": 1956
+        "rider_height_max": 1956,
+        "extra_measurements": {
+          "handlebar_height": 1092
+        }
       }
     }
   ],

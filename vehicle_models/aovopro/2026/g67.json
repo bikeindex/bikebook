@@ -73,6 +73,7 @@
         "capacity": 648,
         "voltage": 48,
         "chemistry": "li-ion",
+        "removable": true,
         "charging_time": 360
       },
       "rated_power": 800,
@@ -149,7 +150,7 @@
         "EU"
       ],
       "stock_photo": "https://bikebook.bikeindex.org/aovopro/2026/g67-eu.jpg",
-      "description": "Currently only available in the EU.\n\n48V Motor 1200W\nDual suspention Absorber Front & Rear shock Absorber\n13.5Ah super high capacity battery(Removable battery)\nScooter lock/cruise control/start mode etc\nOptional Removable battery set and seat\nBrake Front & Rear Mechanical brake + EABS\n10 inches Pneumatic Off-road Tyre",
+      "description": "Currently only available in the EU.\n\n48V Motor 1200W\nDual suspention Absorber Front & Rear shock Absorber\n13.5Ah super high capacity battery\nScooter lock/cruise control/start mode etc\nOptional Removable battery set and seat\n10 inches Pneumatic Off-road Tyre",
       "years": {
         "2026": {
           "original_msrp": 80266,
@@ -160,6 +161,12 @@
       "brakes": {
         "front+rear": {
           "type": "disc-mechanical"
+        },
+        "motor": {
+          "type": "motor-brake",
+          "position": [
+            "motor"
+          ]
         }
       },
       "motors": {
@@ -184,15 +191,12 @@
         }
       ],
       "components": {
+        "brake front+rear": {
+          "description": "front and rear mechanical disc brakes, electric brake"
+        },
         "ebike-battery": {
           "description": "48V 13.5Ah"
         },
-        "unknown Material": {
-          "type": "unknown",
-          "type_detail": "Material",
-          "description": "A3 Carbon Steel + 6061 Aluminum Alloy + Cover Plastic PA66"
-        },
-        "brake front+rear": false,
         "ebike-motor": false,
         "wheel": false
       }

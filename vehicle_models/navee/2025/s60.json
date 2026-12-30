@@ -4,6 +4,12 @@
   "manufacturer": "NAVEE",
   "model": "S60",
   "model_configuration": "complete",
+  "markets": [
+    "CN",
+    "CH",
+    "EU",
+    "US"
+  ],
   "type": "e-scooter",
   "propulsion": [
     "throttle"
@@ -18,7 +24,24 @@
       "url": "https://www.naveetech.com/navee-electric-scooter-s60/",
       "url_live": true
     },
-    "2025": {}
+    "2025": {
+      "original_msrp": 69900,
+      "original_msrp_currency": "EUR",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/navee/2025/s60.png",
+          "variants": [
+            {
+              "sku": "S60-E",
+              "gtin": "6975293679759",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-18/20250419173653/https://naveetech.fr/en/products/navee-s60",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel",
@@ -60,7 +83,8 @@
         "capacity": 490,
         "voltage": 48,
         "chemistry": "li-ion",
-        "cells": "18650"
+        "cells": "18650",
+        "charging_time": 480
       },
       "rated_power": 500,
       "peak_power": 1000,
@@ -70,7 +94,40 @@
           "availability": "stock",
           "max_speed": 25,
           "range_claimed": 60,
-          "max_slope": 13
+          "max_slope": 13,
+          "markets": [
+            "CN"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 20,
+          "range_claimed": 60,
+          "max_slope": 13,
+          "markets": [
+            "CH"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 25,
+          "range_claimed": 60,
+          "max_slope": 13,
+          "markets": [
+            "EU"
+          ]
+        },
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 40,
+          "range_claimed": 60,
+          "max_slope": 13,
+          "markets": [
+            "US"
+          ]
         }
       ]
     }

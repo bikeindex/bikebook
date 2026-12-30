@@ -22,7 +22,7 @@
       "colorways": [
         {
           "name": "Jungle Camo",
-          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-jungle-camo.jpg",
+          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-2026-jungle-camo.jpg",
           "variants": [
             {
               "sku": "M005ZCBA08JC",
@@ -41,6 +41,21 @@
             {
               "sku": "M005ZCBA07DB",
               "gtin": "810203500135",
+              "size": "One Size",
+              "original_msrp": 259999
+            }
+          ]
+        },
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-grey.jpg",
+          "variants": [
+            {
+              "sku": "M005ZCBA01GY",
+              "gtin": "810203500128",
               "size": "One Size"
             }
           ]
@@ -49,7 +64,116 @@
       "url": "https://www.mokwheel.com/products/basalt",
       "url_live": true
     },
-    "2024": {}
+    "2025": {
+      "original_msrp": 219900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Steel Blue",
+          "colors": [
+            "blue"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-steel-blue.jpg",
+          "variants": [
+            {
+              "sku": "M005ZCBA02DB",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-grey.jpg",
+          "variants": [
+            {
+              "sku": "M005ZCBA01GY",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Phantom Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-phantom-black.jpg",
+          "variants": [
+            {
+              "sku": "M005ZCBA05BK",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Jungle Camo",
+          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-jungle-camo.jpg",
+          "variants": [
+            {
+              "sku": "M005ZCBA03JC",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-18/20250429015617/https://www.mokwheel.com/products/basalt",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 169900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/mokwheel/2024/basalt-grey.jpg",
+          "variants": [
+            {
+              "sku": "M005ZCBA01GY",
+              "size": "Large"
+            }
+          ]
+        },
+        {
+          "name": "SteelBlue",
+          "colors": [
+            "blue"
+          ],
+          "variants": [
+            {
+              "sku": "M005ZCBA02DB",
+              "size": "Large"
+            }
+          ]
+        },
+        {
+          "name": "JungleCamo",
+          "variants": [
+            {
+              "sku": "M005ZCBA03JC",
+              "size": "Large",
+              "original_msrp": 179900
+            }
+          ]
+        },
+        {
+          "name": "DesertCamo",
+          "variants": [
+            {
+              "sku": "M005ZCBA04DC",
+              "size": "Large",
+              "original_msrp": 179900
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240414224935/https://www.mokwheel.com/products/basalt",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "aluminum",
@@ -96,6 +220,7 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
       "kind": "hub-drive",
       "sensor_cadence": true,
       "sensor_torque": "bottom_bracket_spindle",
@@ -105,7 +230,9 @@
       "water_rating": "IPX6",
       "battery": {
         "capacity": 941,
-        "voltage": 48
+        "voltage": 48,
+        "chemistry": "li-ion",
+        "cells": "Samsung"
       },
       "rated_power": 750,
       "peak_power": 1100,
@@ -114,11 +241,11 @@
         {
           "mode": "assist",
           "availability": "stock",
-          "max_speed": 32,
+          "max_speed": 45,
           "range_claimed": 129,
           "levels": 5,
           "e_vehicle_classifications": [
-            "evc/us/class-2"
+            "evc/us/class-3"
           ]
         },
         {
@@ -164,6 +291,25 @@
         "total_weight": 36.3,
         "rider_height_min": 1676,
         "rider_height_max": 2032
+      }
+    },
+    {
+      "name": "Large",
+      "geometry": {
+        "reach": 419,
+        "seat_tube_ctc": 480,
+        "wheelbase": 1161,
+        "standover": 744,
+        "seat_height_min": 846,
+        "seat_height_max": 1074,
+        "dimensions": {
+          "length": 1895
+        },
+        "rider_height_min": 1676,
+        "rider_height_max": 2032,
+        "extra_measurements": {
+          "handlebar_height": 1113
+        }
       }
     }
   ],
