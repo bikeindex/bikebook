@@ -2,8 +2,12 @@
   "schema_version": "2.3.0",
   "id": "m/aovopro/2023/ap07",
   "manufacturer": "AOVOPRO",
+  "model_group": "AP07",
   "model": "AP07",
   "model_configuration": "complete",
+  "markets": [
+    "US"
+  ],
   "type": "e-scooter",
   "propulsion": [
     "throttle"
@@ -11,9 +15,9 @@
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
   "stock_photo": "https://bikebook.bikeindex.org/aovopro/2023/ap07.jpg",
+  "geometry_photo": "https://bikebook.bikeindex.org/aovopro/2023/ap07-geometry.png",
   "description": "AP07 adds front and rear dual suspension and left and right turn signals on the basis of ES80.\n\nAOVOPRO Electric Scooter AP07 Long Range High Speed Foldable Electric Scooter/Trottinette électrique , LCD display, 350W, 30-35KM(20 miles) range, Default max Speed: 25KM/h(15.5mph), waterproof, APP control, Foldable design, Front & Rear light. Dual Suspension. left and right turn signals.\n\nProduct Size (L x W x H): 1070x430x1100mm",
   "first_year": 2023,
-  "final_year": 2026,
   "years": {
     "2026": {
       "original_msrp": 39900,
@@ -27,6 +31,11 @@
           "stock_photo": "https://bikebook.bikeindex.org/aovopro/2023/ap07.jpg",
           "variants": [
             {
+              "sku": "AP07-us",
+              "size": "One Size",
+              "original_msrp": 37900
+            },
+            {
               "sku": "AP07-1",
               "size": "One Size",
               "original_msrp": 49900
@@ -36,6 +45,21 @@
       ],
       "url": "https://www.aovopro.com/product/aovopro-ap07-electric-scooter-350w-dual-suspension-turn-signals-foldable/",
       "url_live": true
+    },
+    "2024": {
+      "original_msrp": 39900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/aovopro/2023/ap07-black.png"
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-10/20240228062805/https://www.aovopro.com/product/aovopro-ap07-electric-scooter-350w-dual-suspension-turn-signals-foldable/",
+      "url_live": false
     },
     "2023": {}
   },
@@ -60,7 +84,6 @@
     {
       "type": "drum-brake",
       "position": [
-        "front",
         "rear"
       ]
     },
@@ -73,7 +96,11 @@
   ],
   "motors": [
     {
+      "certifications": [
+        "UL 2272"
+      ],
       "battery": {
+        "capacity": 378,
         "voltage": 36,
         "charging_time": 300
       },
@@ -85,6 +112,11 @@
           "max_speed": 25,
           "range_claimed": 30,
           "max_slope": 20
+        },
+        {
+          "mode": "throttle",
+          "availability": "app_update",
+          "max_speed": 31
         }
       ]
     }
@@ -117,10 +149,9 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
       ],
-      "description": "Drum Brake & electric Brake"
+      "description": "rear drum brake, electric brake"
     },
     {
       "type": "ebike-battery",
@@ -153,5 +184,38 @@
       "type_detail": "Package Weight",
       "description": "14.5KG(31.96 lbs)"
     }
-  ]
+  ],
+  "market_variants": {
+    "GB": {
+      "markets": [
+        "GB"
+      ],
+      "description": "AP07 adds front and rear dual suspension and left and right turn signals on the basis of ES80.\n\nCurrently only available in the UK.\n\nAOVOPRO Electric Scooter AP07 Long Range High Speed Foldable Electric Scooter/Trottinette électrique , LCD display, 350W, 30-35KM(20 miles) range, up to 31km/h(19.5mph), waterproof, APP control, Foldable design, Front & Rear light. Dual Suspension. left and right turn signals.\n\nProduct Size (L x W x H): 1070x430x1100mm",
+      "final_year": 2023,
+      "years": {
+        "2023": {
+          "original_msrp": 39900,
+          "original_msrp_currency": "USD",
+          "colorways": [
+            {
+              "name": "Black",
+              "colors": [
+                "black"
+              ],
+              "stock_photo": "https://bikebook.bikeindex.org/aovopro/2023/ap07.jpg"
+            }
+          ],
+          "url": "https://index.commoncrawl.org/CC-MAIN-2023-50/20231202221409/https://www.aovopro.com/product/aovopro-ap07-electric-scooter-350w-dual-suspension-turn-signals-foldable/",
+          "url_live": false
+        },
+        "2026": false,
+        "2024": false
+      },
+      "motors": {
+        "0": {
+          "certifications": null
+        }
+      }
+    }
+  }
 }

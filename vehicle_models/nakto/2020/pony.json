@@ -49,10 +49,189 @@
       "url": "https://nakto.com/products/pony",
       "url_live": true
     },
+    "2025": {
+      "original_msrp": 70900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "variants": [
+            {
+              "sku": "A020100024S",
+              "gtin": "6919609771409",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "A020100023S",
+              "gtin": "6919609771393",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-08/20250215163754/https://nakto.com/products/pony",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 70900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "variants": [
+            {
+              "sku": "A020100024S",
+              "gtin": "6919609771409",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "A020100023S",
+              "gtin": "6919609771393",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240420163352/https://nakto.com/products/pony",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 70900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Orange",
+          "colors": [
+            "orange"
+          ],
+          "variants": [
+            {
+              "sku": "A020100024S",
+              "gtin": "6919609771409",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "A020100023S",
+              "gtin": "6919609771393",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-14/20230401012028/https://nakto.com/products/pony",
+      "url_live": false
+    },
+    "2022": {
+      "original_msrp": 70900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Red",
+          "colors": [
+            "red"
+          ],
+          "variants": [
+            {
+              "sku": "6919609771362",
+              "gtin": "6919609771362",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "6919609771379",
+              "gtin": "6919609771379",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-21/20220525221726/https://www.nakto.com/products/pony",
+      "url_live": false
+    },
+    "2021": {
+      "original_msrp": 70900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Red",
+          "colors": [
+            "red"
+          ],
+          "variants": [
+            {
+              "sku": "6919609771362",
+              "gtin": "6919609771362",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "6919609771379",
+              "gtin": "6919609771379",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-49/20211128081132/https://www.nakto.com/products/pony",
+      "url_live": false
+    },
     "2020": {}
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "top_tube": "step_through",
+    "mounts": [
+      {
+        "type": "rack"
+      }
+    ]
+  },
+  "suspension": {
+    "front": {}
   },
   "wheels": [
     {
@@ -76,10 +255,15 @@
     {
       "type": "linear-pull",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "caliper_mount": "Brake Bosses"
+    },
+    {
+      "type": "disc-mechanical",
+      "position": [
+        "rear"
+      ]
     }
   ],
   "motors": [
@@ -89,15 +273,18 @@
       "battery": {
         "capacity": 360,
         "voltage": 36,
+        "chemistry": "li-ion",
         "charging_time": 360
       },
       "rated_power": 250,
+      "max_torque": 35,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
           "max_speed": 32,
           "range_claimed": 48,
+          "levels": 5,
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -105,6 +292,7 @@
         {
           "mode": "throttle",
           "availability": "stock",
+          "throttle_type": "Twist",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -132,10 +320,12 @@
           "length": 1499,
           "height": 965
         },
+        "total_weight": 29,
         "rider_height_min": 1524,
         "rider_height_max": 1829,
         "extra_measurements": {
-          "handlebar_height": 965
+          "handlebar_height": 965,
+          "rear_carrier_height": 559
         }
       }
     }

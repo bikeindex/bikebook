@@ -10,10 +10,74 @@
   ],
   "primary_activity": "commuting",
   "handlebar_type": "horizontal",
+  "target_riders": [
+    "kid",
+    "woman"
+  ],
   "description": "Surge Electric Scooter with 12 volt electric motor and grip throttle",
   "first_year": 2015,
-  "final_year": 2015,
+  "final_year": 2019,
   "years": {
+    "2019": {
+      "original_msrp": 7999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Green",
+          "colors": [
+            "green"
+          ],
+          "variants": [
+            {
+              "sku": "8801-83",
+              "gtin": "087876801832",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Pink",
+          "colors": [
+            "pink"
+          ],
+          "variants": [
+            {
+              "sku": "8801-32",
+              "gtin": "087876801320",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-13/20190322015508/https://www.dynacraftwheels.com/surge-12v-electric-scooter-green-087876801832",
+      "url_live": false
+    },
+    "2017": {
+      "original_msrp": 7999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Green",
+          "colors": [
+            "green"
+          ],
+          "variants": [
+            {
+              "sku": "8801-32",
+              "gtin": "087876801320",
+              "size": "One Size"
+            },
+            {
+              "sku": "8801-83",
+              "gtin": "087876801832",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-13/20170328155623/http://www.dynacraftwheels.com/12v-surge-electric-girls-scooter",
+      "url_live": false
+    },
     "2015": {
       "colorways": [
         {
@@ -34,6 +98,13 @@
       "url_live": false
     }
   },
+  "frame": {
+    "material": "steel"
+  },
+  "drivetrain": [
+    "1-front",
+    "1-rear"
+  ],
   "brakes": [
     {
       "type": "drum-brake",
@@ -43,10 +114,31 @@
       ]
     }
   ],
+  "motors": [
+    {
+      "battery": {
+        "voltage": 12,
+        "charging_time": 480
+      },
+      "operating_modes": [
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 14
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
+        "dimensions": {
+          "length": 787,
+          "width": 508,
+          "height": 889
+        },
+        "total_weight": 9.1,
         "rider_age_min": 8
       }
     }
@@ -63,11 +155,6 @@
     {
       "type": "kickstand",
       "description": "Steel kickstand"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Speeds",
-      "description": "8.5 MPH"
     }
   ]
 }

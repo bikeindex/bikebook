@@ -36,6 +36,23 @@
       "url_live": false
     }
   },
+  "frame": {
+    "material": "steel"
+  },
+  "motors": [
+    {
+      "operating_modes": [
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 4,
+          "e_vehicle_classifications": [
+            "evc/us/ca/off-highway-motor-vehicle"
+          ]
+        }
+      ]
+    }
+  ],
   "weight_limits": [
     {
       "load": "rider",
@@ -57,9 +74,8 @@
       "description": "Contoured Comfort Seat"
     },
     {
-      "type": "unknown",
-      "type_detail": "Speeds",
-      "description": "2 MPH"
+      "type": "throttle",
+      "description": "Easy Push Button Accelerator"
     }
   ]
 }

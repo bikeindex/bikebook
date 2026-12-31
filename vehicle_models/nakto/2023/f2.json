@@ -34,13 +34,74 @@
       "url": "https://nakto.com/products/f2",
       "url_live": true
     },
-    "2023": {}
+    "2025": {
+      "original_msrp": 119900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/nakto/2023/f2.jpg",
+          "variants": [
+            {
+              "sku": "A020100046S",
+              "gtin": "767091169435",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-08/20250215164446/https://nakto.com/products/f2",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 119900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "A020100046S",
+              "gtin": "767091169435",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-10/20240304145821/https://nakto.com/products/f2",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 119900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "A020100046S",
+              "gtin": "767091169435",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-40/20231004131710/https://nakto.com/products/f2",
+      "url_live": false
+    }
   },
   "frame": {
     "material": "steel"
   },
   "suspension": {
-    "front": {},
+    "front": {
+      "travel": 60
+    },
     "rear": {}
   },
   "wheels": [
@@ -63,7 +124,7 @@
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "disc-mechanical",
       "position": [
         "front",
         "rear"
@@ -82,15 +143,18 @@
         "charging_time": 360
       },
       "rated_power": 500,
+      "max_torque": 52,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 97
+          "range_claimed": 97,
+          "levels": 5
         },
         {
           "mode": "throttle",
           "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -102,6 +166,7 @@
     {
       "name": "One Size",
       "geometry": {
+        "total_weight": 37.6,
         "rider_height_min": 1600,
         "rider_height_max": 1905
       }

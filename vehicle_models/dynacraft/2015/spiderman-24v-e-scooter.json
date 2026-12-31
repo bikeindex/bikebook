@@ -12,8 +12,24 @@
   "handlebar_type": "horizontal",
   "description": "Spider-Man Electric Scooter with high-torque 24 volt electric motor and twist throttle",
   "first_year": 2015,
-  "final_year": 2015,
+  "final_year": 2017,
   "years": {
+    "2017": {
+      "original_msrp": 15999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "variants": [
+            {
+              "sku": "8802-28",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2017-13/20170328155537/http://www.dynacraftwheels.com/24v-spider-man-electric-scooter",
+      "url_live": false
+    },
     "2015": {
       "colorways": [
         {
@@ -34,10 +50,35 @@
       "url_live": false
     }
   },
+  "frame": {
+    "material": "steel"
+  },
+  "motors": [
+    {
+      "battery": {
+        "voltage": 24,
+        "charging_time": 720
+      },
+      "operating_modes": [
+        {
+          "mode": "throttle",
+          "availability": "stock",
+          "max_speed": 14,
+          "throttle_type": "Twist"
+        }
+      ]
+    }
+  ],
   "sizes": [
     {
       "name": "One Size",
       "geometry": {
+        "dimensions": {
+          "length": 813,
+          "width": 508,
+          "height": 927
+        },
+        "total_weight": 10.9,
         "rider_age_min": 8
       }
     }
@@ -49,11 +90,6 @@
         "front"
       ],
       "description": "Front hand brake"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Speeds",
-      "description": "9 MPH"
     }
   ]
 }

@@ -32,10 +32,87 @@
       "url": "https://nakto.com/products/f4",
       "url_live": true
     },
-    "2023": {}
+    "2025": {
+      "original_msrp": 179900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/nakto/2023/f4.png",
+          "variants": [
+            {
+              "sku": "A020100053S",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-05/20250121155725/https://nakto.com/products/f4",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 179900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Yellow",
+          "colors": [
+            "yellow"
+          ],
+          "variants": [
+            {
+              "sku": "A020100053S",
+              "gtin": "749749581615",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-18/20240420172949/https://nakto.com/products/f4",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 149900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Yellow",
+          "colors": [
+            "yellow"
+          ],
+          "variants": [
+            {
+              "sku": "A020100053S",
+              "gtin": "749749581615",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "Green",
+          "colors": [
+            "green"
+          ],
+          "variants": [
+            {
+              "sku": "A020100049S",
+              "gtin": "749749581592",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-40/20231004140516/https://nakto.com/products/f4",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "steel"
+    "material": "steel",
+    "material_detail": "High-Carbon Steel"
+  },
+  "suspension": {
+    "front": {
+      "travel": 60
+    }
   },
   "wheels": [
     {
@@ -57,7 +134,7 @@
   },
   "brakes": [
     {
-      "type": "disc-hydraulic",
+      "type": "disc-mechanical",
       "position": [
         "front",
         "rear"
@@ -76,15 +153,18 @@
         "charging_time": 360
       },
       "rated_power": 500,
+      "max_torque": 52,
       "operating_modes": [
         {
           "mode": "assist",
           "availability": "stock",
-          "range_claimed": 97
+          "range_claimed": 97,
+          "levels": 5
         },
         {
           "mode": "throttle",
           "availability": "stock",
+          "throttle_type": "Thumb",
           "e_vehicle_classifications": [
             "evc/us/class-2"
           ]
@@ -96,6 +176,7 @@
     {
       "name": "One Size",
       "geometry": {
+        "total_weight": 37.6,
         "rider_height_min": 1600,
         "rider_height_max": 1905
       }

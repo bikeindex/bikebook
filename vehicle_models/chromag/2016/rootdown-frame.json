@@ -9,34 +9,95 @@
   "propulsion": [
     "foot-pedal"
   ],
-  "primary_activity": "mtb",
+  "primary_activity": "mtb-trail-all-mountain",
   "stock_photo": "https://bikebook.bikeindex.org/chromag/2016/rootdown-frame.jpg",
-  "description": "Chainstay 16.3\" 415mm Headtube 4.1\" 105mm Head Angle 66° Seattube Angle 75° BB Height 12.6\" 320mm Seatpost Size 31.6mm Headset Size 44mm/56mm BB Shell BB92 *measured with a 160mm fork. Optimal 120-160mm. Sizing: M M/L L XL TYPICAL RIDER HEIGHT 5'5\"- 5'10165 - 178cm 5'8\" - 6'2\"173 - 188cm 6' - 6'4\"183 - 193cm 6",
+  "description": "Following the success of our Surface frame, we've taken the same agile geometry and modern features to production to create the Rootdown.",
   "first_year": 2016,
-  "final_year": 2016,
+  "final_year": 2017,
   "years": {
     "2016": {
-      "url": "https://chromagbikes.com/pages/2016-rootdown",
-      "url_live": true
+      "original_msrp": 85000,
+      "original_msrp_currency": "CAD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ]
+        },
+        {
+          "name": "Blue",
+          "colors": [
+            "blue"
+          ]
+        },
+        {
+          "name": "Grey",
+          "colors": [
+            "silver"
+          ]
+        }
+      ],
+      "url": "https://web.archive.org/web/20160101224140/http://www.chromagbikes.com:80/bikes/rootdown",
+      "url_live": false
     }
   },
   "frame": {
+    "material": "steel",
+    "material_detail": "Chromoly Steel",
     "bottom_bracket": {
-      "shell": "BB92",
-      "width": 92
+      "width": 73
     },
     "seatpost_diameter": 31.6,
-    "max_fork_travel": 160
+    "chainguide_mount": "ISCG05"
   },
+  "wheels": [
+    {
+      "bsd": 622,
+      "position": [
+        "front"
+      ]
+    },
+    {
+      "bsd": 622,
+      "position": [
+        "rear"
+      ],
+      "axle": "thru_axle",
+      "axle_diameter": 12,
+      "axle_spacing": 142,
+      "axle_standard": "Maxle"
+    }
+  ],
   "sizes": [
+    {
+      "name": "S",
+      "geometry": {
+        "reach": 381,
+        "stack": 623,
+        "top_tube_effective": 565,
+        "seat_tube_ct": 394,
+        "head_angle": 67.5,
+        "seat_angle": 73,
+        "head_tube": 107,
+        "chainstay": 429,
+        "bb_height": 328,
+        "rider_height_min": 1570,
+        "rider_height_max": 1700
+      }
+    },
     {
       "name": "M",
       "geometry": {
-        "reach": 428,
-        "stack": 653,
-        "top_tube_effective": 603,
+        "reach": 401,
+        "stack": 623,
+        "top_tube_effective": 584,
         "seat_tube_ct": 432,
-        "chainstay": 414,
+        "head_angle": 67.5,
+        "seat_angle": 73,
+        "head_tube": 107,
+        "chainstay": 429,
+        "bb_height": 328,
         "rider_height_min": 1650,
         "rider_height_max": 1780
       }
@@ -44,11 +105,15 @@
     {
       "name": "M/L",
       "geometry": {
-        "reach": 447,
-        "stack": 653,
-        "top_tube_effective": 622,
+        "reach": 420,
+        "stack": 623,
+        "top_tube_effective": 603,
         "seat_tube_ct": 470,
-        "chainstay": 414,
+        "head_angle": 67.5,
+        "seat_angle": 73,
+        "head_tube": 107,
+        "chainstay": 429,
+        "bb_height": 328,
         "rider_height_min": 1730,
         "rider_height_max": 1880
       }
@@ -56,11 +121,15 @@
     {
       "name": "L",
       "geometry": {
-        "reach": 473,
-        "stack": 653,
-        "top_tube_effective": 648,
+        "reach": 436,
+        "stack": 623,
+        "top_tube_effective": 620,
         "seat_tube_ct": 495,
-        "chainstay": 414,
+        "head_angle": 67.5,
+        "seat_angle": 73,
+        "head_tube": 107,
+        "chainstay": 429,
+        "bb_height": 328,
         "rider_height_min": 1830,
         "rider_height_max": 1930
       }
@@ -68,11 +137,15 @@
     {
       "name": "XL",
       "geometry": {
-        "reach": 492,
-        "stack": 653,
-        "top_tube_effective": 667,
+        "reach": 451,
+        "stack": 623,
+        "top_tube_effective": 635,
         "seat_tube_ct": 533,
-        "chainstay": 414,
+        "head_angle": 67.5,
+        "seat_angle": 73,
+        "head_tube": 107,
+        "chainstay": 429,
+        "bb_height": 328,
         "rider_height_min": 1900,
         "rider_height_max": 2010
       }
@@ -80,8 +153,16 @@
   ],
   "components": [
     {
+      "type": "derailleur",
+      "type_detail": "Ft. Derailleur Size",
+      "position": [
+        "front"
+      ],
+      "description": "34.9mm"
+    },
+    {
       "type": "headset",
-      "description": "44mm/56mm"
+      "description": "44mm i.d."
     }
   ]
 }

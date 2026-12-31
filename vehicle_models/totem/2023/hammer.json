@@ -49,11 +49,121 @@
       "url": "https://www.totemusa.com/products/totem-hammer-electric-folding-bike",
       "url_live": true
     },
-    "2023": {}
+    "2025": {
+      "original_msrp": 99900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/hammer.jpg",
+          "variants": [
+            {
+              "sku": "HAMMER-BLACK",
+              "gtin": "0614161272307",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "variants": [
+            {
+              "sku": "HAMMER-WHITE",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2025-05/20250122223524/https://www.totemusa.com/products/totem-hammer-electric-folding-bike",
+      "url_live": false
+    },
+    "2024": {
+      "original_msrp": 99900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/hammer.jpg",
+          "variants": [
+            {
+              "sku": "HAMMER-BLACK",
+              "gtin": "0614161272307",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/hammer-white.jpg",
+          "variants": [
+            {
+              "sku": "HAMMER-WHITE",
+              "gtin": "614161272314",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-10/20240228202540/https://www.totemusa.com/products/totem-hammer-electric-folding-bike",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 99900,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/hammer.jpg",
+          "variants": [
+            {
+              "sku": "HAMMER-BLACK",
+              "gtin": "0614161272307",
+              "size": "One Size"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "colors": [
+            "white"
+          ],
+          "stock_photo": "https://bikebook.bikeindex.org/totem/2023/hammer-white.jpg",
+          "variants": [
+            {
+              "sku": "HAMMER-WHITE",
+              "gtin": "614161272314",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-40/20230922192101/https://www.totemusa.com/products/totem-hammer-electric-folding-bike",
+      "url_live": false
+    }
   },
   "frame": {
-    "material": "steel",
-    "folding": "half-fold"
+    "material": "aluminum",
+    "material_detail": "6061 Aluminum",
+    "folding": "half-fold",
+    "bottom_bracket": {
+      "spindle": "square taper"
+    },
+    "seatpost_diameter": 30.9
   },
   "wheels": [
     {
@@ -69,6 +179,15 @@
     "1-front",
     "7-rear"
   ],
+  "gearing": {
+    "front": [
+      46
+    ],
+    "rear": [
+      14,
+      28
+    ]
+  },
   "groupset": {
     "manufacturer": "Shimano",
     "description": "Shimano 7-Speed Gear",
@@ -85,8 +204,14 @@
   ],
   "motors": [
     {
+      "kind": "hub-drive",
+      "sensor_cadence": true,
+      "sensor_speed": "spoke_magnet",
       "battery": {
         "capacity": 499,
+        "voltage": 48,
+        "chemistry": "li-ion",
+        "cells": "18650",
         "charging_time": 180
       },
       "rated_power": 500,
@@ -94,8 +219,12 @@
         {
           "mode": "assist",
           "availability": "stock",
+          "max_speed": 32,
           "range_claimed": 64,
-          "levels": 5
+          "levels": 5,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
         },
         {
           "mode": "throttle",
@@ -111,14 +240,43 @@
     {
       "load": "cargo",
       "weight": 24.95
+    },
+    {
+      "load": "payload",
+      "weight": 136
     }
   ],
   "sizes": [
     {
-      "name": "One Size"
+      "name": "One Size",
+      "geometry": {
+        "seat_tube_ctc": 400,
+        "wheelbase": 1260,
+        "standover": 540,
+        "seat_height_min": 500,
+        "seat_height_max": 630,
+        "dimensions": {
+          "length": 1840
+        },
+        "dimensions_folded": {
+          "length": 889,
+          "width": 475,
+          "height": 813
+        },
+        "total_weight": 28,
+        "extra_measurements": {
+          "handlebar_height": 986,
+          "handlebar_height_max": 1135,
+          "reach_saddle_to_handlebar": 430
+        }
+      }
     }
   ],
   "components": [
+    {
+      "type": "bottom-bracket",
+      "description": "Square Taper, Sealed"
+    },
     {
       "type": "brake",
       "type_detail": "Mechanical Disc Brake System",
@@ -129,8 +287,40 @@
       "description": "Provides instant responsiveness and increased stopping power, with less wear and tear to keep you safe in all riding conditions."
     },
     {
+      "type": "chain",
+      "manufacturer": "KMC",
+      "description": "KMC 7-SPEED"
+    },
+    {
+      "type": "cogcassettefreewheel",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO 14-28T 7-SPEED"
+    },
+    {
+      "type": "crankset",
+      "description": "1/2*3/32\" * 46T*170mm",
+      "dimensions": {
+        "length": 170
+      }
+    },
+    {
+      "type": "derailleur",
+      "position": [
+        "rear"
+      ],
+      "manufacturer": "Shimano",
+      "description": "SHIMANO 7-SPEED"
+    },
+    {
       "type": "ebike-battery",
       "description": "Easily install and remove the battery using the security key. The 48V 10.4 Ah Lithium-ion battery provides up to 40 miles range on a single charge. Full recharges in 2-3 hours using the included 3 Amp fast charger."
+    },
+    {
+      "type": "ebike-charger",
+      "description": "48V 3 Amp Charger"
     },
     {
       "type": "ebike-displayremote",
@@ -142,42 +332,93 @@
     },
     {
       "type": "fender",
-      "type_detail": "Fender & Rear Rack",
-      "position": [
-        "rear"
-      ],
-      "description": "while the included fenders shield you from dirt and rain. Haul your gear anywhere in any weather."
+      "description": "the included fenders shield you from dirt and rain. Haul your gear anywhere in any weather."
+    },
+    {
+      "type": "fork",
+      "description": "Normal Fork"
+    },
+    {
+      "type": "gripstape",
+      "type_detail": "Grips",
+      "description": "Non-slip Grip"
+    },
+    {
+      "type": "handlebar",
+      "description": "22.2mm*560mm, Alloy",
+      "dimensions": {
+        "width": 560,
+        "diameter": 22.2
+      }
+    },
+    {
+      "type": "headset",
+      "description": "∮25.4*44*30, H=17mm, Alloy"
+    },
+    {
+      "type": "hub",
+      "description": "36H Disc Front & Rear"
+    },
+    {
+      "type": "pedals",
+      "description": "9/16\""
     },
     {
       "type": "rack",
-      "type_detail": "Fender & Rear Rack",
+      "position": [
+        "rear"
+      ],
       "description": "The sturdy rear rack holds up to 55lb"
     },
     {
-      "type": "shifter",
-      "type_detail": "7-Speed Shimano Gear System",
-      "description": "Customize your ride with Shimano 7-speed gearing for quick and precise gear changes. Excel in any terrain with ease using more responsive torque."
+      "type": "rim",
+      "description": "Aluminum 36h Front & Rear"
     },
     {
-      "type": "tire",
-      "type_detail": "20\" x 4\" Fat Tires",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "The Hammer's wide, knobby fat tires are the key to conquering any terrain with ease. From sandy beaches to snowy trails, these high-traction tires grip the ground like a beast, providing stability and control in the most challenging environments. Whether you're navigating through muddy paths or gliding over rocky terrain, the Hammer's fat tires will keep you rolling with confidence."
-    },
-    {
-      "type": "tire",
-      "type_detail": "Puncture-Resistant Fat Tires",
-      "position": [
-        "front",
-        "rear"
-      ],
-      "description": "4\" wide tires provide the ultimate in stability, traction, and control, expanding your adventure to any terrain imaginable.",
+      "type": "seatpost",
+      "description": "Alloy, ∮30.9mm* 300mm",
       "dimensions": {
-        "width": 101.6
+        "length": 300,
+        "diameter": 30.9
       }
+    },
+    {
+      "type": "seatpost-clamp",
+      "type_detail": "SEAT CLAMP",
+      "description": "Quick Release"
+    },
+    {
+      "type": "shifter",
+      "type_detail": "SHIFT LEVER",
+      "manufacturer": "Shimano",
+      "description": "SHIMANO 7-SPEED"
+    },
+    {
+      "type": "spokes",
+      "description": "Black Stainless 13 Gauge Front/13 Gauge Rear"
+    },
+    {
+      "type": "stem",
+      "description": "25.4mm, Alloy",
+      "dimensions": {
+        "diameter": 25.4
+      }
+    },
+    {
+      "type": "tire",
+      "position": [
+        "front",
+        "rear"
+      ],
+      "description": "Wanda 20\" * 4\", Ebike Rated",
+      "dimensions": {
+        "width": 101.6,
+        "diameter": 406
+      }
+    },
+    {
+      "type": "tube",
+      "description": "Wanda 20\" * 4\""
     },
     {
       "type": "unknown",
