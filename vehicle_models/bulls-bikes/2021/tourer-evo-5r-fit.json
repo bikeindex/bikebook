@@ -127,18 +127,17 @@
   },
   "brakes": [
     {
+      "type": "coaster-brake",
+      "position": [
+        "rear"
+      ]
+    },
+    {
       "type": "disc-hydraulic",
       "position": [
         "front"
       ],
       "rotor_diameter": 180
-    },
-    {
-      "type": "disc-hydraulic",
-      "position": [
-        "rear"
-      ],
-      "rotor_diameter": 160
     }
   ],
   "motors": [
@@ -152,7 +151,8 @@
         "capacity_options": [
           740,
           925
-        ]
+        ],
+        "chemistry": "li-ion"
       },
       "rated_power": 450,
       "max_torque": 75,
@@ -199,8 +199,14 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
+      ],
+      "description": "coaster brake"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front"
       ],
       "manufacturer": "Shimano",
       "description": "Shimano Altus BR-MT200, Hydraulische Scheibenbremse"
@@ -244,13 +250,8 @@
       "description": "Samox"
     },
     {
-      "type": "derailleur",
-      "type_detail": "Derailleur type ShopFilter",
-      "description": "Gear hub with coaster brake"
-    },
-    {
       "type": "ebike-battery",
-      "description": "BMZ UltraCore 555, 555 Wh or BMZ UltraCore 740, 740 Wh or BMZ UltraCore 925, 925 Wh"
+      "description": "BMZ UltraCore 555, lithium-ion, 555 Wh or BMZ UltraCore 740, lithium-ion, 740 Wh or BMZ UltraCore 925, lithium-ion, 925 Wh"
     },
     {
       "type": "ebike-displayremote",
@@ -311,7 +312,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -319,7 +319,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],
@@ -328,12 +327,11 @@
     {
       "type": "pedals",
       "manufacturer": "Wellgo",
-      "description": "Wellgo C-211 mit Sandpapier"
+      "description": "Wellgo C-211 with Sandpapier"
     },
     {
       "type": "rack",
-      "type_detail": "Carrier",
-      "description": "i-Rack II Systemgepäckträger mit MonkeyLoad"
+      "description": "i-Rack II system rack with MonkeyLoad"
     },
     {
       "type": "rim",
@@ -361,7 +359,7 @@
     },
     {
       "type": "spokes",
-      "description": "Stahl schwarz"
+      "description": "steel black"
     },
     {
       "type": "stem",

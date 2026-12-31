@@ -40,10 +40,138 @@
       "url": "https://www.ecotric.com/products/tornado-electric-bike-matt-black",
       "url_live": true
     },
+    "2024": {
+      "original_msrp": 149999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "TOR26LCD-MB",
+              "size": "One Size"
+            },
+            {
+              "sku": "NS-TOR26LCD-MB",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2024-10/20240303115945/https://www.ecotric.com/products/tornado-electric-bike-matt-black",
+      "url_live": false
+    },
+    "2023": {
+      "original_msrp": 149999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "TOR26LCD-MB",
+              "gtin": "6974718200288",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2023-06/20230127204822/https://www.ecotric.com/collections/e-bike/products/tornado-electric-bike-matt-black",
+      "url_live": false
+    },
+    "2022": {
+      "original_msrp": 157999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "TORNADO26USB-MB",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2022-05/20220121224817/https://www.ecotric.com/products/tornado-electric-bike-matt-black",
+      "url_live": false
+    },
+    "2021": {
+      "original_msrp": 126400,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "TORNADO26USB-MB",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2021-10/20210305194347/https://www.ecotric.com/products/copy-of-ecotric-tornado-full-suspension-mtb-electric-bike",
+      "url_live": false
+    },
+    "2020": {
+      "original_msrp": 147999,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "name": "Black",
+          "colors": [
+            "black"
+          ],
+          "variants": [
+            {
+              "sku": "TORNADO26USB-MB",
+              "size": "One Size",
+              "original_msrp": 126400
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2020-05/20200123081546/https://www.ecotric.com/products/tornado-full-suspension-mtb-electric-bike",
+      "url_live": false
+    },
+    "2019": {
+      "original_msrp": 188000,
+      "original_msrp_currency": "USD",
+      "colorways": [
+        {
+          "stock_photo": "https://bikebook.bikeindex.org/ecotric/2018/tornado.jpg",
+          "variants": [
+            {
+              "sku": "TORNADO26USB-MB",
+              "size": "One Size"
+            }
+          ]
+        }
+      ],
+      "url": "https://index.commoncrawl.org/CC-MAIN-2019-09/20190223025036/https://www.ecotric.com/collections/e-bike/products/tornado-full-suspension-mtb-electric-bike",
+      "url_live": false
+    },
     "2018": {}
   },
   "frame": {
-    "material": "aluminum"
+    "material": "aluminum",
+    "mounts": [
+      {
+        "type": "fender"
+      }
+    ]
   },
   "suspension": {
     "front": {},
@@ -79,6 +207,7 @@
   ],
   "motors": [
     {
+      "drive_wheel": "rear",
       "kind": "hub-drive",
       "sensor_speed": "spoke_magnet",
       "battery": {
@@ -90,7 +219,12 @@
       "operating_modes": [
         {
           "mode": "assist",
-          "availability": "stock"
+          "availability": "stock",
+          "max_speed": 25,
+          "range_claimed": 72,
+          "e_vehicle_classifications": [
+            "evc/us/class-2"
+          ]
         },
         {
           "mode": "throttle",
@@ -117,7 +251,9 @@
           "width": 630,
           "height": 1050
         },
-        "total_weight": 28.1
+        "total_weight": 28.1,
+        "rider_height_min": 1600,
+        "rider_height_max": 1905
       }
     }
   ],

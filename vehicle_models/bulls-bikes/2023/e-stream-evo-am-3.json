@@ -317,7 +317,8 @@
         "capacity_options": [
           555,
           925
-        ]
+        ],
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "max_torque": 90,
@@ -470,13 +471,8 @@
       "description": "SHIMANO Deore XT RD-M8100 shadow+"
     },
     {
-      "type": "device-mount",
-      "type_detail": "SP Connect",
-      "description": "nein"
-    },
-    {
       "type": "ebike-battery",
-      "description": "FIT UltraCore 740, 740 Wh or FIT UltraCore 555, 555 Wh or FIT UltraCore 925, 925 Wh"
+      "description": "FIT UltraCore 740, lithium-ion, 740 Wh or FIT UltraCore 555, lithium-ion, 555 Wh or FIT UltraCore 925, lithium-ion, 925 Wh"
     },
     {
       "type": "ebike-charger",
@@ -493,7 +489,7 @@
     {
       "type": "ebike-motor",
       "manufacturer": "QORE",
-      "description": "BROSE S-Mag PRO 25/90Nm, 250, Mittelmotor"
+      "description": "BROSE S-Mag PRO 25/90Nm, 250 W, mid-drive motor"
     },
     {
       "type": "fork",
@@ -504,18 +500,20 @@
       }
     },
     {
-      "type": "gpsconnectivity-module",
-      "type_detail": "GPS",
-      "description": "nein"
-    },
-    {
       "type": "gripstape",
       "type_detail": "Grips",
       "description": "MTB Sport"
     },
     {
       "type": "handlebar",
-      "description": "Sport-SL CCS"
+      "description": "Sport-SL CCS, 35 mm clamp diameter, 7 ° backsweep, 15 mm rise",
+      "dimensions": {
+        "diameter": 35,
+        "rise": 15
+      },
+      "angles": {
+        "backsweep": 7
+      }
     },
     {
       "type": "headset",
@@ -540,7 +538,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -548,7 +545,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],
@@ -602,16 +598,6 @@
         "width": 66,
         "diameter": 622
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "FIT engine",
-      "description": "nein"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Street equipment",
-      "description": "nein"
     }
   ]
 }

@@ -118,7 +118,8 @@
         "UL 2849"
       ],
       "battery": {
-        "capacity": 750
+        "capacity": 750,
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "max_torque": 85,
@@ -214,7 +215,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "LightCore 750, 750 Wh"
+      "description": "LightCore 750, lithium-ion, 750 Wh"
     },
     {
       "type": "ebike-charger",
@@ -224,11 +225,6 @@
       "type": "ebike-displayremote",
       "manufacturer": "Shimano",
       "description": "SHIMANO SX-EM8000"
-    },
-    {
-      "type": "ebike-motor",
-      "manufacturer": "Shimano",
-      "description": "SHIMANO Steps EP801 25/85Nm, 250 W, Mittelmotor"
     },
     {
       "type": "fork",
@@ -245,7 +241,11 @@
     },
     {
       "type": "handlebar",
-      "description": "BULLS Enduro Carbon"
+      "description": "BULLS Enduro Carbon, 35 mm clamp diameter, 15 mm rise",
+      "dimensions": {
+        "diameter": 35,
+        "rise": 15
+      }
     },
     {
       "type": "headset",
@@ -254,7 +254,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -262,7 +261,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],

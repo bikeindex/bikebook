@@ -125,8 +125,8 @@
     }
   ],
   "drivetrain": [
-    "1-front",
-    "12-rear",
+    "12-speed-pinion-gearbox",
+    "1-rear",
     "belt-drive"
   ],
   "gearing": {
@@ -138,6 +138,7 @@
   "groupset": {
     "manufacturer": "Pinion",
     "series": "MGU",
+    "description": "Pinion MGU 12-speed gearbox",
     "electronic": false
   },
   "brakes": [
@@ -161,8 +162,9 @@
       "battery": {
         "capacity": 960,
         "capacity_options": [
-          960
-        ]
+          720
+        ],
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "peak_power": 800,
@@ -324,17 +326,13 @@
       }
     },
     {
-      "type": "derailleur",
-      "description": "Bottom bracket gearbox"
-    },
-    {
       "type": "drive-belt",
       "manufacturer": "Gates Carbon Drive",
       "description": "GATES ® CDX belts"
     },
     {
       "type": "ebike-battery",
-      "description": "FIT UltraCore 960, 960 Wh"
+      "description": "FIT UltraCore 960, lithium-ion, 960 Wh"
     },
     {
       "type": "ebike-charger",
