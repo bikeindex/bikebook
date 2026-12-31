@@ -138,7 +138,8 @@
         "capacity_options": [
           740,
           925
-        ]
+        ],
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "max_torque": 75,
@@ -250,7 +251,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "FIT UltraCore 555, 555 Wh or FIT UltraCore 740, 740 Wh or FIT UltraCore 925, 925 Wh"
+      "description": "FIT UltraCore 555, lithium-ion, 555 Wh or FIT UltraCore 740, lithium-ion, 740 Wh or FIT UltraCore 925, lithium-ion, 925 Wh"
     },
     {
       "type": "ebike-charger",
@@ -283,7 +284,14 @@
     },
     {
       "type": "handlebar",
-      "description": "Sport-SL CCS"
+      "description": "Sport-SL CCS, 35 mm clamp diameter, 7 ° backsweep, 15 mm rise",
+      "dimensions": {
+        "diameter": 35,
+        "rise": 15
+      },
+      "angles": {
+        "backsweep": 7
+      }
     },
     {
       "type": "headset",
@@ -308,16 +316,8 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
-        "front"
-      ],
-      "description": "MonkeyLink Connect (lighting not included)"
-    },
-    {
-      "type": "light",
-      "type_detail": "Rear lightning set",
-      "position": [
+        "front",
         "rear"
       ],
       "description": "MonkeyLink Connect (lighting not included)"
@@ -342,7 +342,7 @@
     {
       "type": "shifter",
       "manufacturer": "Shimano",
-      "description": "SHIMANO Deore SL-M4100 mit I-Spec EV"
+      "description": "SHIMANO Deore SL-M4100 with I-Spec EV"
     },
     {
       "type": "stem",

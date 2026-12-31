@@ -202,7 +202,8 @@
         "UL 2849"
       ],
       "battery": {
-        "capacity": 725
+        "capacity": 725,
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "max_torque": 85,
@@ -361,13 +362,8 @@
       "description": "SHIMANO Deore RD-M5100 shadow+"
     },
     {
-      "type": "device-mount",
-      "type_detail": "SP Connect",
-      "description": "nein"
-    },
-    {
       "type": "ebike-battery",
-      "description": "Bulls V10 Light Core 725, 725 Wh"
+      "description": "Bulls V10 Light Core 725, lithium-ion, 725 Wh"
     },
     {
       "type": "ebike-charger",
@@ -379,21 +375,11 @@
       "description": "SHIMANO SC-EN500"
     },
     {
-      "type": "ebike-motor",
-      "manufacturer": "Shimano",
-      "description": "SHIMANO Steps EP6 25/85 Nm, 250, Mittelmotor"
-    },
-    {
       "type": "fork",
       "description": "BULLS Lytro 35 Supreme Air LOR, 1.8 Steerer, Boost, 140 mm travel",
       "dimensions": {
         "travel": 140
       }
-    },
-    {
-      "type": "gpsconnectivity-module",
-      "type_detail": "GPS",
-      "description": "nein"
     },
     {
       "type": "gripstape",
@@ -402,7 +388,14 @@
     },
     {
       "type": "handlebar",
-      "description": "Sport-SL CCS"
+      "description": "Sport-SL CCS, 35 mm clamp diameter, 7 ° backsweep, 15 mm rise",
+      "dimensions": {
+        "diameter": 35,
+        "rise": 15
+      },
+      "angles": {
+        "backsweep": 7
+      }
     },
     {
       "type": "headset",
@@ -427,7 +420,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -435,7 +427,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],
@@ -470,7 +461,7 @@
     {
       "type": "shifter",
       "manufacturer": "Shimano",
-      "description": "SHIMANO Deore SL-M5100 mit I-Spec EV"
+      "description": "SHIMANO Deore SL-M5100 with I-Spec EV"
     },
     {
       "type": "stem",
@@ -488,16 +479,6 @@
         "width": 62,
         "diameter": 622
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "FIT engine",
-      "description": "nein"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Street equipment",
-      "description": "nein"
     }
   ]
 }

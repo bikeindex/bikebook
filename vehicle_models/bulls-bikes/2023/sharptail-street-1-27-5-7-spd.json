@@ -187,10 +187,15 @@
   },
   "brakes": [
     {
+      "type": "coaster-brake",
+      "position": [
+        "rear"
+      ]
+    },
+    {
       "type": "linear-pull",
       "position": [
-        "front",
-        "rear"
+        "front"
       ],
       "caliper_mount": "Brake Bosses"
     }
@@ -252,8 +257,14 @@
     {
       "type": "brake",
       "position": [
-        "front",
         "rear"
+      ],
+      "description": "coaster brake"
+    },
+    {
+      "type": "brake",
+      "position": [
+        "front"
       ],
       "manufacturer": "Tektro",
       "description": "TEKTRO, V-Brake"
@@ -277,15 +288,6 @@
       "description": "SR SUNTOUR CW17 38T"
     },
     {
-      "type": "derailleur",
-      "description": "Hub gear"
-    },
-    {
-      "type": "device-mount",
-      "type_detail": "SP Connect",
-      "description": "nein"
-    },
-    {
       "type": "fender",
       "type_detail": "Mudguards",
       "description": "Kunststoffsteckblech"
@@ -305,8 +307,7 @@
     },
     {
       "type": "handlebar",
-      "type_detail": "Handlebar Clamp Diameter",
-      "description": "25.4 mm, 9 ° backsweep, 20 mm rise",
+      "description": "STYX Riserbar, 25.4 mm clamp diameter, 9 ° backsweep, 20 mm rise",
       "dimensions": {
         "diameter": 25.4,
         "rise": 20
@@ -314,10 +315,6 @@
       "angles": {
         "backsweep": 9
       }
-    },
-    {
-      "type": "handlebar",
-      "description": "STYX Riserbar"
     },
     {
       "type": "headset",
@@ -330,7 +327,7 @@
         "rear"
       ],
       "manufacturer": "Shimano",
-      "description": "SHIMANO Nexus inter 7 Nabenschaltung mit Rücktritt"
+      "description": "SHIMANO Nexus inter 7 internal gear hub with coaster brake"
     },
     {
       "type": "hub",
@@ -346,15 +343,13 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
-      "description": "FUXON FS-30, 30 Lux LED mit Schalter"
+      "description": "FUXON FS-30, 30 Lux LED with switch"
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],

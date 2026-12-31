@@ -150,8 +150,8 @@
     }
   ],
   "drivetrain": [
-    "1-front",
-    "12-rear"
+    "12-speed-pinion-gearbox",
+    "1-rear"
   ],
   "gearing": {
     "rear": [
@@ -161,6 +161,7 @@
   "groupset": {
     "manufacturer": "Pinion",
     "series": "MGU",
+    "description": "Pinion MGU 12-speed gearbox",
     "electronic": false
   },
   "brakes": [
@@ -191,7 +192,8 @@
         "capacity": 791,
         "capacity_options": [
           1055
-        ]
+        ],
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "peak_power": 800,
@@ -343,10 +345,6 @@
       "description": "PINION P8512"
     },
     {
-      "type": "derailleur",
-      "description": "Bottom bracket gearbox"
-    },
-    {
       "type": "drive-belt",
       "type_detail": "Toothed belt",
       "manufacturer": "Gates Carbon Drive",
@@ -354,7 +352,7 @@
     },
     {
       "type": "ebike-battery",
-      "description": "FIT UltraCore 820, 791 Wh or FIT UltraCore 1100, 1055 Wh"
+      "description": "FIT UltraCore 820, lithium-ion, 791 Wh or FIT UltraCore 1100, lithium-ion, 1055 Wh"
     },
     {
       "type": "ebike-charger",
@@ -410,7 +408,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -418,7 +415,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],

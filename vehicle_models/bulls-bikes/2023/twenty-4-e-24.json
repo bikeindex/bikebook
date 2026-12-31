@@ -156,6 +156,7 @@
         "capacity_options": [
           500
         ],
+        "voltage": 36,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
@@ -255,14 +256,9 @@
       "description": "SHIMANO Acera RD-M3020"
     },
     {
-      "type": "device-mount",
-      "type_detail": "SP Connect",
-      "description": "nein"
-    },
-    {
       "type": "ebike-battery",
       "manufacturer": "Bosch",
-      "description": "Bosch PowerPack 400 Wh, 400 Wh or Bosch PowerPack 500, 500 Wh"
+      "description": "Bosch PowerPack 400 Wh, lithium-ion, 400 Wh or Bosch PowerPack 500, lithium-ion, 500 Wh"
     },
     {
       "type": "ebike-charger",
@@ -275,11 +271,6 @@
       "description": "Bosch Purion 200"
     },
     {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Active Line 25/40Nm, 250, Mittelmotor"
-    },
-    {
       "type": "fork",
       "manufacturer": "SR Suntour",
       "description": "SR SUNTOUR XCT-JR, 80 mm travel",
@@ -288,18 +279,20 @@
       }
     },
     {
-      "type": "gpsconnectivity-module",
-      "type_detail": "GPS",
-      "description": "nein"
-    },
-    {
       "type": "gripstape",
       "type_detail": "Grips",
       "description": "Kids"
     },
     {
       "type": "handlebar",
-      "description": "STYX Riserbar"
+      "description": "STYX Riserbar, 31.8 mm clamp diameter, 9 ° backsweep, 25 mm rise",
+      "dimensions": {
+        "diameter": 31.8,
+        "rise": 25
+      },
+      "angles": {
+        "backsweep": 9
+      }
     },
     {
       "type": "headset",
@@ -319,7 +312,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -327,11 +319,10 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],
-      "description": "FUXON ML-009 EB, LED mit Standlichtfunktion"
+      "description": "FUXON ML-009 EB, LED with standlight"
     },
     {
       "type": "pedals",
@@ -371,16 +362,6 @@
         "width": 54,
         "diameter": 507
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "FIT engine",
-      "description": "nein"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Street equipment",
-      "description": "nein"
     }
   ]
 }

@@ -350,7 +350,8 @@
         "capacity_options": [
           740,
           925
-        ]
+        ],
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "max_torque": 75,
@@ -468,22 +469,13 @@
       "description": "FSA"
     },
     {
-      "type": "derailleur",
-      "description": "Hub gear"
-    },
-    {
-      "type": "device-mount",
-      "type_detail": "SP Connect",
-      "description": "nein"
-    },
-    {
       "type": "drive-belt",
       "manufacturer": "Gates Carbon Drive",
       "description": "GATES ® CDX"
     },
     {
       "type": "ebike-battery",
-      "description": "FIT UltraCore 555, 555 Wh or FIT UltraCore 740, 740 Wh or FIT UltraCore 925, 925 Wh"
+      "description": "FIT UltraCore 555, lithium-ion, 555 Wh or FIT UltraCore 740, lithium-ion, 740 Wh or FIT UltraCore 925, lithium-ion, 925 Wh"
     },
     {
       "type": "ebike-charger",
@@ -500,7 +492,7 @@
     {
       "type": "ebike-motor",
       "manufacturer": "QORE",
-      "description": "BROSE S-Mag ECO 25/75Nm, 250, Mittelmotor"
+      "description": "BROSE S-Mag ECO 25/75Nm, 250 W, mid-drive motor"
     },
     {
       "type": "fender",
@@ -509,21 +501,23 @@
     },
     {
       "type": "fork",
-      "description": "Sturmvogel Starr Alu"
-    },
-    {
-      "type": "gpsconnectivity-module",
-      "type_detail": "GPS",
-      "description": "nein"
+      "description": "Sturmvogel rigid Alu"
     },
     {
       "type": "gripstape",
       "type_detail": "Grips",
-      "description": "Flügelgriff mit echtem Wildleder"
+      "description": "Flügelgriff with echtem Wildleder"
     },
     {
       "type": "handlebar",
-      "description": "Urban Comfort"
+      "description": "Urban Comfort, 31.8 mm clamp diameter, 25 ° backsweep, 10 mm rise",
+      "dimensions": {
+        "diameter": 31.8,
+        "rise": 10
+      },
+      "angles": {
+        "backsweep": 25
+      }
     },
     {
       "type": "headset",
@@ -541,14 +535,6 @@
     {
       "type": "hub",
       "position": [
-        "rear"
-      ],
-      "manufacturer": "Shimano",
-      "description": "SHIMANO Nexus"
-    },
-    {
-      "type": "hub",
-      "position": [
         "front"
       ],
       "description": "Center Lock und Schnellspanner"
@@ -560,7 +546,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -569,7 +554,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],
@@ -582,7 +566,6 @@
     },
     {
       "type": "rack",
-      "type_detail": "Carrier",
       "description": "MonkeyLoad Systemcarrier"
     },
     {
@@ -592,7 +575,7 @@
     },
     {
       "type": "saddle",
-      "description": "Urban Comfort mit echtem Wildleder"
+      "description": "Urban Comfort with echtem Wildleder"
     },
     {
       "type": "seatpost",
@@ -618,11 +601,6 @@
         "width": 62,
         "diameter": 584
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "FIT engine",
-      "description": "nein"
     },
     {
       "type": "unknown",

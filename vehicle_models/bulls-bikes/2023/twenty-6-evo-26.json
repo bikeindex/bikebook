@@ -195,6 +195,7 @@
         "capacity_options": [
           500
         ],
+        "voltage": 36,
         "chemistry": "li-ion"
       },
       "rated_power": 250,
@@ -310,14 +311,9 @@
       "description": "SHIMANO Altus RD-M2000 shadow"
     },
     {
-      "type": "device-mount",
-      "type_detail": "SP Connect",
-      "description": "nein"
-    },
-    {
       "type": "ebike-battery",
       "manufacturer": "Bosch",
-      "description": "Bosch PowerTube Horizontal 400, 400 Wh or Bosch PowerTube Horizontal 500, 500 Wh"
+      "description": "Bosch PowerTube Horizontal 400, lithium-ion, 400 Wh or Bosch PowerTube Horizontal 500, lithium-ion, 500 Wh"
     },
     {
       "type": "ebike-charger",
@@ -330,11 +326,6 @@
       "description": "Bosch Purion 200"
     },
     {
-      "type": "ebike-motor",
-      "manufacturer": "Bosch",
-      "description": "Bosch Active Line Plus 25/50Nm, 250, Mittelmotor"
-    },
-    {
       "type": "fork",
       "manufacturer": "SR Suntour",
       "description": "SR SUNTOUR XCR LO, 100 mm travel",
@@ -343,18 +334,20 @@
       }
     },
     {
-      "type": "gpsconnectivity-module",
-      "type_detail": "GPS",
-      "description": "nein"
-    },
-    {
       "type": "gripstape",
       "type_detail": "Grips",
       "description": "Kids"
     },
     {
       "type": "handlebar",
-      "description": "BULLS riserbar"
+      "description": "BULLS riserbar, 31.8 mm clamp diameter, 9 ° backsweep, 25 mm rise",
+      "dimensions": {
+        "diameter": 31.8,
+        "rise": 25
+      },
+      "angles": {
+        "backsweep": 9
+      }
     },
     {
       "type": "headset",
@@ -374,7 +367,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -382,7 +374,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],
@@ -426,16 +417,6 @@
         "width": 57.15,
         "diameter": 559
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "FIT engine",
-      "description": "nein"
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Street equipment",
-      "description": "nein"
     }
   ]
 }

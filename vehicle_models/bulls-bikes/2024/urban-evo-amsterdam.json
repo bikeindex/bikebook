@@ -63,9 +63,6 @@
       22
     ]
   },
-  "groupset": {
-    "electronic": false
-  },
   "brakes": [
     {
       "type": "disc-hydraulic",
@@ -86,7 +83,8 @@
       "manufacturer": "Bafang",
       "model": "R600",
       "battery": {
-        "capacity": 520
+        "capacity": 520,
+        "chemistry": "li-ion"
       },
       "rated_power": 250,
       "max_torque": 30,
@@ -166,17 +164,13 @@
       "description": "SAMOX EC38"
     },
     {
-      "type": "derailleur",
-      "description": "Without gears"
-    },
-    {
       "type": "drive-belt",
       "manufacturer": "Gates Carbon Drive",
       "description": "Gates CDC Riemen"
     },
     {
       "type": "ebike-battery",
-      "description": "FIT SuperTube 550, 520 Wh"
+      "description": "FIT SuperTube 550, lithium-ion, 520 Wh"
     },
     {
       "type": "ebike-charger",
@@ -189,7 +183,7 @@
     {
       "type": "ebike-motor",
       "manufacturer": "Bafang",
-      "description": "BAFANG R600 25/30Nm, 250, Heckmotor"
+      "description": "BAFANG R600 25/30Nm, 250 W, Heckmotor"
     },
     {
       "type": "fender",
@@ -232,7 +226,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Front lightning set",
       "position": [
         "front"
       ],
@@ -240,7 +233,6 @@
     },
     {
       "type": "light",
-      "type_detail": "Rear lightning set",
       "position": [
         "rear"
       ],
@@ -276,11 +268,6 @@
         "width": 50,
         "diameter": 622
       }
-    },
-    {
-      "type": "unknown",
-      "type_detail": "Street equipment",
-      "description": "nein"
     }
   ]
 }
